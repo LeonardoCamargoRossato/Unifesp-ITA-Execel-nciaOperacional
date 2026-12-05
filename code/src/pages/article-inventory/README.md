@@ -1,7 +1,10 @@
-# article-inventory
+# Inventário bibliográfico
+- ArticleInventoryPage.tsx — interface, abas, paginação e detalhes.
+- WorkbookImport.ts — leitura local OOXML (ZIP/XML), limites de tamanho, nenhum envio ou avaliação de fórmulas.
+- InventoryModel.ts — esquema, aliases, rastreabilidade, filtros e ordenação.
+- DatabaseCatalog.ts — provedores e modalidades; classificação do briefing de 04/12/2026, conferida com documentation/integrations/PROVIDER-CATALOG.md do ResearchHub.
+- DatabaseFilter.tsx — seleção hierárquica; mudanças provisórias até confirmar.
+- InventoryLabels.json — tradução.
+- Inventory.css — estilos isolados.
 
-Responsabilidade: Páginas do mapa funcional; usar componentes e conteúdo separados.
-
-| Arquivo ou pasta | Descrição sucinta | Descrição detalhada |
-| --- | --- | --- |
-| ArticleInventoryPage.tsx | Arquivo da camada | Manter contrato e referências; verificar alterações com npm run validate. |
+Planilha original privada. O campo Source é preservado; source_database é normalizado em memória, não inferido por nome de arquivo. O cabeçalho A1 inválido em Todos os artigos é normalizado apenas na visualização. Duplicatas de consultas são ocorrências; contagem consolidada não soma abas. Histórico PRISMA permanece tabela metodológica. A modalidade Web of Science Expanded está prevista no catálogo sem duplicar a base. A interface não persiste ou publica metadados.
