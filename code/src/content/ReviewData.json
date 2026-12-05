@@ -1,0 +1,983 @@
+{
+  "exports": [
+    {
+      "pt": "Q01-B",
+      "en": "Q01-B",
+      "value": 7
+    },
+    {
+      "pt": "Q02-B",
+      "en": "Q02-B",
+      "value": 131
+    },
+    {
+      "pt": "Q03-A",
+      "en": "Q03-A",
+      "value": 56
+    },
+    {
+      "pt": "Q03-B",
+      "en": "Q03-B",
+      "value": 70
+    },
+    {
+      "pt": "Q04",
+      "en": "Q04",
+      "value": 154
+    },
+    {
+      "pt": "Q02-A-R",
+      "en": "Q02-A-R",
+      "value": 88
+    }
+  ],
+  "rawYears": [
+    {
+      "pt": "1995",
+      "en": "1995",
+      "value": 1
+    },
+    {
+      "pt": "2006",
+      "en": "2006",
+      "value": 1
+    },
+    {
+      "pt": "2008",
+      "en": "2008",
+      "value": 1
+    },
+    {
+      "pt": "2009",
+      "en": "2009",
+      "value": 1
+    },
+    {
+      "pt": "2010",
+      "en": "2010",
+      "value": 2
+    },
+    {
+      "pt": "2014",
+      "en": "2014",
+      "value": 3
+    },
+    {
+      "pt": "2015",
+      "en": "2015",
+      "value": 3
+    },
+    {
+      "pt": "2016",
+      "en": "2016",
+      "value": 2
+    },
+    {
+      "pt": "2017",
+      "en": "2017",
+      "value": 2
+    },
+    {
+      "pt": "2018",
+      "en": "2018",
+      "value": 5
+    },
+    {
+      "pt": "2019",
+      "en": "2019",
+      "value": 16
+    },
+    {
+      "pt": "2020",
+      "en": "2020",
+      "value": 14
+    },
+    {
+      "pt": "2021",
+      "en": "2021",
+      "value": 20
+    },
+    {
+      "pt": "2022",
+      "en": "2022",
+      "value": 26
+    },
+    {
+      "pt": "2023",
+      "en": "2023",
+      "value": 32
+    },
+    {
+      "pt": "2024",
+      "en": "2024",
+      "value": 71
+    },
+    {
+      "pt": "2025",
+      "en": "2025",
+      "value": 160
+    },
+    {
+      "pt": "2026",
+      "en": "2026",
+      "value": 143
+    },
+    {
+      "pt": "2027",
+      "en": "2027",
+      "value": 3
+    }
+  ],
+  "uniqueYears": [
+    {
+      "pt": "1995",
+      "en": "1995",
+      "value": 1
+    },
+    {
+      "pt": "2006",
+      "en": "2006",
+      "value": 1
+    },
+    {
+      "pt": "2008",
+      "en": "2008",
+      "value": 1
+    },
+    {
+      "pt": "2009",
+      "en": "2009",
+      "value": 1
+    },
+    {
+      "pt": "2010",
+      "en": "2010",
+      "value": 2
+    },
+    {
+      "pt": "2014",
+      "en": "2014",
+      "value": 3
+    },
+    {
+      "pt": "2015",
+      "en": "2015",
+      "value": 3
+    },
+    {
+      "pt": "2016",
+      "en": "2016",
+      "value": 1
+    },
+    {
+      "pt": "2017",
+      "en": "2017",
+      "value": 2
+    },
+    {
+      "pt": "2018",
+      "en": "2018",
+      "value": 5
+    },
+    {
+      "pt": "2019",
+      "en": "2019",
+      "value": 15
+    },
+    {
+      "pt": "2020",
+      "en": "2020",
+      "value": 14
+    },
+    {
+      "pt": "2021",
+      "en": "2021",
+      "value": 20
+    },
+    {
+      "pt": "2022",
+      "en": "2022",
+      "value": 25
+    },
+    {
+      "pt": "2023",
+      "en": "2023",
+      "value": 30
+    },
+    {
+      "pt": "2024",
+      "en": "2024",
+      "value": 69
+    },
+    {
+      "pt": "2025",
+      "en": "2025",
+      "value": 158
+    },
+    {
+      "pt": "2026",
+      "en": "2026",
+      "value": 137
+    },
+    {
+      "pt": "2027",
+      "en": "2027",
+      "value": 3
+    }
+  ],
+  "docTypes": [
+    {
+      "pt": "Artigo",
+      "en": "Article",
+      "value": 169
+    },
+    {
+      "pt": "Trabalho de conferência",
+      "en": "Conference paper",
+      "value": 166
+    },
+    {
+      "pt": "Capítulo de livro",
+      "en": "Book chapter",
+      "value": 82
+    },
+    {
+      "pt": "Revisão",
+      "en": "Review",
+      "value": 56
+    },
+    {
+      "pt": "Revisão de conferência",
+      "en": "Conference review",
+      "value": 15
+    },
+    {
+      "pt": "Livro",
+      "en": "Book",
+      "value": 15
+    },
+    {
+      "pt": "Editorial",
+      "en": "Editorial",
+      "value": 2
+    },
+    {
+      "pt": "Errata",
+      "en": "Erratum",
+      "value": 1
+    }
+  ],
+  "removedTypes": [
+    {
+      "pt": "Trabalho de conferência",
+      "en": "Conference paper",
+      "value": 159
+    },
+    {
+      "pt": "Capítulo de livro",
+      "en": "Book chapter",
+      "value": 79
+    },
+    {
+      "pt": "Revisão de conferência",
+      "en": "Conference review",
+      "value": 15
+    },
+    {
+      "pt": "Livro",
+      "en": "Book",
+      "value": 15
+    },
+    {
+      "pt": "Editorial",
+      "en": "Editorial",
+      "value": 2
+    },
+    {
+      "pt": "Resumo ausente",
+      "en": "Missing abstract",
+      "value": 2
+    },
+    {
+      "pt": "Errata",
+      "en": "Erratum",
+      "value": 1
+    },
+    {
+      "pt": "Publicação profissional",
+      "en": "Professional publication",
+      "value": 1
+    }
+  ],
+  "classes": [
+    {
+      "pt": "A — Direta",
+      "en": "A — Direct",
+      "value": 48
+    },
+    {
+      "pt": "B — Indireta",
+      "en": "B — Indirect",
+      "value": 88
+    },
+    {
+      "pt": "C — Técnica",
+      "en": "C — Technical",
+      "value": 61
+    },
+    {
+      "pt": "D — Fora do escopo (candidato)",
+      "en": "D — Out of scope (candidate)",
+      "value": 20
+    }
+  ],
+  "themes03": [
+    {
+      "pt": "Computação, algoritmos e IA",
+      "en": "Computing, algorithms and AI",
+      "value": 125
+    },
+    {
+      "pt": "Hardware, materiais e fabricação",
+      "en": "Hardware, materials and manufacturing",
+      "value": 107
+    },
+    {
+      "pt": "Gestão e negócios",
+      "en": "Management and business",
+      "value": 99
+    },
+    {
+      "pt": "Qualidade, normas e confiabilidade",
+      "en": "Quality, standards and reliability",
+      "value": 77
+    },
+    {
+      "pt": "Criptografia e segurança",
+      "en": "Cryptography and security",
+      "value": 67
+    },
+    {
+      "pt": "Sensores e metrologia",
+      "en": "Sensors and metrology",
+      "value": 47
+    },
+    {
+      "pt": "Comunicações e redes",
+      "en": "Communications and networks",
+      "value": 41
+    }
+  ],
+  "themes04": [
+    {
+      "pt": "Computação, algoritmos e IA",
+      "en": "Computing, algorithms and AI",
+      "value": 36
+    },
+    {
+      "pt": "Hardware, materiais e fabricação",
+      "en": "Hardware, materials and manufacturing",
+      "value": 21
+    },
+    {
+      "pt": "Gestão e negócios",
+      "en": "Management and business",
+      "value": 36
+    },
+    {
+      "pt": "Qualidade, normas e confiabilidade",
+      "en": "Quality, standards and reliability",
+      "value": 24
+    },
+    {
+      "pt": "Criptografia e segurança",
+      "en": "Cryptography and security",
+      "value": 11
+    },
+    {
+      "pt": "Sensores e metrologia",
+      "en": "Sensors and metrology",
+      "value": 12
+    },
+    {
+      "pt": "Comunicações e redes",
+      "en": "Communications and networks",
+      "value": 8
+    }
+  ],
+  "themes05": [
+    {
+      "pt": "Computação, algoritmos e IA",
+      "en": "Computing, algorithms and AI",
+      "value": 14
+    },
+    {
+      "pt": "Hardware, materiais e fabricação",
+      "en": "Hardware, materials and manufacturing",
+      "value": 8
+    },
+    {
+      "pt": "Gestão e negócios",
+      "en": "Management and business",
+      "value": 8
+    },
+    {
+      "pt": "Qualidade, normas e confiabilidade",
+      "en": "Quality, standards and reliability",
+      "value": 10
+    },
+    {
+      "pt": "Criptografia e segurança",
+      "en": "Cryptography and security",
+      "value": 1
+    },
+    {
+      "pt": "Sensores e metrologia",
+      "en": "Sensors and metrology",
+      "value": 4
+    },
+    {
+      "pt": "Comunicações e redes",
+      "en": "Communications and networks",
+      "value": 4
+    }
+  ],
+  "years04": [
+    {
+      "pt": "2017",
+      "en": "2017",
+      "value": 0
+    },
+    {
+      "pt": "2018",
+      "en": "2018",
+      "value": 0
+    },
+    {
+      "pt": "2019",
+      "en": "2019",
+      "value": 0
+    },
+    {
+      "pt": "2020",
+      "en": "2020",
+      "value": 2
+    },
+    {
+      "pt": "2021",
+      "en": "2021",
+      "value": 2
+    },
+    {
+      "pt": "2022",
+      "en": "2022",
+      "value": 4
+    },
+    {
+      "pt": "2023",
+      "en": "2023",
+      "value": 1
+    },
+    {
+      "pt": "2024",
+      "en": "2024",
+      "value": 6
+    },
+    {
+      "pt": "2025",
+      "en": "2025",
+      "value": 12
+    },
+    {
+      "pt": "2026",
+      "en": "2026",
+      "value": 21
+    }
+  ],
+  "years05": [
+    {
+      "pt": "2021",
+      "en": "2021",
+      "value": 2
+    },
+    {
+      "pt": "2022",
+      "en": "2022",
+      "value": 3
+    },
+    {
+      "pt": "2023",
+      "en": "2023",
+      "value": 0
+    },
+    {
+      "pt": "2024",
+      "en": "2024",
+      "value": 1
+    },
+    {
+      "pt": "2025",
+      "en": "2025",
+      "value": 3
+    },
+    {
+      "pt": "2026",
+      "en": "2026",
+      "value": 5
+    }
+  ],
+  "management": [
+    {
+      "pt": "Gestão, negócios e ecossistemas",
+      "en": "Management, business and ecosystems",
+      "value": 4
+    },
+    {
+      "pt": "Benchmarking e indicadores",
+      "en": "Benchmarking and indicators",
+      "value": 3
+    },
+    {
+      "pt": "Normas e infraestrutura da qualidade",
+      "en": "Standards and quality infrastructure",
+      "value": 3
+    },
+    {
+      "pt": "Gestão de serviços e software",
+      "en": "Service and software management",
+      "value": 2
+    },
+    {
+      "pt": "Melhoria de fabricação e projeto",
+      "en": "Manufacturing and design improvement",
+      "value": 2
+    }
+  ],
+  "reasons": [
+    {
+      "pt": "Aplicações em setores usuários / adoção externa",
+      "en": "Applications in user sectors / external adoption",
+      "value": 17
+    },
+    {
+      "pt": "Desenvolvimento técnico sem vínculo industrial explícito",
+      "en": "Technical development without explicit industrial link",
+      "value": 5
+    },
+    {
+      "pt": "Formação, competências e divulgação",
+      "en": "Training, skills and outreach",
+      "value": 4
+    },
+    {
+      "pt": "Governança e ética gerais",
+      "en": "General governance and ethics",
+      "value": 2
+    },
+    {
+      "pt": "Outras modalidades quânticas",
+      "en": "Other quantum modalities",
+      "value": 6
+    }
+  ],
+  "keywords05": [
+    {
+      "pt": "quantum computing",
+      "en": "quantum computing",
+      "value": 8
+    },
+    {
+      "pt": "quantum communication",
+      "en": "quantum communication",
+      "value": 2
+    },
+    {
+      "pt": "quantum computer",
+      "en": "quantum computer",
+      "value": 2
+    },
+    {
+      "pt": "quantum software engineering",
+      "en": "quantum software engineering",
+      "value": 2
+    },
+    {
+      "pt": "quantum technologies",
+      "en": "quantum technologies",
+      "value": 2
+    },
+    {
+      "pt": "quantum technology",
+      "en": "quantum technology",
+      "value": 2
+    },
+    {
+      "pt": "benchmarks",
+      "en": "benchmarks",
+      "value": 1
+    },
+    {
+      "pt": "bulk diffusion",
+      "en": "bulk diffusion",
+      "value": 1
+    },
+    {
+      "pt": "canada",
+      "en": "canada",
+      "value": 1
+    },
+    {
+      "pt": "cen-cenelec",
+      "en": "cen-cenelec",
+      "value": 1
+    },
+    {
+      "pt": "chip design",
+      "en": "chip design",
+      "value": 1
+    },
+    {
+      "pt": "collaborative innovation",
+      "en": "collaborative innovation",
+      "value": 1
+    },
+    {
+      "pt": "design process",
+      "en": "design process",
+      "value": 1
+    },
+    {
+      "pt": "ecosystem",
+      "en": "ecosystem",
+      "value": 1
+    },
+    {
+      "pt": "electronic design automation",
+      "en": "electronic design automation",
+      "value": 1
+    },
+    {
+      "pt": "entrepreneurship",
+      "en": "entrepreneurship",
+      "value": 1
+    },
+    {
+      "pt": "fgqt",
+      "en": "fgqt",
+      "value": 1
+    },
+    {
+      "pt": "focus group on quantum technologies",
+      "en": "focus group on quantum technologies",
+      "value": 1
+    },
+    {
+      "pt": "industrialization",
+      "en": "industrialization",
+      "value": 1
+    },
+    {
+      "pt": "industry application",
+      "en": "industry application",
+      "value": 1
+    },
+    {
+      "pt": "innovation",
+      "en": "innovation",
+      "value": 1
+    },
+    {
+      "pt": "layout optimization",
+      "en": "layout optimization",
+      "value": 1
+    },
+    {
+      "pt": "metrology",
+      "en": "metrology",
+      "value": 1
+    },
+    {
+      "pt": "nisq",
+      "en": "nisq",
+      "value": 1
+    },
+    {
+      "pt": "precision measurement",
+      "en": "precision measurement",
+      "value": 1
+    },
+    {
+      "pt": "process improvement",
+      "en": "process improvement",
+      "value": 1
+    },
+    {
+      "pt": "process line metal contamination",
+      "en": "process line metal contamination",
+      "value": 1
+    },
+    {
+      "pt": "product development",
+      "en": "product development",
+      "value": 1
+    },
+    {
+      "pt": "product roadmap",
+      "en": "product roadmap",
+      "value": 1
+    },
+    {
+      "pt": "qsdlc",
+      "en": "qsdlc",
+      "value": 1
+    },
+    {
+      "pt": "quality infrastructure",
+      "en": "quality infrastructure",
+      "value": 1
+    },
+    {
+      "pt": "quantum chips",
+      "en": "quantum chips",
+      "value": 1
+    },
+    {
+      "pt": "quantum computation complexity",
+      "en": "quantum computation complexity",
+      "value": 1
+    },
+    {
+      "pt": "quantum computing techniques",
+      "en": "quantum computing techniques",
+      "value": 1
+    },
+    {
+      "pt": "quantum cryptography",
+      "en": "quantum cryptography",
+      "value": 1
+    },
+    {
+      "pt": "quantum information",
+      "en": "quantum information",
+      "value": 1
+    },
+    {
+      "pt": "quantum metrology",
+      "en": "quantum metrology",
+      "value": 1
+    },
+    {
+      "pt": "quantum programming languages",
+      "en": "quantum programming languages",
+      "value": 1
+    },
+    {
+      "pt": "quantum science and technology",
+      "en": "quantum science and technology",
+      "value": 1
+    },
+    {
+      "pt": "quantum sensor",
+      "en": "quantum sensor",
+      "value": 1
+    },
+    {
+      "pt": "quantum software",
+      "en": "quantum software",
+      "value": 1
+    },
+    {
+      "pt": "quantum software quality",
+      "en": "quantum software quality",
+      "value": 1
+    },
+    {
+      "pt": "quantum workforce",
+      "en": "quantum workforce",
+      "value": 1
+    },
+    {
+      "pt": "qutac",
+      "en": "qutac",
+      "value": 1
+    },
+    {
+      "pt": "recommendation",
+      "en": "recommendation",
+      "value": 1
+    },
+    {
+      "pt": "reference problems",
+      "en": "reference problems",
+      "value": 1
+    },
+    {
+      "pt": "review",
+      "en": "review",
+      "value": 1
+    },
+    {
+      "pt": "roadmap",
+      "en": "roadmap",
+      "value": 1
+    },
+    {
+      "pt": "route design",
+      "en": "route design",
+      "value": 1
+    },
+    {
+      "pt": "routing algorithm",
+      "en": "routing algorithm",
+      "value": 1
+    },
+    {
+      "pt": "scalable",
+      "en": "scalable",
+      "value": 1
+    },
+    {
+      "pt": "software architecture",
+      "en": "software architecture",
+      "value": 1
+    },
+    {
+      "pt": "standardisation",
+      "en": "standardisation",
+      "value": 1
+    },
+    {
+      "pt": "standardization",
+      "en": "standardization",
+      "value": 1
+    },
+    {
+      "pt": "superconducting quantum processor chip",
+      "en": "superconducting quantum processor chip",
+      "value": 1
+    },
+    {
+      "pt": "supply-chain",
+      "en": "supply-chain",
+      "value": 1
+    },
+    {
+      "pt": "surface migration",
+      "en": "surface migration",
+      "value": 1
+    },
+    {
+      "pt": "systems engineering",
+      "en": "systems engineering",
+      "value": 1
+    },
+    {
+      "pt": "technical route",
+      "en": "technical route",
+      "value": 1
+    },
+    {
+      "pt": "trend",
+      "en": "trend",
+      "value": 1
+    },
+    {
+      "pt": "workforce development",
+      "en": "workforce development",
+      "value": 1
+    }
+  ],
+  "stages": [
+    {
+      "id": "initial",
+      "pt": "Coleta inicial",
+      "en": "Initial collection",
+      "countKey": "identified",
+      "figures": [],
+      "source": "Scopus — seis exportações, 02/12/2026",
+      "ptText": "Seis exportações da Scopus foram recebidas, com associação preliminar entre arquivos e consultas. Q01-A, Q02-A ampla e Web of Science não integram este recorte de 506 registros. Cada exportação original foi preservada.",
+      "enText": "Six Scopus exports were received, with preliminary mappings between files and queries. Q01-A, broad Q02-A and Web of Science are outside this 506-record subset. Each original export was preserved.",
+      "rows": "exports"
+    },
+    {
+      "id": "dedup",
+      "pt": "Deduplicação",
+      "en": "Deduplication",
+      "countKey": "unique",
+      "figures": [],
+      "source": "Scopus — Duplicatas — auditoria / Todos os artigos",
+      "ptText": "As seis exportações foram consolidadas sem perder a origem das consultas. Foram removidas 13 ocorrências por EID, uma por DOI e uma por equivalência de título, autores, ano e resumo. Restaram 491 registros únicos; as 15 ocorrências permanecem auditáveis.",
+      "enText": "The six exports were consolidated without losing query provenance. Thirteen occurrences were removed by EID, one by DOI and one by title, author, year and abstract equivalence. The 491 unique records remain traceable.",
+      "rows": "duplicates"
+    },
+    {
+      "id": "screening-01",
+      "pt": "Triagem 01 — Tipo documental, resumo e fonte",
+      "en": "Screening 01 — Document type, abstract and source",
+      "countKey": "candidates",
+      "figures": [],
+      "source": "Scopus — Triagem 01 / Histórico PRISMA",
+      "ptText": "Dos 491 registros únicos, 274 foram retirados; 208 candidatos e nove pendências foram inicialmente separados. As nove pendências foram aceitas pelo pesquisador, totalizando 217. Journal e peer review foram aproximados por metadados, sem verificação individual junto às editoras.",
+      "enText": "Of 491 unique records, 274 were removed; 208 candidates and nine pending cases were initially separated. The researcher accepted all nine pending cases, yielding 217. Journal and peer-review status were approximated from metadata, not independently verified with publishers.",
+      "rows": "removedTypes"
+    },
+    {
+      "id": "screening-02",
+      "pt": "Triagem 02 — Identificadores científicos",
+      "en": "Screening 02 — Scientific identifiers",
+      "countKey": "candidates",
+      "figures": [],
+      "source": "Scopus — Histórico de triagens T02",
+      "ptText": "Nove documentos sem DOI informado foram temporariamente retirados (217 → 208). Todos possuíam EID e foram reintegrados (208 → 217). DOI continua preferencial, não obrigatório; a decisão histórica foi preservada.",
+      "enText": "Nine documents lacking a reported DOI were temporarily removed (217 → 208). All had EIDs and were reinstated (208 → 217). DOI remains preferable, not mandatory; the historical decision is preserved.",
+      "rows": "identifiers"
+    },
+    {
+      "id": "screening-03",
+      "pt": "Triagem 03 — Classificação temática",
+      "en": "Screening 03 — Thematic classification",
+      "countKey": "candidates",
+      "figures": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "Scopus — Gráficos - Triagem 03",
+      "ptText": "Os 217 candidatos foram classificados por título, keywords e abstract em sete áreas não exclusivas e quatro classes exclusivas A/B/C/D. As tags podem se sobrepor; a classe D permanece candidata fora do escopo, sem exclusão definitiva. Nenhum registro foi eliminado nesta etapa.",
+      "enText": "The 217 candidates were classified from title, keywords and abstract into seven overlapping themes and four exclusive relevance classes A/B/C/D. Tags may overlap; D remains a candidate outside scope, not a final exclusion. No record was eliminated at this stage.",
+      "rows": "classes"
+    },
+    {
+      "id": "screening-04",
+      "pt": "Triagem 04 — Referências diretas",
+      "en": "Screening 04 — Direct references",
+      "countKey": "direct",
+      "figures": [
+        8,
+        9,
+        10
+      ],
+      "source": "Scopus — Gráficos - Triagem 04",
+      "ptText": "Selecionaram-se os 48 registros A. Os 169 restantes (88 B, 61 C e 20 D) ficaram fora deste recorte prioritário, preservados no histórico. A maior concentração é 2025–2026 (33/48); as áreas temáticas não são exclusivas.",
+      "enText": "The 48 class-A records were prioritized. The other 169 (88 B, 61 C and 20 D) remain outside this priority subset but preserved in the history. 33/48 are from 2025–2026; thematic tags overlap.",
+      "rows": "themes04"
+    },
+    {
+      "id": "screening-05",
+      "pt": "Triagem 05 — Gestão e melhoria industrial",
+      "en": "Screening 05 — Management and industrial improvement",
+      "countKey": "priority",
+      "figures": [
+        11,
+        12,
+        13
+      ],
+      "source": "Scopus — Triagem 05 — Matriz de Extração Científica; Áreas, anos e keywords",
+      "ptText": "A seleção inicial de 13 foi ampliada pela reintegração de AppQSim (SCP-0121), por benchmarking e indicadores de qualidade de hardware. São 14 referências prioritárias e 34 fora do recorte. A matriz extraiu metodologia, objetivo, resultados e limites a partir dos abstracts, não textos completos. A ordem de prioridade não mede rigor científico.",
+      "enText": "The initial 13 were expanded by reinstating AppQSim (SCP-0121), for hardware quality metrics and benchmarking. There are 14 priority references and 34 outside the subset. The matrix extracted method, objective, reported findings and limitations from abstracts, not full texts. Reading priority does not measure scientific rigor.",
+      "rows": "management"
+    }
+  ]
+}
