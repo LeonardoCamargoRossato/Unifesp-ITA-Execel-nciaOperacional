@@ -25,7 +25,7 @@ export function modelWorkbook(sheets:SheetMatrix[]):Tab[]{
    values.source_database=conflict?'':declared||source;
    const eid=get(['EID','EID mantido']);const doi=cleanDoi(values.doi);const identity=doi?'doi:'+doi:eid?'eid:'+eid:values.id?'id:'+values.source_database+':'+values.id:'row:'+s.name+':'+row.number;
    return {key:s.name+':'+row.number,identity,values,raw,row:row.number,sheet:s.name,sourceConflict:conflict};
-  }).filter(e=>e.values.title||e.values.id||e.values.doi):[];
+  }).filter(e=>e.values.title||e.values.id||e.values.doi);
   return {name:s.name,kind,entries,headers,rows};
  });
  const main=tabs.find(t=>t.name===all?.name);if(main){for(const e of main.entries){if(e.values.id)reference.set(e.values.id,e.values.source_database);if(e.values.doi)reference.set(cleanDoi(e.values.doi),e.values.source_database)}}

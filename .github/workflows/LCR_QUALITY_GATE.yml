@@ -41,3 +41,8 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
       - run: node -e "const fs=require('fs'); const files=fs.readdirSync('dist/assets'); if(files.some(x=>/\\.(pdf|docx|xlsx|pptx|zip)$/i.test(x)))process.exit(1)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: InventoryPublicBuild
+          path: code/dist/
+          retention-days: 2
