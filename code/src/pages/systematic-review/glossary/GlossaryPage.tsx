@@ -1,11 +1,11 @@
 import {useMemo,useState} from 'react';
-import {Link} from 'react-router-dom';
+import {Link,useSearchParams} from 'react-router-dom';
 import {useLanguage,formatNumber} from '../../../locales/LanguageContext';
 import {PageHeading} from '../../../components/ui/Section';
 import data from '../../../content/ReviewGlossary.json';
 import '../../../components/viewers/Review.css';
 const norm=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-export default function GlossaryPage(){const {t,language}=useLanguage(),pt=language==='pt-BR',i=pt?0:1,word=(a:string,b:string)=>pt?a:b;const [q,setQ]=useState(''),[cat,setCat]=useState(''),[stage,setStage]=useState(''),[sort,setSort]=useState(0),[desc,setDesc]=useState(false);
+export default function GlossaryPage(){const {t,language}=useLanguage(),pt=language==='pt-BR',i=pt?0:1,word=(a:string,b:string)=>pt?a:b;const [params,setParams]=useSearchParams();const documentCategory=data.categories.findIndex(c=>c[1]==='Document types');const cat=params.get('categoria')==='tipos-documentais'?String(documentCategory):params.get('categoria')||'';const setCat=(value:string)=>{const next=new URLSearchParams(params);if(value==='')next.delete('categoria');else next.set('categoria',Number(value)===documentCategory?'tipos-documentais':value);setParams(next,{replace:true})};const [q,setQ]=useState(''),[stage,setStage]=useState(''),[sort,setSort]=useState(0),[desc,setDesc]=useState(false);
  const columns=[word('Conceito','Concept'),word('Sigla','Acronym'),word('Categoria','Category'),word('Definição','Definition'),word('Aplicação nesta pesquisa','Application in this research'),word('Etapa relacionada','Related stage'),word('Referência ou fonte','Reference or source')];
  const vals=(e:typeof data.entries[number])=>[pt?e.pt:e.en,e.abbr,data.categories[e.cat][i],pt?e.dp:e.de,pt?e.ap:e.ae,data.stageNames[e.stage][i],data.sources[e.source as keyof typeof data.sources][pt?'pt':'en']];
  const results=useMemo(()=>data.entries.filter(e=>(cat===''||e.cat===Number(cat))&&(stage===''||e.stage===Number(stage))&&norm([e.pt,e.en,e.abbr,e.dp,e.de,e.ap,e.ae,...data.categories[e.cat]].join(' ')).includes(norm(q.trim()))).sort((a,b)=>vals(a)[sort].localeCompare(vals(b)[sort],language)*(desc?-1:1)),[q,cat,stage,sort,desc,language]);
