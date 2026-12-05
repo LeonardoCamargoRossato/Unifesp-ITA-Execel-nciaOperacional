@@ -88,6 +88,42 @@
       "navigation": "side",
       "assetException": "Diagrama vetorial inline e texto responsivo, sem raster ou arquivo externo.",
       "labelKey": "prismaMethodology"
+    },
+    {
+      "id": "graphical-results",
+      "parentId": "systematic-review",
+      "order": 2,
+      "route": "/revisao-sistematica/resultados-graficos",
+      "page": "pages/systematic-review/graphical-results/GraphicalResultsPage.tsx",
+      "assetIds": [],
+      "aliases": [],
+      "navigation": "side",
+      "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
+      "labelKey": "graphicalResults"
+    },
+    {
+      "id": "complete-screening",
+      "parentId": "systematic-review",
+      "order": 3,
+      "route": "/revisao-sistematica/triagem-completa",
+      "page": "pages/systematic-review/complete-screening/CompleteScreeningPage.tsx",
+      "assetIds": [],
+      "aliases": [],
+      "navigation": "side",
+      "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
+      "labelKey": "completeScreening"
+    },
+    {
+      "id": "literature-review-whitepaper",
+      "parentId": "systematic-review",
+      "order": 4,
+      "route": "/revisao-sistematica/whitepaper",
+      "page": "pages/systematic-review/literature-review-whitepaper/LiteratureReviewWhitepaperPage.tsx",
+      "assetIds": [],
+      "aliases": [],
+      "navigation": "side",
+      "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
+      "labelKey": "literatureReviewWhitepaper"
     }
   ]
 }
