@@ -1,6 +1,7 @@
 import {useLanguage,formatNumber} from '../../../locales/LanguageContext';
 import {PageHeading} from '../../../components/ui/Section';
 import content from '../../../content/PrismaContent.json';
+import normalization from '../../../content/ReviewYearNormalization.json';
 import progress from '../../../content/PrismaProgress.json';
 import FigureGallery from '../../../components/viewers/FigureGallery';
 import PrismaFlow from './PrismaFlow';
@@ -22,7 +23,7 @@ export default function PrismaPage(){
     <section className="prisma-panel" aria-label={c.dashboard}>
       <h2>{c.dashboard}</h2><p>{c.scope}</p>
       <div className="prisma-metrics">{c.metrics.map((label,i)=><div className="prisma-metric" key={label}><strong data-testid={'prisma-metric-'+i}>{metrics[i]}</strong><span>{label}</span></div>)}</div>
-      <p className="prisma-current">{c.current}</p>
+      <p className="prisma-current">{c.current}</p><p>{language==='pt-BR'?normalization.pt:normalization.en}</p>
     </section>
     <section className="prisma-panel"><h2>{c.intro}</h2><p>{c.description}</p><ul className="prisma-goals">{c.goals.map(goal=><li key={goal}>{goal}</li>)}</ul><p>{c.goalNote}</p></section>
     <section className="prisma-panel"><h2>{c.flowTitle}</h2><p>{c.flowNote}</p><PrismaFlow phases={c.phases} nodes={c.nodes} branches={c.branches} label={c.flowTitle}/><FigureGallery ids={[2]}/><p>{c.terminology}</p><small>{c.adaptation}</small></section>

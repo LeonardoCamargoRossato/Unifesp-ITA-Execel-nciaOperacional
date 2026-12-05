@@ -120,12 +120,7 @@
     {
       "pt": "2026",
       "en": "2026",
-      "value": 143
-    },
-    {
-      "pt": "2027",
-      "en": "2027",
-      "value": 3
+      "value": 146
     }
   ],
   "uniqueYears": [
@@ -217,12 +212,7 @@
     {
       "pt": "2026",
       "en": "2026",
-      "value": 137
-    },
-    {
-      "pt": "2027",
-      "en": "2027",
-      "value": 3
+      "value": 140
     }
   ],
   "docTypes": [
@@ -895,8 +885,8 @@
       "countKey": "identified",
       "figures": [],
       "source": "Scopus — seis exportações, 02/12/2026",
-      "ptText": "Seis exportações da Scopus foram recebidas, com associação preliminar entre arquivos e consultas. Q01-A, Q02-A ampla e Web of Science não integram este recorte de 506 registros. Cada exportação original foi preservada.",
-      "enText": "Six Scopus exports were received, with preliminary mappings between files and queries. Q01-A, broad Q02-A and Web of Science are outside this 506-record subset. Each original export was preserved.",
+      "ptText": "Seis exportações da Scopus foram recebidas, com associação preliminar entre arquivos e consultas. Q01-A, Q02-A ampla e Web of Science não integram este recorte de 506 registros. Cada exportação original foi preservada. Padronização temporal (05/12/2026): três registros com ano bibliográfico original 2027 nas abas de aquisição Scopus foram atribuídos a 2026 para análise; um chegou à T03. Nenhuma exclusão adicional. O ano original permanece preservado para citação e auditoria.",
+      "enText": "Six Scopus exports were received, with preliminary mappings between files and queries. Q01-A, broad Q02-A and Web of Science are outside this 506-record subset. Each original export was preserved. Year normalization (2026-12-05): three records with original Scopus acquisition year 2027 were assigned to 2026 for analysis; one reached T03. No additional exclusions. The original year is retained for citation and audit.",
       "rows": "exports"
     },
     {
@@ -939,14 +929,11 @@
       "countKey": "candidates",
       "figures": [
         3,
-        4,
-        5,
-        6,
-        7
+        4
       ],
       "source": "Scopus — Gráficos - Triagem 03",
-      "ptText": "Os 217 candidatos foram classificados por título, keywords e abstract em sete áreas não exclusivas e quatro classes exclusivas A/B/C/D. As tags podem se sobrepor; a classe D permanece candidata fora do escopo, sem exclusão definitiva. Nenhum registro foi eliminado nesta etapa.",
-      "enText": "The 217 candidates were classified from title, keywords and abstract into seven overlapping themes and four exclusive relevance classes A/B/C/D. Tags may overlap; D remains a candidate outside scope, not a final exclusion. No record was eliminated at this stage.",
+      "ptText": "Os 217 candidatos foram classificados por título, keywords e abstract em sete áreas não exclusivas e quatro classes exclusivas A/B/C/D. As tags podem se sobrepor; a classe D permanece candidata fora do escopo, sem exclusão definitiva. Nenhum registro foi eliminado nesta etapa. Um registro teve o ano analítico normalizado para 2026; classificação e elegibilidade inalteradas.",
+      "enText": "The 217 candidates were classified from title, keywords and abstract into seven overlapping themes and four exclusive relevance classes A/B/C/D. Tags may overlap; D remains a candidate outside scope, not a final exclusion. No record was eliminated at this stage. One record's analysis year was normalized to 2026; classification and eligibility unchanged.",
       "rows": "classes"
     },
     {

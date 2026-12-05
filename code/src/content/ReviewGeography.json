@@ -934,12 +934,7 @@
     {
       "pt": "2026",
       "en": "2026",
-      "value": 68
-    },
-    {
-      "pt": "2027",
-      "en": "2027",
-      "value": 1
+      "value": 69
     }
   ],
   "method": "First listed author in Authors must match the first entry in Authors with affiliations; first listed affiliation country/territory, as reported in Scopus. USA normalized; unrecognized or unmatched values unknown. Journal country: partial verified ISSN lookup; unmatched records unknown (includes non-journal sources).",

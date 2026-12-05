@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "originalYear": 2027,
+  "analysisYear": 2026,
+  "counts": {
+    "raw": 3,
+    "unique": 3,
+    "candidates": 1,
+    "direct": 0,
+    "priority": 0
+  },
+  "policy": "Explicit research decision; preserve original bibliographic year. Not a claim of Scopus error.",
+  "evidence": "Year 2027 verified before screening in Scopus acquisition tabs Q02-B, Q03-A and Q02-A-R and in the preserved master snapshot; original CSV files not independently inspected.",
+  "pt": "Padronização temporal (05/12/2026): três registros com ano bibliográfico original 2027 nas abas de aquisição Scopus foram atribuídos a 2026 para análise; um chegou à T03. Nenhuma exclusão adicional. O ano original permanece preservado para citação e auditoria.",
+  "en": "Year normalization (2026-12-05): three records with original Scopus acquisition year 2027 were assigned to 2026 for analysis; one reached T03. No additional exclusions. The original year is retained for citation and audit."
+}
