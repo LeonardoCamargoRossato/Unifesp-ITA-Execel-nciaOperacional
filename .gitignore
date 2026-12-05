@@ -7,3 +7,9 @@ test-results/
 __pycache__/
 *.zip
 .DS_Store
+
+# Generated public previews (reproducible from approved PDF originals)
+code/public/assets/article-project/overview/previews/
+code/public/assets/systematic-review/workpaper/previews/
+code/public/assets/systematic-review/graphical-results/*/Figure*.png
+code/public/assets/systematic-review/graphical-results/*/Figure*.webp

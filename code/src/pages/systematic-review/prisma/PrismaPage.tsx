@@ -2,6 +2,7 @@ import {useLanguage,formatNumber} from '../../../locales/LanguageContext';
 import {PageHeading} from '../../../components/ui/Section';
 import content from '../../../content/PrismaContent.json';
 import progress from '../../../content/PrismaProgress.json';
+import FigureGallery from '../../../components/viewers/FigureGallery';
 import PrismaFlow from './PrismaFlow';
 import './Prisma.css';
 
@@ -24,7 +25,7 @@ export default function PrismaPage(){
       <p className="prisma-current">{c.current}</p>
     </section>
     <section className="prisma-panel"><h2>{c.intro}</h2><p>{c.description}</p><ul className="prisma-goals">{c.goals.map(goal=><li key={goal}>{goal}</li>)}</ul><p>{c.goalNote}</p></section>
-    <section className="prisma-panel"><h2>{c.flowTitle}</h2><p>{c.flowNote}</p><PrismaFlow phases={c.phases} nodes={c.nodes} branches={c.branches} label={c.flowTitle}/><p>{c.terminology}</p><small>{c.adaptation}</small></section>
+    <section className="prisma-panel"><h2>{c.flowTitle}</h2><p>{c.flowNote}</p><PrismaFlow phases={c.phases} nodes={c.nodes} branches={c.branches} label={c.flowTitle}/><FigureGallery ids={[2]}/><p>{c.terminology}</p><small>{c.adaptation}</small></section>
     <section><h2>{c.stepsTitle}</h2><p>{c.stepsNote}</p><div className="prisma-steps">
       {c.steps.map((step,i)=><details className="prisma-step" key={step.id} data-stage={step.id} id={'prisma-'+step.id}><summary><span className="prisma-index">{formatNumber(i+1,language,2)}</span><span className="prisma-step-heading"><strong>{step.title}</strong><small>{step.details[1]}</small></span><span className={'prisma-status '+step.status}>{c.statuses[step.status as keyof typeof c.statuses]}</span><span className="prisma-chevron" aria-hidden="true">⌄</span></summary>
       <div className="prisma-details"><dl>{c.fields.map((field,j)=><div key={field}><dt>{field}</dt><dd>{step.details[j]}</dd></div>)}</dl>
