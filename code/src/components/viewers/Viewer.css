@@ -2,3 +2,14 @@
 
 /* Keep expansion visible over the document, without covering original hyperlink zones. */
 .review-pdf-actions .review-expand{position:absolute;top:.65rem;right:.65rem;z-index:2;opacity:.85;box-shadow:0 2px 8px #102b4633}.review-pdf:hover .review-expand,.review-expand:focus-visible{opacity:1}.review-pdf:has(.landscape) .review-expand{top:.65rem;right:.65rem;max-width:45%;line-height:1.2;font-size:.74rem}@media(max-width:600px){.review-pdf-actions .review-expand{position:static;max-width:none!important;opacity:1}}
+
+/* LCR shared icon and gesture surfaces. */
+.lcr-icon{display:inline-block;flex:none;vertical-align:middle;pointer-events:none}
+.review-viewer-toolbar button,.review-viewer-toolbar a{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:34px}
+.review-gesture-stage{touch-action:none;user-select:none;cursor:grab;overscroll-behavior:contain}
+.review-gesture-stage:active{cursor:grabbing}
+.review-figure-stage{padding:0;overflow:auto}
+.review-figure-canvas{display:flex;align-items:center;justify-content:center;flex:none}
+.review-figure-canvas img{max-width:none;max-height:none;object-fit:contain;pointer-events:none;user-select:none;flex:none}
+.review-pdf-actions a,.review-pdf-actions button{align-items:center;gap:.3rem}
+@media(pointer:coarse){.review-viewer-toolbar button,.review-viewer-toolbar a{min-width:44px;min-height:44px}}
