@@ -1,0 +1,5 @@
+# Review focus and temporal cutoff
+
+2026-12-05. Source of truth: original Scopus exports and consolidated workbook preserved in private Drive. The historical aggregates show three unique future-year records, one of which reached T01–T03; none reached T04/T05. The requested cutoff is bibliographic year <= 2026. The interactive histogram and historical timeline bar charts omit future years, with an explicit note that counts, country/subject and classification aggregates are not yet reconciled. This is an interim display-only correction, not a completed exclusion. Do not edit totals by subtracting records from arbitrary categories. Recalculate all affected aggregates, PRISMA, figures and workpaper using the original row-level decisions; preserve source exports and audit trail. No PDF assets deleted or modified.
+
+Focused comparison reuses the existing accessible dialog, holds selectors in place, uses equal-size cards and starts the year scroll at the right edge. The four supplementary charts are separate and limited to T05 in the current view. Historical T05 charts use the same four components; original PDF remains a historical snapshot.
