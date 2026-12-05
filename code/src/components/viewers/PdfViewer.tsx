@@ -1,6 +1,8 @@
-import {useEffect,useRef,useState,type ReactNode,type TouchEvent} from 'react';
+import {useEffect,useRef,useState,type ReactNode} from 'react';
 import {useLanguage} from '../../locales/LanguageContext';
 import './Viewer.css';
+import {LcrIcon,iconSymbol} from '../ui/LcrIcon';
+import {useViewerGestures} from './ViewerGestures';
 const base=import.meta.env.BASE_URL;
 type PageLink={rect:number[];href:string};
 const seminarLinks:PageLink[]=[
@@ -24,11 +26,11 @@ export function ViewerDialog({title,onClose,children}:{title:string;onClose:()=>
  const full=()=>{const el=ref.current;if(document.fullscreenElement===el)void document.exitFullscreen().catch(()=>{});else if(el?.requestFullscreen)void el.requestFullscreen().catch(()=>{});};
  return <dialog ref={ref} className="review-viewer-dialog" aria-label={title} onCancel={e=>{e.preventDefault();onClose()}}>{children(full)}</dialog>
 }
-export function ViewerButton({label,symbol,onClick,disabled=false}:{label:string;symbol:string;onClick:()=>void;disabled?:boolean}){return <button type="button" aria-label={label} title={label} disabled={disabled} onClick={onClick}>{symbol}</button>}
-export function usePinch(setZoom:(z:number)=>void,zoom:number){
- const pinch=useRef<{distance:number;zoom:number}|null>(null);
- const distance=(e:TouchEvent)=>Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
- return {onTouchStart:(e:TouchEvent)=>{if(e.touches.length===2)pinch.current={distance:distance(e),zoom}},onTouchMove:(e:TouchEvent)=>{if(e.touches.length===2&&pinch.current&&pinch.current.distance>0)setZoom(Math.max(50,Math.min(300,Math.round(pinch.current.zoom*distance(e)/pinch.current.distance))))},onTouchEnd:()=>{pinch.current=null}};
+export function ViewerButton({label,symbol,onClick,disabled=false}:{label:string;symbol:string;onClick:()=>void;disabled?:boolean}){
+ const {t,language}=useLanguage(),full=label===t.viewerFull,[isFull,setFull]=useState(false);
+ useEffect(()=>{if(!full)return;const update=()=>setFull(Boolean(document.fullscreenElement));update();document.addEventListener('fullscreenchange',update);return()=>document.removeEventListener('fullscreenchange',update)},[full]);
+ const name=full&&isFull?(language==='pt-BR'?'Sair da tela cheia':'Exit full screen'):label;
+ return <button type="button" aria-label={name} title={name} disabled={disabled} onClick={onClick}>{full&&isFull?<LcrIcon name="restore"/>:iconSymbol(symbol)}</button>
 }
 function PdfPages({kind,title,zoom,expand}:{kind:keyof typeof pdfDocuments;title:string;zoom:number;expand?:()=>void}){
  const {t}=useLanguage();const d=pdfDocuments[kind];return <>{Array.from({length:d.pages},(_,i)=><div key={i} className="review-pdf-sheet" data-page={i+1} style={{aspectRatio:d.ratio,width:zoom+'%'}} onClick={expand}>
@@ -39,14 +41,14 @@ function PdfPages({kind,title,zoom,expand}:{kind:keyof typeof pdfDocuments;title
 export default function PdfViewer({kind,title}:{kind:keyof typeof pdfDocuments;title:string}){
  const {t}=useLanguage(),d=pdfDocuments[kind],pdf=base+d.root+d.filename;
  const [open,setOpen]=useState(false),[zoom,setZoom]=useState(100),[page,setPage]=useState(1),[native,setNative]=useState(false);
- const inline=useRef<HTMLDivElement>(null),reader=useRef<HTMLDivElement>(null),current=useRef(1);const pinch=usePinch(setZoom,zoom);
+ const inline=useRef<HTMLDivElement>(null),reader=useRef<HTMLDivElement>(null),current=useRef(1);const gestures=useViewerGestures(reader,setZoom,zoom,open&&!native);
  const scrollPage=(el:HTMLDivElement|null,n:number)=>{const item=el?.querySelector<HTMLElement>('[data-page="'+n+'"]');if(el&&item)el.scrollTo({top:el.scrollTop+item.getBoundingClientRect().top-el.getBoundingClientRect().top,behavior:'instant'})};
  const onScroll=(el:HTMLDivElement|null,modal:boolean)=>{if(!el)return;const top=el.getBoundingClientRect().top+24;const nodes=Array.from(el.querySelectorAll<HTMLElement>('[data-page]'));const selected=el.scrollHeight-el.scrollTop-el.clientHeight<2?nodes[nodes.length-1]:nodes.find(x=>x.getBoundingClientRect().bottom>top);if(selected){current.current=Number(selected.dataset.page);if(modal)setPage(current.current)}};
  const expand=()=>{setZoom(100);setNative(false);setPage(current.current);setOpen(true)};
  useEffect(()=>{if(open&&!native)scrollPage(reader.current,current.current)},[open,native]);
  const navigate=(delta:number)=>{const n=Math.max(1,Math.min(d.pages,page+delta));current.current=n;setPage(n);scrollPage(reader.current,n)};
  const close=()=>{setOpen(false);scrollPage(inline.current,current.current)};
- return <div className="review-pdf" data-document={kind}><div className={'review-pdf-inline '+(kind==='seminar'?'landscape':'')} ref={inline} onScroll={()=>onScroll(inline.current,false)}><PdfPages kind={kind} title={title} zoom={100} expand={expand}/></div><div className="review-pdf-actions"><button className="review-expand" onClick={expand}>{t.viewerExpand}{' ↗'}</button><a href={pdf} target="_blank" rel="noopener noreferrer">{t.viewerOriginal}{' ↗'}</a><a href={pdf} download={d.filename}>{t.viewerDownload}</a></div>
- {open&&<ViewerDialog title={title} onClose={close}>{full=><><div className="review-viewer-toolbar"><strong>{title}</strong><span aria-live="polite">{t.viewerPage}{' '}{page}{' / '}{d.pages}</span><ViewerButton label={t.viewerPrev} symbol="‹" disabled={page<=1||native} onClick={()=>navigate(-1)}/><ViewerButton label={t.viewerNext} symbol="›" disabled={page>=d.pages||native} onClick={()=>navigate(1)}/><ViewerButton label={t.viewerZoomOut} symbol="−" disabled={native||zoom<=50} onClick={()=>setZoom(z=>Math.max(50,z-25))}/><ViewerButton label={t.viewerFit} symbol={zoom+'%'} disabled={native} onClick={()=>setZoom(100)}/><ViewerButton label={t.viewerZoomIn} symbol="+" disabled={native||zoom>=300} onClick={()=>setZoom(z=>Math.min(300,z+25))}/><button onClick={()=>setNative(x=>!x)}>{native?t.viewerPreview:t.viewerOriginal}</button><a href={pdf+'#page='+page} target="_blank" rel="noopener noreferrer" aria-label={t.viewerNewTab} title={t.viewerNewTab}>{'↗'}</a><a href={pdf} download={d.filename} aria-label={t.viewerDownload} title={t.viewerDownload}>{'↓'}</a><ViewerButton label={t.viewerFull} symbol="⛶" onClick={full}/><ViewerButton label={t.viewerClose} symbol="×" onClick={close}/></div>
- {native?<iframe className="review-native-pdf" src={pdf+'#page='+page+'&view=FitH'} title={title}/>:<div ref={reader} className="review-pdf-reader" onScroll={()=>onScroll(reader.current,true)} {...pinch}><PdfPages kind={kind} title={title} zoom={zoom}/></div>}</>}</ViewerDialog>}</div>
+ return <div className="review-pdf" data-document={kind}><div className={'review-pdf-inline '+(kind==='seminar'?'landscape':'')} ref={inline} onScroll={()=>onScroll(inline.current,false)}><PdfPages kind={kind} title={title} zoom={100} expand={expand}/></div><div className="review-pdf-actions"><button className="review-expand" onClick={expand}>{t.viewerExpand} <LcrIcon name="expand"/></button><a href={pdf} target="_blank" rel="noopener noreferrer">{t.viewerOriginal} <LcrIcon name="external"/></a><a href={pdf} download={d.filename}>{t.viewerDownload}</a></div>
+ {open&&<ViewerDialog title={title} onClose={close}>{full=><><div className="review-viewer-toolbar"><strong>{title}</strong><span aria-live="polite">{t.viewerPage}{' '}{page}{' / '}{d.pages}</span><ViewerButton label={t.viewerPrev} symbol="‹" disabled={page<=1||native} onClick={()=>navigate(-1)}/><ViewerButton label={t.viewerNext} symbol="›" disabled={page>=d.pages||native} onClick={()=>navigate(1)}/><ViewerButton label={t.viewerZoomOut} symbol="−" disabled={native||zoom<=50} onClick={()=>setZoom(z=>Math.max(50,z-25))}/><ViewerButton label={t.viewerFit} symbol={zoom+'%'} disabled={native} onClick={()=>setZoom(100)}/><ViewerButton label={t.viewerZoomIn} symbol="+" disabled={native||zoom>=300} onClick={()=>setZoom(z=>Math.min(300,z+25))}/><button onClick={()=>setNative(x=>!x)}>{native?t.viewerPreview:t.viewerOriginal}</button><a href={pdf+'#page='+page} target="_blank" rel="noopener noreferrer" aria-label={t.viewerNewTab} title={t.viewerNewTab}><LcrIcon name="external"/></a><a href={pdf} download={d.filename} aria-label={t.viewerDownload} title={t.viewerDownload}><LcrIcon name="download"/></a><ViewerButton label={t.viewerFull} symbol="⛶" onClick={full}/><ViewerButton label={t.viewerClose} symbol="×" onClick={close}/></div>
+ {native?<iframe className="review-native-pdf" src={pdf+'#page='+page+'&view=FitH'} title={title}/>:<div ref={reader} className="review-pdf-reader review-gesture-stage" onScroll={()=>onScroll(reader.current,true)} {...gestures}><PdfPages kind={kind} title={title} zoom={zoom}/></div>}</>}</ViewerDialog>}</div>
 }
