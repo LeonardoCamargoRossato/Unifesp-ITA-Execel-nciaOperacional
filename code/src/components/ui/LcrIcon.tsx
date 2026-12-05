@@ -1,5 +1,5 @@
 import type {ReactNode} from 'react';
-import iconCatalogData from './IconCatalog.generated';
+import iconCatalogData from './IconCatalogGenerated';
 export const iconCatalog=iconCatalogData;
 export type IconName=typeof iconCatalog[number]['id'];
 const legacy:Record<string,IconName>={'×':'close','−':'minus','+':'plus','‹':'previous','›':'next','⛶':'expand','ⓘ':'info','↓':'download','↗':'external','⌄':'down','✓':'check','↑':'up','↕':'sort'};

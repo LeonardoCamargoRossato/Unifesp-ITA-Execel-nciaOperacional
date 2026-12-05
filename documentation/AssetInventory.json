@@ -1927,7 +1927,7 @@
     "access": "public",
     "original": "code/public/assets/icons/IconCatalog.json",
     "derivatives": [
-      "code/src/components/ui/IconCatalog.generated.ts"
+      "code/src/components/ui/IconCatalogGenerated.ts"
     ],
     "authorship": "LCR Framework",
     "githubPath": "code/public/assets/icons/IconCatalog.json",
