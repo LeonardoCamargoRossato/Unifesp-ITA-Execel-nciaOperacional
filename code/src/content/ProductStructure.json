@@ -4,6 +4,11 @@
       "id": "article-project",
       "order": 4,
       "labelKey": "articleProject"
+    },
+    {
+      "id": "systematic-review",
+      "order": 6,
+      "labelKey": "systematicReview"
     }
   ],
   "pages": [
@@ -83,6 +88,18 @@
       "navigation": "side",
       "assetException": "Página textual sem raster próprio",
       "labelKey": "inventory"
+    },
+    {
+      "id": "prisma-methodology",
+      "parentId": "systematic-review",
+      "order": 1,
+      "route": "/revisao-sistematica/prisma",
+      "page": "pages/systematic-review/prisma/PrismaPage.tsx",
+      "assetIds": [],
+      "aliases": [],
+      "navigation": "side",
+      "assetException": "Diagrama vetorial inline e texto responsivo, sem raster ou arquivo externo.",
+      "labelKey": "prismaMethodology"
     }
   ]
 }

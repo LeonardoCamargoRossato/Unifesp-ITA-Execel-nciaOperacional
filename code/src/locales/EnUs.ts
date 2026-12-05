@@ -1,5 +1,7 @@
 import type {Dictionary} from './PtBr';
 export const enUs: Dictionary = {
+  "systematicReview": "Systematic Review",
+  "prismaMethodology": "PRISMA Methodology",
   "home": "Home",
   "about": "About the author",
   "learn": "Learn more",

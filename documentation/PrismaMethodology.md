@@ -1,0 +1,3 @@
+# Revisão Sistemática — Metodologia PRISMA
+
+Baseline: fce69dd852832ad89d264921b30f8e8ee9c4fab5. Escopo autorizado: uma nova página, grupo no menu lateral principal, dados agregados fornecidos no briefing e referências PRISMA 2020. Verde e branco restritos à nova página. Fluxo adaptado com caixas HTML e conectores SVG inline para legibilidade mobile; sem recurso gráfico externo ou raster. Não há novo serviço, dependência, alteração de permissões ou decisão arquitetural significativa que exija ADR. Dados de Scopus são informados pelo responsável, não reprocessados pelo Builder. Contagens de outras fases permanecem desconhecidas. Sem publicação de exportações, abstracts ou planilha de auditoria. O Quality Gate existente permanece obrigatório.

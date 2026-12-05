@@ -1,0 +1,484 @@
+{
+  "pt": {
+    "intro": "PRISMA — Preferred Reporting Items for Systematic Reviews and Meta-Analyses",
+    "description": "PRISMA 2020 é uma diretriz internacional para o relato transparente, completo e rastreável de revisões sistemáticas. Não constitui, isoladamente, toda a metodologia científica: organiza o relato dos procedimentos adotados.",
+    "goals": [
+      "Transparência científica",
+      "Reprodutibilidade",
+      "Rastreabilidade das decisões",
+      "Redução de vieses",
+      "Documentação dos critérios de seleção",
+      "Comunicação dos resultados"
+    ],
+    "goalNote": "O relato transparente ajuda a identificar e mitigar vieses; a diretriz, por si só, não garante sua ausência.",
+    "dashboard": "Acompanhamento da coleta Scopus",
+    "scope": "Indicadores parciais, exclusivos dos arquivos recebidos da Scopus. Não representam o total da revisão.",
+    "current": "Etapa atual: deduplicação dos arquivos Scopus concluída; triagem científica pendente.",
+    "metrics": [
+      "Registros identificados",
+      "Duplicatas removidas",
+      "Registros disponíveis para triagem",
+      "Estudos incluídos na revisão"
+    ],
+    "unknown": "Ainda não determinado",
+    "exports": "Exportações Scopus",
+    "flowTitle": "Fluxograma PRISMA 2020",
+    "flowNote": "Adaptação didática do fluxo para buscas em bases e registros. Contagens definitivas não disponíveis; os indicadores acima são apenas da Scopus.",
+    "phases": [
+      "Identificação",
+      "Triagem",
+      "Elegibilidade",
+      "Inclusão"
+    ],
+    "nodes": [
+      "Registros identificados em bases bibliográficas",
+      "Registros submetidos à triagem de títulos e resumos",
+      "Relatórios procurados para recuperação",
+      "Relatórios avaliados para elegibilidade",
+      "Estudos incluídos na revisão e respectivos relatórios"
+    ],
+    "branches": [
+      "Registros removidos antes da triagem: duplicatas e outras remoções, se aplicáveis",
+      "Registros excluídos na triagem",
+      "Relatórios não recuperados",
+      "Relatórios excluídos, com motivos documentados"
+    ],
+    "terminology": "Registros são referências bibliográficas; relatórios são documentos que descrevem estudos; um estudo pode ter mais de um relatório.",
+    "stepsTitle": "Etapas metodológicas",
+    "stepsNote": "12 etapas do projeto, não uma checklist oficial de 12 itens do PRISMA. Expanda cada etapa para consultar os procedimentos.",
+    "fields": [
+      "Definição",
+      "Objetivo",
+      "Procedimentos",
+      "Critérios aplicáveis",
+      "Resultados esperados",
+      "Situação atual"
+    ],
+    "statuses": {
+      "complete": "Concluído",
+      "partial": "Parcial / preliminar",
+      "pending": "Pendente"
+    },
+    "question": "Como a Excelência Operacional pode contribuir para o desenvolvimento e a industrialização das tecnologias quânticas e de que maneira essas tecnologias poderão transformar os próprios modelos de gestão?",
+    "duplicateLabels": [
+      "Por EID",
+      "Adicional por DOI",
+      "Adicional por equivalência bibliográfica",
+      "Total removido",
+      "Registros restantes",
+      "Percentual removido"
+    ],
+    "axes": [
+      "E1: algoritmos quânticos aplicados à gestão operacional (contextual).",
+      "E2: Excelência Operacional aplicada à industrialização quântica (prioritário).",
+      "E3: transformação dos paradigmas de gestão (prioritário)."
+    ],
+    "refs": "Referências oficiais",
+    "links": [
+      "Site PRISMA",
+      "Artigo PRISMA 2020 (BMJ)",
+      "Modelo de fluxograma PRISMA 2020",
+      "Licença CC BY 4.0"
+    ],
+    "adaptation": "Diagrama adaptado de PRISMA 2020 (CC BY 4.0); organização visual e textos didáticos próprios.",
+    "steps": [
+      {
+        "id": "question",
+        "status": "complete",
+        "title": "Definição da pergunta central",
+        "details": [
+          "Delimitação do problema científico investigado.",
+          "Delimitar o problema científico investigado.",
+          "Definir o objeto de estudo, delimitação temática, objetivo geral e objetivos específicos; identificar possíveis lacunas científicas.",
+          "Clareza, delimitação e possibilidade de investigação.",
+          "Pergunta científica clara e investigável.",
+          "Pergunta central definida."
+        ]
+      },
+      {
+        "id": "search",
+        "status": "partial",
+        "title": "Definição das bases e equações de busca",
+        "details": [
+          "Planejamento da busca bibliográfica.",
+          "Estabelecer uma estratégia transparente e reproduzível.",
+          "Selecionar Scopus e Web of Science; definir palavras-chave, operadores AND, OR e NOT e campos; realizar testes exploratórios, refinar equações e registrar datas e filtros.",
+          "Scopus TITLE-ABS-KEY pesquisa título, resumo e palavras-chave. Web of Science TS (Topic) pesquisa título, resumo, palavras-chave de autor e Keywords Plus. As sintaxes e coberturas não são idênticas.",
+          "Estratégia de busca documentada.",
+          "Estratégia preliminar definida."
+        ]
+      },
+      {
+        "id": "criteria",
+        "status": "partial",
+        "title": "Critérios de inclusão e exclusão",
+        "details": [
+          "Regras explícitas para seleção.",
+          "Selecionar estudos relevantes por critérios previamente estabelecidos.",
+          "Definir pertinência temática, tipos de documentos, idiomas e períodos quando aplicáveis, disponibilidade de informações e relação com a pergunta; registrar motivos de exclusão.",
+          "Excluir trabalhos fora do escopo; finalizar critérios antes da triagem definitiva, sem tratar propostas como decisões finais.",
+          "Critérios documentados e aplicáveis de forma consistente.",
+          "Critérios preliminarmente definidos; decisão final pendente."
+        ]
+      },
+      {
+        "id": "collect",
+        "status": "partial",
+        "title": "Identificação e coleta dos artigos",
+        "details": [
+          "Reunião dos registros retornados pelas buscas.",
+          "Reunir registros bibliográficos rastreáveis.",
+          "Executar equações, exportar metadados, preservar arquivos originais, registrar fontes, consolidar bases e controlar quantidades.",
+          "Metadados: DOI, identificadores bibliográficos, título, resumo, autores, ano, periódico, palavras-chave, afiliações, citações e referências.",
+          "Coleção bibliográfica com origem e quantidades registradas.",
+          "Coleta parcial da Scopus; Web of Science ainda não incorporada."
+        ]
+      },
+      {
+        "id": "dedup",
+        "status": "complete",
+        "title": "Remoção de duplicatas",
+        "details": [
+          "Identificação de registros equivalentes.",
+          "Evitar contabilizar um documento mais de uma vez.",
+          "Comparar DOI, Scopus EID, títulos, autores, ano e demais metadados; verificar casos ambíguos.",
+          "Preservar originais e a trilha de auditoria; revisar equivalências bibliográficas.",
+          "Conjunto sem duplicatas identificadas, com decisões rastreáveis.",
+          "Concluído para as seis exportações da Scopus; originais preservados e aba de auditoria existente. Deduplicação entre bases após incorporar Web of Science."
+        ]
+      },
+      {
+        "id": "screen",
+        "status": "pending",
+        "title": "Triagem de títulos e resumos",
+        "details": [
+          "Seleção preliminar de documentos potencialmente relevantes.",
+          "Identificar documentos relevantes para a pergunta central.",
+          "Ler títulos e resumos, aplicar critérios, classificar, identificar casos duvidosos e registrar decisões.",
+          "Classificar como incluir, excluir ou avaliação adicional; usar critérios definitivos.",
+          "Documentos selecionados para recuperação dos textos completos.",
+          "Triagem científica pendente."
+        ]
+      },
+      {
+        "id": "retrieve",
+        "status": "pending",
+        "title": "Recuperação dos textos completos",
+        "details": [
+          "Obtenção dos relatórios integrais.",
+          "Obter os textos integrais selecionados.",
+          "Localizar pelo DOI, acesso institucional, Portal de Periódicos CAPES, repositórios científicos e versões de acesso aberto.",
+          "Registrar relatórios não recuperados, sem confundi-los com exclusões por elegibilidade.",
+          "Relatórios disponíveis para avaliação integral.",
+          "Pendente."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "status": "pending",
+        "title": "Avaliação de elegibilidade",
+        "details": [
+          "Avaliação dos documentos em texto completo.",
+          "Verificar se cada documento atende aos critérios científicos.",
+          "Ler integralmente, avaliar pertinência, identificar contribuições, verificar critérios e registrar motivos de exclusão; tratar divergências entre avaliadores.",
+          "Aplicar critérios explícitos e registrar motivos de exclusão.",
+          "Seleção dos estudos elegíveis.",
+          "Pendente."
+        ]
+      },
+      {
+        "id": "quality",
+        "status": "pending",
+        "title": "Avaliação da qualidade científica",
+        "details": [
+          "Análise da robustez e limitações das evidências.",
+          "Avaliar a qualidade das evidências.",
+          "Examinar desenho metodológico, qualidade das evidências, limitações experimentais, reprodutibilidade e possíveis vieses; distinguir evidências empíricas, simulações e proposições conceituais.",
+          "Selecionar ferramenta adequada ao tipo de estudo; não usar exclusivamente citações como medida de qualidade.",
+          "Avaliação crítica e documentada das evidências.",
+          "Pendente."
+        ]
+      },
+      {
+        "id": "extract",
+        "status": "pending",
+        "title": "Inclusão e extração de dados",
+        "details": [
+          "Estruturação do corpus final.",
+          "Estruturar sistematicamente informações dos estudos incluídos.",
+          "Consolidar corpus, construir matriz de extração e identificar tecnologias, metodologias, indicadores de desempenho, resultados, limitações e contribuições.",
+          "Campos de extração consistentes e vinculados à pergunta central.",
+          "Base científica estruturada para análise.",
+          "Pendente."
+        ]
+      },
+      {
+        "id": "synthesis",
+        "status": "pending",
+        "title": "Síntese e análise dos resultados",
+        "details": [
+          "Organização das evidências em conhecimento científico.",
+          "Transformar evidências em conhecimento organizado.",
+          "Considerar bibliometria, evolução temporal, periódicos, redes de palavras-chave e coautoria, análise temática, comparação de metodologias, lacunas e modelos conceituais.",
+          "Priorizar os eixos E2 e E3; E1 é predominantemente contextual.",
+          "Síntese científica alinhada aos três eixos.",
+          "Pendente."
+        ]
+      },
+      {
+        "id": "writing",
+        "status": "pending",
+        "title": "Redação do artigo científico",
+        "details": [
+          "Comunicação dos procedimentos e resultados.",
+          "Comunicar os resultados de modo fundamentado, transparente e reproduzível.",
+          "Estruturar introdução, fundamentação teórica, metodologia, resultados, discussão, limitações, conclusões e referências.",
+          "Incorporar posteriormente a checklist oficial PRISMA 2020 para conferência da redação.",
+          "Artigo científico com relato completo e rastreável.",
+          "Pendente."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "PRISMA — Preferred Reporting Items for Systematic Reviews and Meta-Analyses",
+    "description": "PRISMA 2020 is an international guideline for transparent, complete and traceable reporting of systematic reviews. It is not, on its own, the entire scientific methodology: it organizes reporting of the procedures adopted.",
+    "goals": [
+      "Scientific transparency",
+      "Reproducibility",
+      "Traceability of decisions",
+      "Bias reduction",
+      "Documentation of selection criteria",
+      "Communication of results"
+    ],
+    "goalNote": "Transparent reporting helps identify and mitigate bias; the guideline itself does not guarantee its absence.",
+    "dashboard": "Scopus collection tracking",
+    "scope": "Partial indicators exclusively from the received Scopus files. They do not represent the entire review.",
+    "current": "Current stage: Scopus file deduplication completed; scientific screening pending.",
+    "metrics": [
+      "Identified records",
+      "Duplicates removed",
+      "Records available for screening",
+      "Studies included in the review"
+    ],
+    "unknown": "Not yet determined",
+    "exports": "Scopus exports",
+    "flowTitle": "PRISMA 2020 flow diagram",
+    "flowNote": "Educational adaptation of the flow for database and register searches. Definitive counts are unavailable; the indicators above refer only to Scopus.",
+    "phases": [
+      "Identification",
+      "Screening",
+      "Eligibility",
+      "Inclusion"
+    ],
+    "nodes": [
+      "Records identified in bibliographic databases",
+      "Records screened by title and abstract",
+      "Reports sought for retrieval",
+      "Reports assessed for eligibility",
+      "Studies included in the review and their reports"
+    ],
+    "branches": [
+      "Records removed before screening: duplicates and other removals, if applicable",
+      "Records excluded during screening",
+      "Reports not retrieved",
+      "Reports excluded, with documented reasons"
+    ],
+    "terminology": "Records are bibliographic references; reports are documents describing studies; a study may have multiple reports.",
+    "stepsTitle": "Methodological stages",
+    "stepsNote": "12 project stages, not an official 12-item PRISMA checklist. Expand each stage to view procedures.",
+    "fields": [
+      "Definition",
+      "Objective",
+      "Procedures",
+      "Applicable criteria",
+      "Expected results",
+      "Current situation"
+    ],
+    "statuses": {
+      "complete": "Completed",
+      "partial": "Partial / preliminary",
+      "pending": "Pending"
+    },
+    "question": "How can Operational Excellence contribute to the development and industrialization of quantum technologies, and how might these technologies transform management models themselves?",
+    "duplicateLabels": [
+      "By EID",
+      "Additional by DOI",
+      "Additional by bibliographic equivalence",
+      "Total removed",
+      "Remaining records",
+      "Percentage removed"
+    ],
+    "axes": [
+      "E1: quantum algorithms applied to operational management (contextual).",
+      "E2: Operational Excellence applied to quantum industrialization (priority).",
+      "E3: transformation of management paradigms (priority)."
+    ],
+    "refs": "Official references",
+    "links": [
+      "PRISMA website",
+      "PRISMA 2020 article (BMJ)",
+      "PRISMA 2020 flow diagram template",
+      "CC BY 4.0 license"
+    ],
+    "adaptation": "Diagram adapted from PRISMA 2020 (CC BY 4.0); original visual organization and educational wording.",
+    "steps": [
+      {
+        "id": "question",
+        "status": "complete",
+        "title": "Definition of the central question",
+        "details": [
+          "Definition of the scientific problem under investigation.",
+          "Define the scientific problem under investigation.",
+          "Define the object of study, thematic scope, general and specific objectives; identify potential scientific gaps.",
+          "Clarity, scope and feasibility of investigation.",
+          "A clear and researchable scientific question.",
+          "Central question defined."
+        ]
+      },
+      {
+        "id": "search",
+        "status": "partial",
+        "title": "Definition of databases and search queries",
+        "details": [
+          "Planning the bibliographic search.",
+          "Establish a transparent, reproducible strategy.",
+          "Select Scopus and Web of Science; define keywords, AND, OR and NOT operators and fields; run exploratory searches, refine queries and record dates and filters.",
+          "Scopus TITLE-ABS-KEY searches titles, abstracts and keywords. Web of Science TS (Topic) searches titles, abstracts, author keywords and Keywords Plus. Syntax and coverage are not identical.",
+          "Documented search strategy.",
+          "Preliminary strategy defined."
+        ]
+      },
+      {
+        "id": "criteria",
+        "status": "partial",
+        "title": "Inclusion and exclusion criteria",
+        "details": [
+          "Explicit selection rules.",
+          "Select relevant studies using predefined criteria.",
+          "Define thematic relevance, document types, languages and periods where applicable, information availability and relation to the question; record exclusion reasons.",
+          "Exclude out-of-scope work; finalize criteria before definitive screening, without treating proposals as final decisions.",
+          "Documented criteria that can be consistently applied.",
+          "Criteria preliminarily defined; final decision pending."
+        ]
+      },
+      {
+        "id": "collect",
+        "status": "partial",
+        "title": "Identification and collection of articles",
+        "details": [
+          "Gathering records returned by searches.",
+          "Gather traceable bibliographic records.",
+          "Run queries, export metadata, preserve original files, record sources, consolidate databases and track quantities.",
+          "Metadata: DOI, bibliographic identifiers, title, abstract, authors, year, journal, keywords, affiliations, citations and references.",
+          "Bibliographic collection with provenance and counts recorded.",
+          "Partial Scopus collection; Web of Science not yet incorporated."
+        ]
+      },
+      {
+        "id": "dedup",
+        "status": "complete",
+        "title": "Duplicate removal",
+        "details": [
+          "Identification of equivalent records.",
+          "Avoid counting the same document more than once.",
+          "Compare DOI, Scopus EID, titles, authors, year and other metadata; review ambiguous cases.",
+          "Preserve originals and the audit trail; review bibliographic equivalence.",
+          "A dataset with identified duplicates removed and traceable decisions.",
+          "Completed for the six Scopus exports; originals preserved and an audit tab exists. Cross-database deduplication follows Web of Science integration."
+        ]
+      },
+      {
+        "id": "screen",
+        "status": "pending",
+        "title": "Title and abstract screening",
+        "details": [
+          "Preliminary selection of potentially relevant documents.",
+          "Identify documents relevant to the central question.",
+          "Read titles and abstracts, apply criteria, classify, identify uncertain cases and record decisions.",
+          "Classify as include, exclude or further assessment; use finalized criteria.",
+          "Documents selected for full-text retrieval.",
+          "Scientific screening pending."
+        ]
+      },
+      {
+        "id": "retrieve",
+        "status": "pending",
+        "title": "Full-text retrieval",
+        "details": [
+          "Obtaining complete reports.",
+          "Obtain selected full texts.",
+          "Locate via DOI, institutional access, CAPES journal portal, scientific repositories and open-access versions.",
+          "Record reports not retrieved, separately from eligibility exclusions.",
+          "Reports available for full-text assessment.",
+          "Pending."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "status": "pending",
+        "title": "Eligibility assessment",
+        "details": [
+          "Assessment of full-text documents.",
+          "Verify whether each document meets the scientific criteria.",
+          "Read full texts, assess relevance, identify contributions, verify criteria and record exclusion reasons; address reviewer disagreements.",
+          "Apply explicit criteria and record exclusion reasons.",
+          "Selection of eligible studies.",
+          "Pending."
+        ]
+      },
+      {
+        "id": "quality",
+        "status": "pending",
+        "title": "Scientific quality assessment",
+        "details": [
+          "Assessment of evidence robustness and limitations.",
+          "Assess evidence quality.",
+          "Examine study design, evidence quality, experimental limitations, reproducibility and potential biases; distinguish empirical evidence, simulations and conceptual proposals.",
+          "Select a tool suited to the study type; do not rely solely on citation counts as a quality measure.",
+          "Documented critical assessment of evidence.",
+          "Pending."
+        ]
+      },
+      {
+        "id": "extract",
+        "status": "pending",
+        "title": "Inclusion and data extraction",
+        "details": [
+          "Structuring the final corpus.",
+          "Systematically structure information from included studies.",
+          "Consolidate the corpus, build an extraction matrix and identify technologies, methods, performance indicators, results, limitations and contributions.",
+          "Consistent extraction fields linked to the central question.",
+          "Structured scientific dataset for analysis.",
+          "Pending."
+        ]
+      },
+      {
+        "id": "synthesis",
+        "status": "pending",
+        "title": "Synthesis and analysis of results",
+        "details": [
+          "Organization of evidence into scientific knowledge.",
+          "Transform evidence into organized knowledge.",
+          "Consider bibliometrics, temporal trends, journals, keyword and coauthorship networks, thematic analysis, comparison of methods, gaps and conceptual models.",
+          "Prioritize themes E2 and E3; E1 is primarily contextual.",
+          "Scientific synthesis aligned with the three themes.",
+          "Pending."
+        ]
+      },
+      {
+        "id": "writing",
+        "status": "pending",
+        "title": "Scientific article writing",
+        "details": [
+          "Communication of procedures and results.",
+          "Communicate results in a well-founded, transparent and reproducible manner.",
+          "Structure introduction, theoretical background, methodology, results, discussion, limitations, conclusions and references.",
+          "Later incorporate the official PRISMA 2020 checklist to verify reporting.",
+          "Scientific article with complete, traceable reporting.",
+          "Pending."
+        ]
+      }
+    ]
+  }
+}
