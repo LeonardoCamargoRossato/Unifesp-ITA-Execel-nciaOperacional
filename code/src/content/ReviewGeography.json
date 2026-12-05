@@ -1,0 +1,958 @@
+{
+  "counts": [
+    491,
+    217,
+    48,
+    14
+  ],
+  "authorCountries": [
+    [
+      {
+        "pt": "Índia",
+        "en": "India",
+        "value": 105
+      },
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 71
+      },
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 56
+      },
+      {
+        "pt": "Não verificado",
+        "en": "Unknown",
+        "value": 26
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 24
+      },
+      {
+        "pt": "Reino Unido",
+        "en": "United Kingdom",
+        "value": 18
+      },
+      {
+        "pt": "Itália",
+        "en": "Italy",
+        "value": 14
+      },
+      {
+        "pt": "França",
+        "en": "France",
+        "value": 13
+      },
+      {
+        "pt": "Rússia",
+        "en": "Russian Federation",
+        "value": 12
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 11
+      },
+      {
+        "pt": "Espanha",
+        "en": "Spain",
+        "value": 11
+      },
+      {
+        "pt": "Japão",
+        "en": "Japan",
+        "value": 10
+      },
+      {
+        "pt": "Arábia Saudita",
+        "en": "Saudi Arabia",
+        "value": 9
+      },
+      {
+        "pt": "Austrália",
+        "en": "Australia",
+        "value": 6
+      },
+      {
+        "pt": "Canadá",
+        "en": "Canada",
+        "value": 6
+      },
+      {
+        "pt": "Finlândia",
+        "en": "Finland",
+        "value": 5
+      },
+      {
+        "pt": "Malásia",
+        "en": "Malaysia",
+        "value": 5
+      },
+      {
+        "pt": "Turquia",
+        "en": "Turkey",
+        "value": 5
+      },
+      {
+        "pt": "Coreia do Sul",
+        "en": "South Korea",
+        "value": 4
+      },
+      {
+        "pt": "Nigéria",
+        "en": "Nigeria",
+        "value": 4
+      },
+      {
+        "pt": "Brazil",
+        "en": "Brazil",
+        "value": 4
+      },
+      {
+        "pt": "Argélia",
+        "en": "Algeria",
+        "value": 3
+      },
+      {
+        "pt": "Bangladesh",
+        "en": "Bangladesh",
+        "value": 3
+      },
+      {
+        "pt": "Tailândia",
+        "en": "Thailand",
+        "value": 3
+      },
+      {
+        "pt": "Marrocos",
+        "en": "Morocco",
+        "value": 3
+      },
+      {
+        "pt": "Áustria",
+        "en": "Austria",
+        "value": 3
+      },
+      {
+        "pt": "Taiwan",
+        "en": "Taiwan",
+        "value": 3
+      },
+      {
+        "pt": "Paquistão",
+        "en": "Pakistan",
+        "value": 2
+      },
+      {
+        "pt": "Albânia",
+        "en": "Albania",
+        "value": 2
+      },
+      {
+        "pt": "Hong Kong",
+        "en": "Hong Kong",
+        "value": 2
+      },
+      {
+        "pt": "Suíça",
+        "en": "Switzerland",
+        "value": 2
+      },
+      {
+        "pt": "Eslovênia",
+        "en": "Slovenia",
+        "value": 2
+      },
+      {
+        "pt": "República Tcheca",
+        "en": "Czech Republic",
+        "value": 2
+      },
+      {
+        "pt": "México",
+        "en": "Mexico",
+        "value": 2
+      },
+      {
+        "pt": "Egito",
+        "en": "Egypt",
+        "value": 2
+      },
+      {
+        "pt": "Bulgária",
+        "en": "Bulgaria",
+        "value": 2
+      },
+      {
+        "pt": "Irlanda",
+        "en": "Ireland",
+        "value": 2
+      },
+      {
+        "pt": "África do Sul",
+        "en": "South Africa",
+        "value": 2
+      },
+      {
+        "pt": "Indonésia",
+        "en": "Indonesia",
+        "value": 2
+      },
+      {
+        "pt": "Emirados Árabes Unidos",
+        "en": "United Arab Emirates",
+        "value": 2
+      },
+      {
+        "pt": "Jordânia",
+        "en": "Jordan",
+        "value": 2
+      },
+      {
+        "pt": "Grécia",
+        "en": "Greece",
+        "value": 2
+      },
+      {
+        "pt": "Líbia",
+        "en": "Libya",
+        "value": 1
+      },
+      {
+        "pt": "Irã",
+        "en": "Iran",
+        "value": 1
+      },
+      {
+        "pt": "Polônia",
+        "en": "Poland",
+        "value": 1
+      },
+      {
+        "pt": "Etiópia",
+        "en": "Ethiopia",
+        "value": 1
+      },
+      {
+        "pt": "Peru",
+        "en": "Peru",
+        "value": 1
+      },
+      {
+        "pt": "Suécia",
+        "en": "Sweden",
+        "value": 1
+      },
+      {
+        "pt": "Sérvia",
+        "en": "Serbia",
+        "value": 1
+      },
+      {
+        "pt": "Uruguai",
+        "en": "Uruguay",
+        "value": 1
+      },
+      {
+        "pt": "Macau",
+        "en": "Macao",
+        "value": 1
+      },
+      {
+        "pt": "Cazaquistão",
+        "en": "Kazakhstan",
+        "value": 1
+      },
+      {
+        "pt": "Porto Rico",
+        "en": "Puerto Rico",
+        "value": 1
+      },
+      {
+        "pt": "Filipinas",
+        "en": "Philippines",
+        "value": 1
+      },
+      {
+        "pt": "Omã",
+        "en": "Oman",
+        "value": 1
+      },
+      {
+        "pt": "Nova Zelândia",
+        "en": "New Zealand",
+        "value": 1
+      },
+      {
+        "pt": "Croácia",
+        "en": "Croatia",
+        "value": 1
+      },
+      {
+        "pt": "Estônia",
+        "en": "Estonia",
+        "value": 1
+      },
+      {
+        "pt": "Vietnã",
+        "en": "Viet Nam",
+        "value": 1
+      },
+      {
+        "pt": "Chile",
+        "en": "Chile",
+        "value": 1
+      },
+      {
+        "pt": "Uzbequistão",
+        "en": "Uzbekistan",
+        "value": 1
+      },
+      {
+        "pt": "Lituânia",
+        "en": "Lithuania",
+        "value": 1
+      },
+      {
+        "pt": "Iraque",
+        "en": "Iraq",
+        "value": 1
+      },
+      {
+        "pt": "Zimbábue",
+        "en": "Zimbabwe",
+        "value": 1
+      },
+      {
+        "pt": "Israel",
+        "en": "Israel",
+        "value": 1
+      },
+      {
+        "pt": "Dinamarca",
+        "en": "Denmark",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 59
+      },
+      {
+        "pt": "Índia",
+        "en": "India",
+        "value": 21
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 12
+      },
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 11
+      },
+      {
+        "pt": "Itália",
+        "en": "Italy",
+        "value": 9
+      },
+      {
+        "pt": "Reino Unido",
+        "en": "United Kingdom",
+        "value": 8
+      },
+      {
+        "pt": "França",
+        "en": "France",
+        "value": 7
+      },
+      {
+        "pt": "Japão",
+        "en": "Japan",
+        "value": 7
+      },
+      {
+        "pt": "Rússia",
+        "en": "Russian Federation",
+        "value": 5
+      },
+      {
+        "pt": "Arábia Saudita",
+        "en": "Saudi Arabia",
+        "value": 5
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 5
+      },
+      {
+        "pt": "Espanha",
+        "en": "Spain",
+        "value": 5
+      },
+      {
+        "pt": "Malásia",
+        "en": "Malaysia",
+        "value": 5
+      },
+      {
+        "pt": "Canadá",
+        "en": "Canada",
+        "value": 5
+      },
+      {
+        "pt": "Austrália",
+        "en": "Australia",
+        "value": 3
+      },
+      {
+        "pt": "Marrocos",
+        "en": "Morocco",
+        "value": 3
+      },
+      {
+        "pt": "Taiwan",
+        "en": "Taiwan",
+        "value": 3
+      },
+      {
+        "pt": "Argélia",
+        "en": "Algeria",
+        "value": 2
+      },
+      {
+        "pt": "Suíça",
+        "en": "Switzerland",
+        "value": 2
+      },
+      {
+        "pt": "Eslovênia",
+        "en": "Slovenia",
+        "value": 2
+      },
+      {
+        "pt": "República Tcheca",
+        "en": "Czech Republic",
+        "value": 2
+      },
+      {
+        "pt": "Coreia do Sul",
+        "en": "South Korea",
+        "value": 2
+      },
+      {
+        "pt": "Nigéria",
+        "en": "Nigeria",
+        "value": 2
+      },
+      {
+        "pt": "Bangladesh",
+        "en": "Bangladesh",
+        "value": 2
+      },
+      {
+        "pt": "Tailândia",
+        "en": "Thailand",
+        "value": 2
+      },
+      {
+        "pt": "Áustria",
+        "en": "Austria",
+        "value": 2
+      },
+      {
+        "pt": "Indonésia",
+        "en": "Indonesia",
+        "value": 2
+      },
+      {
+        "pt": "Não verificado",
+        "en": "Unknown",
+        "value": 2
+      },
+      {
+        "pt": "Albânia",
+        "en": "Albania",
+        "value": 1
+      },
+      {
+        "pt": "Hong Kong",
+        "en": "Hong Kong",
+        "value": 1
+      },
+      {
+        "pt": "Irã",
+        "en": "Iran",
+        "value": 1
+      },
+      {
+        "pt": "Polônia",
+        "en": "Poland",
+        "value": 1
+      },
+      {
+        "pt": "Finlândia",
+        "en": "Finland",
+        "value": 1
+      },
+      {
+        "pt": "Etiópia",
+        "en": "Ethiopia",
+        "value": 1
+      },
+      {
+        "pt": "Suécia",
+        "en": "Sweden",
+        "value": 1
+      },
+      {
+        "pt": "México",
+        "en": "Mexico",
+        "value": 1
+      },
+      {
+        "pt": "Egito",
+        "en": "Egypt",
+        "value": 1
+      },
+      {
+        "pt": "Macau",
+        "en": "Macao",
+        "value": 1
+      },
+      {
+        "pt": "Porto Rico",
+        "en": "Puerto Rico",
+        "value": 1
+      },
+      {
+        "pt": "Omã",
+        "en": "Oman",
+        "value": 1
+      },
+      {
+        "pt": "Nova Zelândia",
+        "en": "New Zealand",
+        "value": 1
+      },
+      {
+        "pt": "Irlanda",
+        "en": "Ireland",
+        "value": 1
+      },
+      {
+        "pt": "África do Sul",
+        "en": "South Africa",
+        "value": 1
+      },
+      {
+        "pt": "Vietnã",
+        "en": "Viet Nam",
+        "value": 1
+      },
+      {
+        "pt": "Chile",
+        "en": "Chile",
+        "value": 1
+      },
+      {
+        "pt": "Lituânia",
+        "en": "Lithuania",
+        "value": 1
+      },
+      {
+        "pt": "Brazil",
+        "en": "Brazil",
+        "value": 1
+      },
+      {
+        "pt": "Israel",
+        "en": "Israel",
+        "value": 1
+      },
+      {
+        "pt": "Dinamarca",
+        "en": "Denmark",
+        "value": 1
+      },
+      {
+        "pt": "Uruguai",
+        "en": "Uruguay",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 8
+      },
+      {
+        "pt": "Índia",
+        "en": "India",
+        "value": 6
+      },
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 6
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 3
+      },
+      {
+        "pt": "Reino Unido",
+        "en": "United Kingdom",
+        "value": 3
+      },
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 3
+      },
+      {
+        "pt": "Espanha",
+        "en": "Spain",
+        "value": 2
+      },
+      {
+        "pt": "Canadá",
+        "en": "Canada",
+        "value": 2
+      },
+      {
+        "pt": "Rússia",
+        "en": "Russian Federation",
+        "value": 1
+      },
+      {
+        "pt": "Japão",
+        "en": "Japan",
+        "value": 1
+      },
+      {
+        "pt": "Finlândia",
+        "en": "Finland",
+        "value": 1
+      },
+      {
+        "pt": "Suíça",
+        "en": "Switzerland",
+        "value": 1
+      },
+      {
+        "pt": "Coreia do Sul",
+        "en": "South Korea",
+        "value": 1
+      },
+      {
+        "pt": "Uruguai",
+        "en": "Uruguay",
+        "value": 1
+      },
+      {
+        "pt": "Macau",
+        "en": "Macao",
+        "value": 1
+      },
+      {
+        "pt": "Omã",
+        "en": "Oman",
+        "value": 1
+      },
+      {
+        "pt": "Nova Zelândia",
+        "en": "New Zealand",
+        "value": 1
+      },
+      {
+        "pt": "Arábia Saudita",
+        "en": "Saudi Arabia",
+        "value": 1
+      },
+      {
+        "pt": "Áustria",
+        "en": "Austria",
+        "value": 1
+      },
+      {
+        "pt": "Itália",
+        "en": "Italy",
+        "value": 1
+      },
+      {
+        "pt": "Brazil",
+        "en": "Brazil",
+        "value": 1
+      },
+      {
+        "pt": "Malásia",
+        "en": "Malaysia",
+        "value": 1
+      },
+      {
+        "pt": "Dinamarca",
+        "en": "Denmark",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 4
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 2
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 2
+      },
+      {
+        "pt": "Índia",
+        "en": "India",
+        "value": 1
+      },
+      {
+        "pt": "Japão",
+        "en": "Japan",
+        "value": 1
+      },
+      {
+        "pt": "Suíça",
+        "en": "Switzerland",
+        "value": 1
+      },
+      {
+        "pt": "Espanha",
+        "en": "Spain",
+        "value": 1
+      },
+      {
+        "pt": "Uruguai",
+        "en": "Uruguay",
+        "value": 1
+      },
+      {
+        "pt": "Reino Unido",
+        "en": "United Kingdom",
+        "value": 1
+      }
+    ]
+  ],
+  "journalCountries": [
+    [
+      {
+        "pt": "Não verificado",
+        "en": "Unknown",
+        "value": 474
+      },
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 7
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 5
+      },
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 3
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 2
+      }
+    ],
+    [
+      {
+        "pt": "Não verificado",
+        "en": "Unknown",
+        "value": 200
+      },
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 7
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 5
+      },
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 3
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 2
+      }
+    ],
+    [
+      {
+        "pt": "Não verificado",
+        "en": "Unknown",
+        "value": 34
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 5
+      },
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 4
+      },
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 3
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 2
+      }
+    ],
+    [
+      {
+        "pt": "Estados Unidos",
+        "en": "United States",
+        "value": 4
+      },
+      {
+        "pt": "Alemanha",
+        "en": "Germany",
+        "value": 3
+      },
+      {
+        "pt": "China",
+        "en": "China",
+        "value": 3
+      },
+      {
+        "pt": "Países Baixos",
+        "en": "Netherlands",
+        "value": 2
+      },
+      {
+        "pt": "Não verificado",
+        "en": "Unknown",
+        "value": 2
+      }
+    ]
+  ],
+  "candidateYears": [
+    {
+      "pt": "1995",
+      "en": "1995",
+      "value": 1
+    },
+    {
+      "pt": "2006",
+      "en": "2006",
+      "value": 1
+    },
+    {
+      "pt": "2008",
+      "en": "2008",
+      "value": 1
+    },
+    {
+      "pt": "2014",
+      "en": "2014",
+      "value": 1
+    },
+    {
+      "pt": "2017",
+      "en": "2017",
+      "value": 1
+    },
+    {
+      "pt": "2018",
+      "en": "2018",
+      "value": 3
+    },
+    {
+      "pt": "2019",
+      "en": "2019",
+      "value": 4
+    },
+    {
+      "pt": "2020",
+      "en": "2020",
+      "value": 8
+    },
+    {
+      "pt": "2021",
+      "en": "2021",
+      "value": 14
+    },
+    {
+      "pt": "2022",
+      "en": "2022",
+      "value": 14
+    },
+    {
+      "pt": "2023",
+      "en": "2023",
+      "value": 14
+    },
+    {
+      "pt": "2024",
+      "en": "2024",
+      "value": 22
+    },
+    {
+      "pt": "2025",
+      "en": "2025",
+      "value": 64
+    },
+    {
+      "pt": "2026",
+      "en": "2026",
+      "value": 68
+    },
+    {
+      "pt": "2027",
+      "en": "2027",
+      "value": 1
+    }
+  ],
+  "method": "First listed author in Authors must match the first entry in Authors with affiliations; first listed affiliation country/territory, as reported in Scopus. USA normalized; unrecognized or unmatched values unknown. Journal country: partial verified ISSN lookup; unmatched records unknown (includes non-journal sources).",
+  "journalSources": {
+    "10003045": "https://www.scimagojr.com/journalsearch.php?q=21101097035&tip=sid",
+    "10003290": "https://www.scimagojr.com/journalsearch.php?q=12548&tip=sid",
+    "10066055": "https://scijournal.org/world-sci-tech-r-and-d",
+    "21960763": "https://www.scimagojr.com/journalsearch.php?q=21100875628&tip=sid",
+    "23317019": "https://www.scimagojr.com/journalsearch.php?q=21100431535&tip=sid",
+    "26431564": "https://www.scimagojr.com/journalsearch.php?q=21101060181&tip=sid",
+    "09252312": "https://www.scimagojr.com/journalrank.php?country=NL&page=14&type=j",
+    "09505849": "https://www.scimagojr.com/journalsearch.php?q=18732&tip=sid",
+    "03608581": "https://journalsbase.com/journals/ieee-engineering-management-review",
+    "02780070": "https://www.scimagojr.com/journalrank.php?category=1704"
+  }
+}
