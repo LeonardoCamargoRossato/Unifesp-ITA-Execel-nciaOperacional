@@ -95,3 +95,25 @@
 .review-theme-history .review-card-grid>.review-chart{height:16rem}
 .review-history-content .review-card-grid .review-chart-heading h3{font-size:.95rem}
 .review-chart-info>p{line-height:1.55}
+
+/* Academic notes: consistent typography, editorial hierarchy and progressive disclosure. */
+.review-chart-info,.review-chart-info-wide{width:min(780px,calc(100% - 2rem));max-height:85dvh;padding:1.5rem 1.75rem;border-radius:14px;color:#243d32;line-height:1.65}
+.review-chart-info-heading{align-items:flex-start;padding-bottom:.9rem;border-bottom:1px solid #d8e6dd;margin-bottom:1rem}
+.review-chart-info-heading h3{font-size:1.4rem;line-height:1.3;color:#164f36;margin:.2rem 0 0}
+.review-info-kicker{display:block;color:#99500e;font-weight:750;font-size:.86rem;letter-spacing:.025em}
+.review-chart-info-heading button{min-width:36px;min-height:36px;border:1px solid #c9dbd0;border-radius:7px;background:#f5faf6;color:#164f36;flex:none}
+.review-info-section{margin:1rem 0;padding:0 0 .9rem;border-bottom:1px solid #e4ece6}
+.review-info-section h4,.review-info-list h4,.review-info-types dt{color:#a24d0d;font-weight:750;font-size:1.02rem;margin:0 0 .45rem;line-height:1.35}
+.review-chart-info p,.review-chart-info .review-info-types dd{font-size:1rem;line-height:1.7;color:#294237;margin:.45rem 0 .8rem}
+.review-info-more{margin:.8rem 0;padding:.65rem .8rem;background:#f3f8f4;border:1px solid #d4e4d8;border-radius:8px}
+.review-info-more>summary{cursor:pointer;color:#0b583a;font-weight:750;font-size:.95rem}
+.review-info-more[open]>summary{margin-bottom:.7rem}
+.review-info-link{margin-top:.9rem;font-size:.95rem}
+@media(max-width:600px){.review-chart-info,.review-chart-info-wide{padding:1rem;max-height:88dvh}.review-chart-info-heading h3{font-size:1.2rem}}
+/* Exact WorkPaper PDF text colors, sampled from embedded spans on pages 3–5. */
+.review-code,.review-info-list .review-code{background:#fff;color:#242b33;border:1px solid #d8e4dd;border-left:4px solid #c9dcd4;border-radius:5px;font-family:"Courier New",Courier,monospace;font-size:.95rem;line-height:1.65;padding:.85rem 1rem}
+.review-code code{font-family:inherit;color:inherit}
+.review-code .field{color:#1f4fa8;font-weight:700}
+.review-code .operator{color:#87298c;font-weight:700}
+.review-code .term{color:#086645;font-weight:400}
+.review-code .paren{color:#242b33}

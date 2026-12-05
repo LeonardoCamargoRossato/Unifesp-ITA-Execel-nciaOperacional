@@ -1,0 +1,1 @@
+export default function EquationSyntax({code}:{code:string}){return <pre className="review-code"><code>{code.split(/(TITLE-ABS-KEY|TS=|\bAND\b|\bOR\b|"[^"]*"|[()])/g).map((s,i)=><span key={i} className={/^(AND|OR)$/.test(s)?'operator':/^(TITLE-ABS-KEY|TS=)$/.test(s)?'field':s.startsWith('"')?'term':/^[()]$/.test(s)?'paren':undefined}>{s}</span>)}</code></pre>}
