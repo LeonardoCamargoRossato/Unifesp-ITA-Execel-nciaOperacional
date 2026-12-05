@@ -10,12 +10,12 @@
       {
         "en": "Not a journal",
         "pt": "Não é periódico",
-        "value": 258
+        "value": 266
       },
       {
         "en": "United States",
         "pt": "Estados Unidos",
-        "value": 61
+        "value": 64
       },
       {
         "en": "United Kingdom",
@@ -25,7 +25,7 @@
       {
         "en": "China",
         "pt": "China",
-        "value": 32
+        "value": 33
       },
       {
         "en": "Switzerland",
@@ -43,9 +43,9 @@
         "value": 18
       },
       {
-        "en": "Not verified",
-        "pt": "Não verificado",
-        "value": 13
+        "en": "India",
+        "pt": "Índia",
+        "value": 2
       },
       {
         "en": "Italy",
@@ -75,11 +75,6 @@
       {
         "en": "France",
         "pt": "França",
-        "value": 1
-      },
-      {
-        "en": "India",
-        "pt": "Índia",
         "value": 1
       },
       {
@@ -132,7 +127,7 @@
       {
         "en": "United States",
         "pt": "Estados Unidos",
-        "value": 56
+        "value": 59
       },
       {
         "en": "United Kingdom",
@@ -142,7 +137,7 @@
       {
         "en": "China",
         "pt": "China",
-        "value": 32
+        "value": 33
       },
       {
         "en": "Switzerland",
@@ -160,9 +155,9 @@
         "value": 18
       },
       {
-        "en": "Not verified",
-        "pt": "Não verificado",
-        "value": 5
+        "en": "India",
+        "pt": "Índia",
+        "value": 2
       },
       {
         "en": "Italy",
@@ -192,11 +187,6 @@
       {
         "en": "France",
         "pt": "França",
-        "value": 1
-      },
-      {
-        "en": "India",
-        "pt": "Índia",
         "value": 1
       },
       {
@@ -330,12 +320,12 @@
       {
         "en": "Not classified",
         "pt": "Sem classificação no catálogo",
-        "value": 180
+        "value": 175
       },
       {
         "en": "Engineering",
         "pt": "Engenharia",
-        "value": 161
+        "value": 162
       },
       {
         "en": "Computer Science",
@@ -345,7 +335,7 @@
       {
         "en": "Physics and Astronomy",
         "pt": "Física e astronomia",
-        "value": 111
+        "value": 113
       },
       {
         "en": "Materials Science",
@@ -360,12 +350,12 @@
       {
         "en": "Social Sciences",
         "pt": "Ciências sociais",
-        "value": 29
+        "value": 30
       },
       {
         "en": "Business, Management and Accounting",
         "pt": "Negócios, gestão e contabilidade",
-        "value": 17
+        "value": 19
       },
       {
         "en": "Chemistry",
@@ -388,6 +378,11 @@
         "value": 10
       },
       {
+        "en": "Medicine",
+        "pt": "Medicina",
+        "value": 10
+      },
+      {
         "en": "Biochemistry, Genetics and Molecular Biology",
         "pt": "Bioquímica, genética e biologia molecular",
         "value": 9
@@ -398,14 +393,9 @@
         "value": 9
       },
       {
-        "en": "Medicine",
-        "pt": "Medicina",
-        "value": 9
-      },
-      {
         "en": "Environmental Science",
         "pt": "Ciência ambiental",
-        "value": 8
+        "value": 9
       },
       {
         "en": "Multidisciplinary",
@@ -462,12 +452,12 @@
       {
         "en": "Engineering",
         "pt": "Engenharia",
-        "value": 101
+        "value": 102
       },
       {
         "en": "Physics and Astronomy",
         "pt": "Física e astronomia",
-        "value": 84
+        "value": 86
       },
       {
         "en": "Computer Science",
@@ -482,7 +472,7 @@
       {
         "en": "Social Sciences",
         "pt": "Ciências sociais",
-        "value": 25
+        "value": 26
       },
       {
         "en": "Mathematics",
@@ -490,14 +480,14 @@
         "value": 18
       },
       {
+        "en": "Business, Management and Accounting",
+        "pt": "Negócios, gestão e contabilidade",
+        "value": 15
+      },
+      {
         "en": "Chemistry",
         "pt": "Química",
         "value": 14
-      },
-      {
-        "en": "Business, Management and Accounting",
-        "pt": "Negócios, gestão e contabilidade",
-        "value": 13
       },
       {
         "en": "Energy",
@@ -522,21 +512,16 @@
       {
         "en": "Environmental Science",
         "pt": "Ciência ambiental",
-        "value": 8
+        "value": 9
       },
       {
         "en": "Medicine",
         "pt": "Medicina",
-        "value": 8
+        "value": 9
       },
       {
         "en": "Multidisciplinary",
         "pt": "Multidisciplinar",
-        "value": 5
-      },
-      {
-        "en": "Not classified",
-        "pt": "Sem classificação no catálogo",
         "value": 5
       },
       {
@@ -687,18 +672,18 @@
   ],
   "coverage": [
     {
-      "journal": 220,
-      "nonJournal": 258,
-      "unmatched": 13,
-      "area": 311,
-      "areaUnknown": 180
+      "journal": 225,
+      "nonJournal": 266,
+      "unmatched": 0,
+      "area": 316,
+      "areaUnknown": 175
     },
     {
-      "journal": 211,
+      "journal": 216,
       "nonJournal": 1,
-      "unmatched": 5,
-      "area": 212,
-      "areaUnknown": 5
+      "unmatched": 0,
+      "area": 217,
+      "areaUnknown": 0
     },
     {
       "journal": 47,
@@ -729,5 +714,136 @@
       "sha": "35cd4806a842bfff0e5ccc148f095207f8a636a6"
     }
   ],
-  "method": "Exact ISSN match, SCImago 2025 first and 2024 fallback. Only catalog type journal contributes to journal-country distribution; 167 records with no ISSN in unique corpus are books/chapters or conference records. Areas are venue-level and nonexclusive; uncovered records counted separately."
+  "method": "Exact ISSN match, SCImago 2025 first and 2024 fallback. Only catalog type journal contributes to journal-country distribution; 167 records with no ISSN in unique corpus are books/chapters or conference records. Areas are venue-level and nonexclusive; uncovered records counted separately. Five unmatched journals resolved through ISSN portal, NLM, library and title catalogs; broad areas mapped from scope, not official SCImago labels. Eight unmatched non-journal records classified by original document type.",
+  "supplementarySources": [
+    {
+      "issn": "15462080",
+      "country": "United States",
+      "pt": "Estados Unidos",
+      "areas": [
+        [
+          "Social Sciences",
+          "Ciências sociais"
+        ],
+        [
+          "Business, Management and Accounting",
+          "Negócios, gestão e contabilidade"
+        ]
+      ],
+      "url": "https://library.usask.ca/ejournals/view.php?id=99539819309201",
+      "subjectUrl": "https://www.nanolabweb.com/journal"
+    },
+    {
+      "issn": "16736141",
+      "country": "China",
+      "pt": "China",
+      "areas": [
+        [
+          "Physics and Astronomy",
+          "Física e astronomia"
+        ],
+        [
+          "Environmental Science",
+          "Ciência ambiental"
+        ]
+      ],
+      "url": "https://www.minicod.com/journals/daqi-yu-huanjing-guangxue-xuebao-cb11a75f",
+      "subjectUrl": "https://www.opticsjournal.net/J/dqyhjgx/Issues.html"
+    },
+    {
+      "issn": "22498958",
+      "country": "India",
+      "pt": "Índia",
+      "areas": [
+        [
+          "Engineering",
+          "Engenharia"
+        ]
+      ],
+      "url": "https://publishers.issn.org/resource/ISSN/2249-8958"
+    },
+    {
+      "issn": "28350103",
+      "country": "United States",
+      "pt": "Estados Unidos",
+      "areas": [
+        [
+          "Physics and Astronomy",
+          "Física e astronomia"
+        ]
+      ],
+      "url": "https://publishers.issn.org/resource/ISSN/2835-0103"
+    },
+    {
+      "issn": "08998949",
+      "country": "United States",
+      "pt": "Estados Unidos",
+      "areas": [
+        [
+          "Medicine",
+          "Medicina"
+        ],
+        [
+          "Business, Management and Accounting",
+          "Negócios, gestão e contabilidade"
+        ]
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11010504/"
+    }
+  ],
+  "nonJournalFallback": {
+    "records": 8,
+    "issns": [
+      "17578981",
+      "21924333",
+      "25233440",
+      "27306038",
+      "27318303",
+      "3004958X"
+    ],
+    "source": "Scopus Document Type: book, book chapter, conference paper"
+  },
+  "uniqueThemes": [
+    {
+      "pt": "Computação, algoritmos e IA",
+      "en": "Computing, algorithms and AI",
+      "value": 358
+    },
+    {
+      "pt": "Hardware, materiais e fabricação",
+      "en": "Hardware, materials and manufacturing",
+      "value": 207
+    },
+    {
+      "pt": "Gestão e negócios",
+      "en": "Management and business",
+      "value": 207
+    },
+    {
+      "pt": "Qualidade, normas e confiabilidade",
+      "en": "Quality, standards and reliability",
+      "value": 122
+    },
+    {
+      "pt": "Criptografia e segurança",
+      "en": "Cryptography and security",
+      "value": 192
+    },
+    {
+      "pt": "Sensores e metrologia",
+      "en": "Sensors and metrology",
+      "value": 55
+    },
+    {
+      "pt": "Comunicações e redes",
+      "en": "Communications and networks",
+      "value": 192
+    },
+    {
+      "pt": "Outros / sem correspondência",
+      "en": "Other / no keyword match",
+      "value": 14
+    }
+  ],
+  "uniqueThemesMethod": "Exploratory non-exclusive rules on original Title, Author Keywords and Index Keywords; 14 records without a matching term. Different from the later manually audited thematic classification."
 }
