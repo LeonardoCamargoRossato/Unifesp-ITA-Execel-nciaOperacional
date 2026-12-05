@@ -50,5 +50,15 @@
     "rights": "Original vector",
     "approval": "Builder-created",
     "access": "public"
+  },
+  {
+    "id": "operational-excellence-mark",
+    "path": "code/public/assets/branding/OperationalExcellence.svg",
+    "source": "Original productivity chart symbol",
+    "format": "SVG",
+    "page": "Shared header and browser favicon",
+    "rights": "Original vector",
+    "approval": "Builder-created per owner request",
+    "access": "public"
   }
 ]
