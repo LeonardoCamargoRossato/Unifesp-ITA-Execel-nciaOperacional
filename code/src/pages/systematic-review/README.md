@@ -1,8 +1,3 @@
 # Revisão Sistemática
 
-| Pasta | Responsabilidade |
-| --- | --- |
-| prisma/ | Metodologia e acompanhamento PRISMA 2020. |
-| graphical-results/ | Resultados gráficos — página reservada. |
-| complete-screening/ | Triagem completa — página reservada. |
-| literature-review-workpaper/ | WorkPaper da revisão bibliográfica — página reservada. |
+WorkPaper (documento principal), triagens, gráficos, equações, glossário e metodologia PRISMA. Rotas estáveis no ProductStructure.json; apenas conteúdo agregado e PDFs autorizados.

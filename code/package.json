@@ -11,7 +11,11 @@
     "test": "node --test tests/*.test.mjs",
     "preview": "vite preview",
     "validate": "npm run lint && npm run typecheck && npm test && npm run build",
-    "e2e": "playwright test --config PlaywrightConfig.mjs"
+    "e2e": "playwright test --config PlaywrightConfig.mjs",
+    "assets:prepare": "python3 scripts/prepare_review_assets.py",
+    "predev": "npm run assets:prepare",
+    "prevalidate": "npm run assets:prepare",
+    "prebuild": "npm run assets:prepare"
   },
   "dependencies": {
     "react": "^19.1.0",

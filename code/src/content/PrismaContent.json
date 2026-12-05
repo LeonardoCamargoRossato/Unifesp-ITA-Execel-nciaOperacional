@@ -13,7 +13,7 @@
     "goalNote": "O relato transparente ajuda a identificar e mitigar vieses; a diretriz, por si só, não garante sua ausência.",
     "dashboard": "Acompanhamento da coleta Scopus",
     "scope": "Indicadores parciais, exclusivos dos arquivos recebidos da Scopus. Não representam o total da revisão.",
-    "current": "Etapa atual: deduplicação dos arquivos Scopus concluída; triagem científica pendente.",
+    "current": "Etapa atual: 14 referências prioritárias após triagem exploratória de títulos, palavras-chave e resumos; recuperação e avaliação por texto completo pendentes.",
     "metrics": [
       "Registros identificados",
       "Duplicatas removidas",
@@ -149,7 +149,7 @@
       },
       {
         "id": "screen",
-        "status": "pending",
+        "status": "partial",
         "title": "Triagem de títulos e resumos",
         "details": [
           "Seleção preliminar de documentos potencialmente relevantes.",
@@ -157,7 +157,7 @@
           "Ler títulos e resumos, aplicar critérios, classificar, identificar casos duvidosos e registrar decisões.",
           "Classificar como incluir, excluir ou avaliação adicional; usar critérios definitivos.",
           "Documentos selecionados para recuperação dos textos completos.",
-          "Triagem científica pendente."
+          "Triagens 01–05 executadas na Scopus: 217 candidatos, 48 referências diretas e 14 prioritárias. Avaliação integral pendente."
         ]
       },
       {
@@ -201,7 +201,7 @@
       },
       {
         "id": "extract",
-        "status": "pending",
+        "status": "partial",
         "title": "Inclusão e extração de dados",
         "details": [
           "Estruturação do corpus final.",
@@ -209,7 +209,7 @@
           "Consolidar corpus, construir matriz de extração e identificar tecnologias, metodologias, indicadores de desempenho, resultados, limitações e contribuições.",
           "Campos de extração consistentes e vinculados à pergunta central.",
           "Base científica estruturada para análise.",
-          "Pendente."
+          "Matriz preliminar de 14 referências, baseada nos resumos; validação em texto completo pendente."
         ]
       },
       {
@@ -254,7 +254,7 @@
     "goalNote": "Transparent reporting helps identify and mitigate bias; the guideline itself does not guarantee its absence.",
     "dashboard": "Scopus collection tracking",
     "scope": "Partial indicators exclusively from the received Scopus files. They do not represent the entire review.",
-    "current": "Current stage: Scopus file deduplication completed; scientific screening pending.",
+    "current": "Current stage: 14 priority references after exploratory title, keyword and abstract screening; full-text retrieval and assessment pending.",
     "metrics": [
       "Identified records",
       "Duplicates removed",
@@ -390,7 +390,7 @@
       },
       {
         "id": "screen",
-        "status": "pending",
+        "status": "partial",
         "title": "Title and abstract screening",
         "details": [
           "Preliminary selection of potentially relevant documents.",
@@ -398,7 +398,7 @@
           "Read titles and abstracts, apply criteria, classify, identify uncertain cases and record decisions.",
           "Classify as include, exclude or further assessment; use finalized criteria.",
           "Documents selected for full-text retrieval.",
-          "Scientific screening pending."
+          "Scopus screenings 01–05 performed: 217 candidates, 48 direct references and 14 priority records. Full-text assessment pending."
         ]
       },
       {
@@ -442,7 +442,7 @@
       },
       {
         "id": "extract",
-        "status": "pending",
+        "status": "partial",
         "title": "Inclusion and data extraction",
         "details": [
           "Structuring the final corpus.",
@@ -450,7 +450,7 @@
           "Consolidate the corpus, build an extraction matrix and identify technologies, methods, performance indicators, results, limitations and contributions.",
           "Consistent extraction fields linked to the central question.",
           "Structured scientific dataset for analysis.",
-          "Pending."
+          "Preliminary matrix of 14 references, based on abstracts; full-text validation pending."
         ]
       },
       {

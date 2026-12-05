@@ -59,10 +59,13 @@
       "order": 1,
       "route": "/projeto-artigo/sobre",
       "page": "pages/article-project/overview/ArticleOverviewPage.tsx",
-      "assetIds": [],
+      "assetIds": [
+        "seminar-pdf",
+        "seminar-page-1"
+      ],
       "aliases": [],
       "navigation": "side",
-      "assetException": "Página textual sem raster próprio",
+      "assetException": null,
       "labelKey": "overview"
     },
     {
@@ -80,50 +83,135 @@
     {
       "id": "prisma-methodology",
       "parentId": "systematic-review",
-      "order": 1,
+      "order": 6,
       "route": "/revisao-sistematica/prisma",
       "page": "pages/systematic-review/prisma/PrismaPage.tsx",
-      "assetIds": [],
+      "assetIds": [
+        "figure-02",
+        "figure-02-preview"
+      ],
       "aliases": [],
       "navigation": "side",
-      "assetException": "Diagrama vetorial inline e texto responsivo, sem raster ou arquivo externo.",
+      "assetException": null,
       "labelKey": "prismaMethodology"
     },
     {
       "id": "graphical-results",
       "parentId": "systematic-review",
-      "order": 2,
+      "order": 3,
       "route": "/revisao-sistematica/resultados-graficos",
       "page": "pages/systematic-review/graphical-results/GraphicalResultsPage.tsx",
-      "assetIds": [],
+      "assetIds": [
+        "figure-03",
+        "figure-03-preview",
+        "figure-04",
+        "figure-04-preview",
+        "figure-05",
+        "figure-05-preview",
+        "figure-06",
+        "figure-06-preview",
+        "figure-07",
+        "figure-07-preview",
+        "figure-08",
+        "figure-08-preview",
+        "figure-09",
+        "figure-09-preview",
+        "figure-10",
+        "figure-10-preview",
+        "figure-11",
+        "figure-11-preview",
+        "figure-12",
+        "figure-12-preview",
+        "figure-13",
+        "figure-13-preview"
+      ],
       "aliases": [],
       "navigation": "side",
-      "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
+      "assetException": null,
       "labelKey": "graphicalResults"
     },
     {
       "id": "complete-screening",
       "parentId": "systematic-review",
-      "order": 3,
+      "order": 2,
       "route": "/revisao-sistematica/triagem-completa",
       "page": "pages/systematic-review/complete-screening/CompleteScreeningPage.tsx",
-      "assetIds": [],
+      "assetIds": [
+        "figure-04",
+        "figure-04-preview",
+        "figure-08",
+        "figure-08-preview",
+        "figure-12",
+        "figure-12-preview",
+        "figure-13",
+        "figure-13-preview"
+      ],
       "aliases": [],
       "navigation": "side",
-      "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
+      "assetException": null,
       "labelKey": "completeScreening"
     },
     {
       "id": "literature-review-workpaper",
       "parentId": "systematic-review",
-      "order": 4,
+      "order": 1,
       "route": "/revisao-sistematica/workpaper",
       "page": "pages/systematic-review/literature-review-workpaper/LiteratureReviewWorkPaperPage.tsx",
+      "assetIds": [
+        "review-pdf",
+        "workpaper-page-1",
+        "workpaper-page-2",
+        "workpaper-page-3",
+        "workpaper-page-4",
+        "workpaper-page-5",
+        "workpaper-page-6",
+        "workpaper-page-7",
+        "workpaper-page-8",
+        "workpaper-page-9",
+        "workpaper-page-10",
+        "workpaper-page-11",
+        "workpaper-page-12",
+        "workpaper-page-13",
+        "workpaper-page-14",
+        "workpaper-page-15",
+        "workpaper-page-16",
+        "workpaper-page-17",
+        "workpaper-page-18",
+        "workpaper-page-19",
+        "workpaper-page-20",
+        "workpaper-page-21"
+      ],
+      "aliases": [],
+      "navigation": "side",
+      "assetException": null,
+      "labelKey": "literatureReviewWorkPaper"
+    },
+    {
+      "id": "search-equations",
+      "parentId": "systematic-review",
+      "order": 4,
+      "route": "/revisao-sistematica/equacoes-de-pesquisa",
+      "page": "pages/systematic-review/search-equations/SearchEquationsPage.tsx",
+      "assetIds": [
+        "figure-01",
+        "figure-01-preview"
+      ],
+      "aliases": [],
+      "navigation": "side",
+      "assetException": null,
+      "labelKey": "searchEquations"
+    },
+    {
+      "id": "glossary",
+      "parentId": "systematic-review",
+      "order": 5,
+      "route": "/revisao-sistematica/glossario",
+      "page": "pages/systematic-review/glossary/GlossaryPage.tsx",
       "assetIds": [],
       "aliases": [],
       "navigation": "side",
-      "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
-      "labelKey": "literatureReviewWorkPaper"
+      "assetException": "Conteúdo científico textual; figuras compartilhadas no catálogo.",
+      "labelKey": "glossary"
     }
   ]
 }
