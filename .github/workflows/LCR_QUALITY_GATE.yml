@@ -11,7 +11,7 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     defaults:
       run:
         working-directory: code
@@ -34,12 +34,21 @@ jobs:
           python -m unittest discover -s code/tests -p 'test_lcr_*.py' -v
       - run: npm audit --audit-level=high
       - run: npx playwright install --with-deps chromium
+      - name: Measure audited baseline with same browser fixture
+        run: |
+          git fetch --depth=1 origin bcf8bd0aee8e424086fe32545e2e7c9055b7bb4b
+          git worktree add --detach "$RUNNER_TEMP/lcr-baseline" bcf8bd0aee8e424086fe32545e2e7c9055b7bb4b
+          ln -s "$PWD/node_modules" "$RUNNER_TEMP/lcr-baseline/code/node_modules"
+          (cd "$RUNNER_TEMP/lcr-baseline/code" && npm run build)
+          LCR_PREVIEW_CWD="$RUNNER_TEMP/lcr-baseline/code" LCR_METRIC_LABEL=baseline npx playwright test --config PlaywrightConfig.mjs Performance.spec.mjs --output test-results-baseline
       - run: npm run e2e
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: AcademicWorkspaceEvidence
-          path: code/test-results/
+          path: |
+            code/test-results/
+            code/test-results-baseline/
           if-no-files-found: warn
           retention-days: 14
       - name: Verify public document allowlist

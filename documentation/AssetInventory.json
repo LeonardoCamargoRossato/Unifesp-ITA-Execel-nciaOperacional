@@ -8,7 +8,21 @@
     "rights": "Original",
     "approval": "Builder-created",
     "access": "public",
-    "locale": "pt-BR"
+    "locale": "pt-BR",
+    "description": "Original vector created for this project",
+    "original": "code/public/assets/home/QuantumFlow.svg",
+    "derivatives": [],
+    "authorship": "not independently verified",
+    "githubPath": "code/public/assets/home/QuantumFlow.svg",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/lib/Assets.ts",
+      "code/src/content/ProductStructure.json"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Original vector created for this project"
   },
   {
     "id": "author-profile",
@@ -18,7 +32,21 @@
     "page": "about-author; shared sidebar",
     "rights": "Reuse authorized in project brief",
     "approval": "Existing public portfolio asset",
-    "access": "public"
+    "access": "public",
+    "description": "LeonardoCamargoRossato/LCR-SolutionsArchitecture-IA-Quantum/code/public/assets/about/profile/1792380122932-87ee4d65-cc32-4005-85d5-24fb6ed67957-fotoperfilLCR.webp",
+    "original": "code/public/assets/about-author/AuthorProfile.webp",
+    "derivatives": [],
+    "authorship": "not independently verified",
+    "githubPath": "code/public/assets/about-author/AuthorProfile.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/lib/Assets.ts",
+      "code/src/content/ProductStructure.json"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "LeonardoCamargoRossato/LCR-SolutionsArchitecture-IA-Quantum/code/public/assets/about/profile/1792380122932-87ee4d65-cc32-4005-85d5-24fb6ed67957-fotoperfilLCR.webp"
   },
   {
     "id": "brazil-flag",
@@ -28,7 +56,21 @@
     "page": "shared navigation",
     "rights": "Original",
     "approval": "Builder-created",
-    "access": "public"
+    "access": "public",
+    "description": "Original simplified vector",
+    "original": "code/public/assets/branding/BrazilFlag.svg",
+    "derivatives": [],
+    "authorship": "not independently verified",
+    "githubPath": "code/public/assets/branding/BrazilFlag.svg",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/lib/Assets.ts",
+      "code/src/content/ProductStructure.json"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Original simplified vector"
   },
   {
     "id": "quantum-flow-en",
@@ -39,7 +81,21 @@
     "rights": "Original",
     "approval": "Builder-created",
     "access": "public",
-    "locale": "en-US"
+    "locale": "en-US",
+    "description": "Localized derivative of QuantumFlow.svg",
+    "original": "code/public/assets/home/QuantumFlowEnUs.svg",
+    "derivatives": [],
+    "authorship": "not independently verified",
+    "githubPath": "code/public/assets/home/QuantumFlowEnUs.svg",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/lib/Assets.ts",
+      "code/src/content/ProductStructure.json"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Localized derivative of QuantumFlow.svg"
   },
   {
     "id": "us-flag",
@@ -49,7 +105,21 @@
     "page": "shared navigation",
     "rights": "Original vector",
     "approval": "Builder-created",
-    "access": "public"
+    "access": "public",
+    "description": "Original SVG of US flag",
+    "original": "code/public/assets/branding/UsFlag.svg",
+    "derivatives": [],
+    "authorship": "not independently verified",
+    "githubPath": "code/public/assets/branding/UsFlag.svg",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/lib/Assets.ts",
+      "code/src/content/ProductStructure.json"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Original SVG of US flag"
   },
   {
     "id": "operational-excellence-mark",
@@ -59,7 +129,21 @@
     "page": "Shared header and browser favicon",
     "rights": "Original vector",
     "approval": "Builder-created per owner request",
-    "access": "public"
+    "access": "public",
+    "description": "Original productivity chart symbol",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "derivatives": [],
+    "authorship": "not independently verified",
+    "githubPath": "code/public/assets/branding/OperationalExcellence.svg",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/lib/Assets.ts",
+      "code/src/content/ProductStructure.json"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Original productivity chart symbol"
   },
   {
     "id": "seminar-pdf",
@@ -70,7 +154,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "sha256": "8793e05ac3f2889602b5c7c08a809a885e614470feba7513bf014ea22ab9bbe6"
+    "sha256": "8793e05ac3f2889602b5c7c08a809a885e614470feba7513bf014ea22ab9bbe6",
+    "description": "Original anexado: Seminario_ExelenciaOperacional_naEraDas_TecnologiasQuanticas__LeonardoRossato.pdf",
+    "original": "code/public/assets/article-project/overview/Seminar.pdf",
+    "derivatives": [
+      "code/public/assets/article-project/overview/previews/Page01.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/article-project/overview/Seminar.pdf",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "transformation": "Original anexado: Seminario_ExelenciaOperacional_naEraDas_TecnologiasQuanticas__LeonardoRossato.pdf"
   },
   {
     "id": "review-pdf",
@@ -81,7 +179,54 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "sha256": "c4efc06d2972c4c95d6dfc610b7306ceae2e19559814d006bf775cc131d0cad8"
+    "sha256": "c4efc06d2972c4c95d6dfc610b7306ceae2e19559814d006bf775cc131d0cad8",
+    "description": "Exportação do documento-fonte Google Docs: Excelência Operacional e Tecnologias Quânticas — Protocolo de Revisão Bibliográfica, 21 páginas",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/search-equations/Figure01.png",
+      "code/public/assets/systematic-review/graphical-results/prisma/Figure02.png",
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure03.png",
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure04.png",
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure05.png",
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure06.png",
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure07.png",
+      "code/public/assets/systematic-review/graphical-results/screening-04/Figure08.png",
+      "code/public/assets/systematic-review/graphical-results/screening-04/Figure09.png",
+      "code/public/assets/systematic-review/graphical-results/screening-04/Figure10.png",
+      "code/public/assets/systematic-review/graphical-results/screening-05/Figure11.png",
+      "code/public/assets/systematic-review/graphical-results/screening-05/Figure12.png",
+      "code/public/assets/systematic-review/graphical-results/screening-05/Figure13.png",
+      "code/public/assets/systematic-review/workpaper/previews/Page01.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page02.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page03.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page04.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page05.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page06.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page07.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page08.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page09.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page10.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page11.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page12.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page13.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page14.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page15.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page16.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page17.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page18.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page19.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page20.webp",
+      "code/public/assets/systematic-review/workpaper/previews/Page21.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "transformation": "Exportação do documento-fonte Google Docs: Excelência Operacional e Tecnologias Quânticas — Protocolo de Revisão Bibliográfica, 21 páginas"
   },
   {
     "id": "figure-01",
@@ -92,7 +237,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 1, p. 1",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/search-equations/Figure01.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/search-equations/Figure01.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-01-preview",
@@ -103,7 +264,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 1",
+    "original": "code/public/assets/systematic-review/graphical-results/search-equations/Figure01.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/search-equations/Figure01.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-02",
@@ -114,7 +289,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 2, p. 6",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/prisma/Figure02.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/prisma/Figure02.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-02-preview",
@@ -125,7 +316,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 2",
+    "original": "code/public/assets/systematic-review/graphical-results/prisma/Figure02.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/prisma/Figure02.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-03",
@@ -136,7 +341,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 3, p. 10",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure03.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure03.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-03-preview",
@@ -147,7 +368,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 3",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-03/Figure03.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure03.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-04",
@@ -158,7 +393,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 4, p. 11",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure04.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure04.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-04-preview",
@@ -169,7 +420,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 4",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-03/Figure04.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure04.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-05",
@@ -180,7 +445,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 5, p. 12",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure05.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure05.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-05-preview",
@@ -191,7 +472,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 5",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-03/Figure05.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure05.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-06",
@@ -202,7 +497,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 6, p. 13",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure06.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure06.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-06-preview",
@@ -213,7 +524,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 6",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-03/Figure06.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure06.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-07",
@@ -224,7 +549,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 7, p. 13",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-03/Figure07.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure07.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-07-preview",
@@ -235,7 +576,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 7",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-03/Figure07.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-03/Figure07.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-08",
@@ -246,7 +601,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 8, p. 14",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-04/Figure08.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-04/Figure08.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-08-preview",
@@ -257,7 +628,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 8",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-04/Figure08.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-04/Figure08.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-09",
@@ -268,7 +653,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 9, p. 15",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-04/Figure09.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-04/Figure09.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-09-preview",
@@ -279,7 +680,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 9",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-04/Figure09.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-04/Figure09.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-10",
@@ -290,7 +705,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 10, p. 16",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-04/Figure10.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-04/Figure10.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-10-preview",
@@ -301,7 +732,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 10",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-04/Figure10.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-04/Figure10.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-11",
@@ -312,7 +757,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 11, p. 18",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-05/Figure11.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-05/Figure11.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-11-preview",
@@ -323,7 +784,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 11",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-05/Figure11.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-05/Figure11.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-12",
@@ -334,7 +809,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 12, p. 19",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-05/Figure12.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-05/Figure12.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-12-preview",
@@ -345,7 +836,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 12",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-05/Figure12.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-05/Figure12.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-13",
@@ -356,7 +861,23 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Imagem original extraída do PDF, figura 13, p. 19",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [
+      "code/public/assets/systematic-review/graphical-results/screening-05/Figure13.webp"
+    ],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-05/Figure13.png",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "figure-13-preview",
@@ -367,7 +888,21 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Prévia otimizada da figura 13",
+    "original": "code/public/assets/systematic-review/graphical-results/screening-05/Figure13.png",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/graphical-results/screening-05/Figure13.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/content/ReviewFigures.json",
+      "code/src/components/viewers/FigureGallery.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "seminar-page-1",
@@ -378,7 +913,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de Seminar.pdf, página 1",
+    "original": "code/public/assets/article-project/overview/Seminar.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/article-project/overview/previews/Page01.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-1",
@@ -389,7 +937,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 1",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page01.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-2",
@@ -400,7 +961,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 2",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page02.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-3",
@@ -411,7 +985,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 3",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page03.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-4",
@@ -422,7 +1009,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 4",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page04.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-5",
@@ -433,7 +1033,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 5",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page05.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-6",
@@ -444,7 +1057,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 6",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page06.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-7",
@@ -455,7 +1081,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 7",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page07.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-8",
@@ -466,7 +1105,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 8",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page08.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-9",
@@ -477,7 +1129,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 9",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page09.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-10",
@@ -488,7 +1153,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 10",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page10.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-11",
@@ -499,7 +1177,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 11",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page11.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-12",
@@ -510,7 +1201,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 12",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page12.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-13",
@@ -521,7 +1225,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 13",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page13.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-14",
@@ -532,7 +1249,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 14",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page14.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-15",
@@ -543,7 +1273,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 15",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page15.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-16",
@@ -554,7 +1297,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 16",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page16.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-17",
@@ -565,7 +1321,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 17",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page17.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-18",
@@ -576,7 +1345,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 18",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page18.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-19",
@@ -587,7 +1369,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 19",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page19.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-20",
@@ -598,7 +1393,20 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 20",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page20.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
   },
   {
     "id": "workpaper-page-21",
@@ -609,6 +1417,528 @@
     "rights": "Autoria do pesquisador; publicação solicitada",
     "approval": "Briefing de 05/12/2026; somente conteúdo autorizado",
     "access": "public",
-    "generated": true
+    "generated": true,
+    "description": "Renderização fiel de LiteratureReview.pdf, página 21",
+    "original": "code/public/assets/systematic-review/workpaper/LiteratureReview.pdf",
+    "derivatives": [],
+    "authorship": "Researcher; third-party rights retained",
+    "githubPath": "code/public/assets/systematic-review/workpaper/previews/Page21.webp",
+    "drivePath": "not verified",
+    "references": [
+      "code/src/components/viewers/PdfViewer.tsx"
+    ],
+    "dimensions": "not verified",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Derived from approved PDF by code/scripts/prepare_review_assets.py"
+  },
+  {
+    "id": "icon-menu",
+    "path": "code/public/assets/icons/Menu.svg",
+    "description": "Abre a navegação lateral.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Menu.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Menu.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Menu.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-close",
+    "path": "code/public/assets/icons/Close.svg",
+    "description": "Fecha painel ou visualizador.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Close.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Close.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Close.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-plus",
+    "path": "code/public/assets/icons/Plus.svg",
+    "description": "Aumenta escala ou expande grupo.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Plus.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Plus.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Plus.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-minus",
+    "path": "code/public/assets/icons/Minus.svg",
+    "description": "Reduz escala ou recolhe grupo.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Minus.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Minus.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Minus.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-previous",
+    "path": "code/public/assets/icons/Previous.svg",
+    "description": "Página ou figura anterior.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Previous.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Previous.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Previous.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-next",
+    "path": "code/public/assets/icons/Next.svg",
+    "description": "Página ou figura seguinte.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Next.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Next.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Next.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-down",
+    "path": "code/public/assets/icons/Down.svg",
+    "description": "Abre opções ou ordena descendente.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Down.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Down.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Down.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-up",
+    "path": "code/public/assets/icons/Up.svg",
+    "description": "Recolhe opções ou ordena ascendente.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Up.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Up.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Up.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-download",
+    "path": "code/public/assets/icons/Download.svg",
+    "description": "Baixa arquivo autorizado; seta sobre bandeja.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Download.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Download.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Download.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-external",
+    "path": "code/public/assets/icons/External.svg",
+    "description": "Abre destino em outra aba.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/External.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/External.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/External.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-expand",
+    "path": "code/public/assets/icons/Expand.svg",
+    "description": "Amplia ou entra em tela cheia.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Expand.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Expand.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Expand.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-restore",
+    "path": "code/public/assets/icons/Restore.svg",
+    "description": "Restaura exibição interna.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Restore.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Restore.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Restore.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-info",
+    "path": "code/public/assets/icons/Info.svg",
+    "description": "Fonte, legenda e metodologia.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Info.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Info.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Info.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-check",
+    "path": "code/public/assets/icons/Check.svg",
+    "description": "Indica opção ativa.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Check.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Check.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Check.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-fit",
+    "path": "code/public/assets/icons/Fit.svg",
+    "description": "Restaura escala de referência.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Fit.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Fit.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Fit.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-sort",
+    "path": "code/public/assets/icons/Sort.svg",
+    "description": "Ordena coluna.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Sort.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Sort.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Sort.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-copy",
+    "path": "code/public/assets/icons/Copy.svg",
+    "description": "Copia conteúdo.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Copy.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Copy.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Copy.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-search",
+    "path": "code/public/assets/icons/Search.svg",
+    "description": "Localiza conteúdo.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Search.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Search.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Search.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-minimize",
+    "path": "code/public/assets/icons/Minimize.svg",
+    "description": "Reservado para janelas gerenciadas.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Minimize.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Minimize.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Minimize.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-maximize",
+    "path": "code/public/assets/icons/Maximize.svg",
+    "description": "Reservado para janelas gerenciadas.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/Maximize.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/Maximize.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/Maximize.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-restoreWindow",
+    "path": "code/public/assets/icons/RestoreWindow.svg",
+    "description": "Reservado para janelas gerenciadas.",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/RestoreWindow.svg",
+    "format": "SVG",
+    "page": "shared interface",
+    "rights": "LCR internal standard; reuse requested",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/RestoreWindow.svg",
+    "derivatives": [],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/RestoreWindow.svg",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "24 x 24 viewBox",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "transformation": "Copied verbatim from central Framework"
+  },
+  {
+    "id": "icon-catalog",
+    "path": "code/public/assets/icons/IconCatalog.json",
+    "description": "Official icon metadata",
+    "source": "LeonardoCamargoRossato/NV-Quantum-VirtualLab@8990c5e8c540a8d7b556b28c715ad8132c11bf60:code/public/assets/icons/IconCatalog.json",
+    "format": "JSON",
+    "page": "shared interface",
+    "rights": "LCR standard",
+    "approval": "official LCR catalog 1.0.0",
+    "access": "public",
+    "original": "code/public/assets/icons/IconCatalog.json",
+    "derivatives": [
+      "code/src/components/ui/IconCatalogGenerated.ts"
+    ],
+    "authorship": "LCR Framework",
+    "githubPath": "code/public/assets/icons/IconCatalog.json",
+    "drivePath": "not applicable",
+    "references": [
+      "code/src/components/ui/LcrIcon.tsx"
+    ],
+    "dimensions": "not applicable",
+    "sizeBytes": "not verified",
+    "sha256": "not verified",
+    "gitBlob": "a0c245954253d49a77eed0dd185ab7a1bdf4e9ee",
+    "transformation": "Copied verbatim; generated metadata adapter"
   }
 ]
