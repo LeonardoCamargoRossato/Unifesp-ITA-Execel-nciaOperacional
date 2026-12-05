@@ -66,3 +66,11 @@
  #focused-review-charts .review-selected-grid{grid-template-rows:none}
  .review-selected-grid>.review-chart{height:21rem}
 }
+
+/* Hotfix: align compact actions to the right edge of the results header. */
+.review-results-heading{display:flex;align-items:center;justify-content:space-between;gap:.45rem .85rem;flex-wrap:wrap}
+.review-results-heading>h2{margin:0;flex:1 1 auto;min-width:0}
+.review-results-actions{justify-content:flex-end;align-items:center;margin-left:auto;gap:.35rem}
+.review-results-actions button{font-size:.75rem;line-height:1.2;padding:.28rem .5rem;min-height:28px;white-space:normal}
+.review-results-actions .review-focus-button{white-space:nowrap}
+@media(max-width:700px){.review-results-actions{max-width:100%}.review-results-actions button{font-size:.72rem}}
