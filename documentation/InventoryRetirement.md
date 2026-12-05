@@ -1,0 +1,5 @@
+# Retirada do inventário bibliográfico público
+
+Em 04/12/2026, o responsável solicitou preservar a funcionalidade em acervo privado e retirar o inventário do site. A versão anterior (97fbdc3b) foi arquivada integralmente no Drive privado, incluindo código-fonte, versão compilada, evidências de testes e snapshot da planilha mestre. Os hashes SHA-256 dos arquivos e as permissões foram verificados antes da remoção. A planilha original não foi alterada. Não registrar URLs do acervo privado neste repositório.
+
+A retirada remove rota, menu, link da revisão, componentes, código de importação e OAuth, textos exclusivos, testes do fluxo retirado e documentação operacional relacionada do estado atual. A metodologia PRISMA e as demais páginas permanecem. O acesso direto à rota antiga retorna a página de não encontrado. O Quality Gate verifica a ausência da funcionalidade no código e build. Histórico Git não reescrito; versões antigas não devem ser republicadas. Não havia planilha mestre nem credenciais incorporadas ao build anterior. 
