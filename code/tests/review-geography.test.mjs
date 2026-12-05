@@ -14,3 +14,18 @@ test('geographic totals and publication years reconcile with all four screening 
   });
   assert.deepEqual(geo.journalCountries.map(rows=>sum(rows.filter(r=>r.en!=='Unknown'))),[17,17,14,12]);
 });
+
+const venue=read('ReviewVenueDistribution.json');
+test('every subset has journal countries and publication areas with reconciled coverage',()=>{
+  assert.deepEqual(venue.counts,[491,217,48,14]);
+  venue.coverage.forEach((c,i)=>{
+    assert.equal(c.journal+c.nonJournal+c.unmatched,venue.counts[i]);
+    assert.equal(c.area+c.areaUnknown,venue.counts[i]);
+    assert.equal(sum(venue.journalCountries[i]),venue.counts[i]);
+    assert.equal(sum(venue.journalCountries[i].filter(r=>r.en!=='Not a journal'&&r.en!=='Not verified')),c.journal);
+    assert.ok(venue.publicationAreas[i].length>0);
+    assert.equal(c.unmatched,0);
+  });
+  assert.deepEqual(venue.coverage.map(c=>c.journal),[225,216,47,14]);
+  assert.ok(venue.uniqueThemes.length===8);
+});
