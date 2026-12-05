@@ -23,6 +23,10 @@
     [
       "Ecossistemas de inovação",
       "Innovation ecosystems"
+    ],
+    [
+      "Tipos documentais",
+      "Document types"
     ]
   ],
   "stageNames": [
@@ -120,6 +124,16 @@
       "pt": "WorkPaper §2, §9 — definição contextual (síntese didática)",
       "en": "WorkPaper §2, §9 — contextual definition (educational summary)",
       "url": "/revisao-sistematica/workpaper"
+    },
+    "scopusTypes": {
+      "pt": "Elsevier — Scopus Content Coverage Guide, §3.1; códigos DOCTYPE",
+      "en": "Elsevier — Scopus Content Coverage Guide, §3.1; DOCTYPE codes",
+      "url": "https://www.elsevier.support/scopus/answer/how-can-i-best-use-the-advanced-search"
+    },
+    "scopusConferenceReview": {
+      "pt": "Scopus Content Reference Guide — classificação histórica; códigos DOCTYPE",
+      "en": "Scopus Content Reference Guide — historical classification; DOCTYPE codes",
+      "url": "https://www.auric.or.kr/UserFiles_news/File/content_coverage.pdf"
     }
   },
   "entries": [
@@ -1256,6 +1270,118 @@
       "de": "Degree of readiness for offering, adoption and market sustainability.",
       "ap": "Distinguir potencial de comercialização de resultado demonstrado.",
       "ae": "Distinguish commercialization potential from demonstrated outcomes."
+    },
+    {
+      "id": 82,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Artigo",
+      "en": "Article",
+      "abbr": "ar",
+      "dp": "Trabalho que apresenta investigação original ou uma contribuição científica fundamentada, com dados, métodos, argumentos ou resultados.",
+      "de": "Work reporting original research or a substantiated scholarly contribution, with data, methods, arguments or findings.",
+      "ap": "169 registros brutos. A fonte e o resumo também são avaliados na triagem.",
+      "ae": "169 raw records. Source and abstract are also assessed during screening."
+    },
+    {
+      "id": 83,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Trabalho de conferência",
+      "en": "Conference paper",
+      "abbr": "cp",
+      "dp": "Comunicação científica individual vinculada a congresso ou simpósio, frequentemente publicada em anais. Pode relatar pesquisa original; o tipo não comprova nem exclui revisão por pares.",
+      "de": "Individual scholarly contribution associated with a conference or symposium, often published in proceedings. May report original research; its type alone does not establish peer review.",
+      "ap": "166 registros brutos; fora do recorte documental priorizado.",
+      "ae": "166 raw records; outside the prioritized document subset."
+    },
+    {
+      "id": 84,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Capítulo de livro",
+      "en": "Book chapter",
+      "abbr": "ch",
+      "dp": "Parte identificável de um livro, dedicada a um tópico específico, com autoria própria ou compartilhada. Não equivale ao livro completo.",
+      "de": "Identifiable part of a book on a specific topic, with individual or shared authorship. Not the entire book.",
+      "ap": "82 registros brutos; fora do recorte documental priorizado.",
+      "ae": "82 raw records; outside the prioritized document subset."
+    },
+    {
+      "id": 85,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Revisão",
+      "en": "Review",
+      "abbr": "re",
+      "dp": "Síntese e análise crítica de trabalhos anteriores sobre um tema científico. Pode ser narrativa ou sistemática; a classificação não garante que siga um protocolo sistemático.",
+      "de": "Synthesis and critical analysis of previous research on a scholarly topic. May be narrative or systematic; the label alone does not establish a systematic protocol.",
+      "ap": "56 registros brutos. Revisões em periódicos são candidatas, sujeitas aos demais critérios.",
+      "ae": "56 raw records. Journal reviews are candidates, subject to other criteria."
+    },
+    {
+      "id": 86,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusConferenceReview",
+      "pt": "Revisão de conferência",
+      "en": "Conference review",
+      "abbr": "cr",
+      "dp": "Registro que resume o conjunto de contribuições de uma conferência ou seus anais, em vez de sintetizar necessariamente a literatura científica de um tema. Distingue-se do trabalho individual de conferência e da revisão de literatura.",
+      "de": "Record summarizing a conference's contributions or proceedings rather than necessarily synthesizing the research literature on a topic. Distinct from an individual conference paper and a literature review.",
+      "ap": "15 registros brutos; fora do recorte documental priorizado.",
+      "ae": "15 raw records; outside the prioritized document subset."
+    },
+    {
+      "id": 87,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Livro",
+      "en": "Book",
+      "abbr": "bk",
+      "dp": "Obra acadêmica publicada como unidade completa, podendo reunir capítulos ou desenvolver um tema de forma contínua.",
+      "de": "Scholarly work published as a complete unit, possibly containing chapters or developing a continuous treatment of a topic.",
+      "ap": "15 registros brutos; fora do recorte documental priorizado.",
+      "ae": "15 raw records; outside the prioritized document subset."
+    },
+    {
+      "id": 88,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Editorial",
+      "en": "Editorial",
+      "abbr": "ed",
+      "dp": "Texto de apresentação, comentário ou posicionamento editorial, frequentemente relacionado a uma edição ou a um tema. Não constitui necessariamente pesquisa original.",
+      "de": "Editorial introduction, commentary or viewpoint, often related to an issue or topic. Not necessarily original research.",
+      "ap": "2 registros brutos; fora do recorte documental priorizado.",
+      "ae": "2 raw records; outside the prioritized document subset."
+    },
+    {
+      "id": 89,
+      "cat": 6,
+      "stage": 2,
+      "use": 0,
+      "source": "scopusTypes",
+      "pt": "Errata",
+      "en": "Erratum",
+      "abbr": "er",
+      "dp": "Aviso vinculado a um trabalho já publicado para registrar correções. Na classificação Scopus, o tipo também pode abranger outros avisos editoriais, como retratações.",
+      "de": "Notice linked to an earlier publication to record corrections. The Scopus category can also cover other editorial notices such as retractions.",
+      "ap": "1 registro bruto; não tratado como estudo independente.",
+      "ae": "1 raw record; not treated as an independent study."
     }
   ]
 }

@@ -74,3 +74,19 @@
 .review-results-actions button{font-size:.75rem;line-height:1.2;padding:.28rem .5rem;min-height:28px;white-space:normal}
 .review-results-actions .review-focus-button{white-space:nowrap}
 @media(max-width:700px){.review-results-actions{max-width:100%}.review-results-actions button{font-size:.72rem}}
+
+/* Historical charts: consistent card height, scrolling inside the plot only. */
+.review-history-content .review-card-grid,.review-history-content .review-supplement-grid{grid-auto-rows:16rem;align-items:stretch}
+.review-history-content .review-card-grid>.review-chart,.review-history-content .review-supplement-grid>.review-chart,.review-history-content>.review-chart,.review-supplement-grid>.review-chart{height:16rem;box-sizing:border-box;display:flex;flex-direction:column;min-height:0;overflow:hidden;gap:.45rem}
+.review-history-content .review-chart>.review-bars,.review-supplement-grid>.review-chart>.review-bars{flex:1;min-height:0;overflow:auto;align-content:start;margin:0;padding:.25rem .3rem .25rem 0;overscroll-behavior:contain}
+.review-history-content .review-chart>.review-histogram-scroll{flex:1;min-height:0;overflow:auto;display:flex}
+.review-history-content .review-histogram{height:100%;flex:1 0 auto}
+.review-chart-info-wide{width:min(760px,calc(100% - 2rem));max-height:85dvh}
+.review-info-list{display:grid;gap:.65rem;margin:.75rem 0}
+.review-info-list section{border-top:1px solid #d5e4db;padding-top:.65rem}
+.review-info-list h4,.review-info-types dt{margin:0;font-size:.9rem;font-weight:750;color:#164f36}
+.review-info-list .review-code{margin:.4rem 0;font-size:.8rem}
+.review-info-types{display:grid;gap:.65rem;margin:.75rem 0}
+.review-info-types>div{border-bottom:1px solid #d5e4db;padding-bottom:.5rem}
+.review-info-types dd{margin:.3rem 0 0;color:#355c49;font-size:.86rem;line-height:1.45}
+.review-info-link{display:inline-block;margin-top:.7rem;padding:.5rem .75rem;background:#0b583a;color:white;border-radius:6px;font-size:.85rem;font-weight:700;text-decoration:none}
