@@ -80,7 +80,8 @@
       "version": "Versão Drive",
       "modified": "Modificada em",
       "stale": "Última leitura preservada; atualização não concluída",
-      "empty": "Conecte o Google Drive para carregar a planilha mestre, ou importe um XLSX local como alternativa."
+      "empty": "Conecte o Google Drive para carregar a planilha mestre, ou importe um XLSX local como alternativa.",
+      "clientPlaceholder": "*.apps.googleusercontent.com"
     }
   },
   "en": {
@@ -164,7 +165,8 @@
       "version": "Drive version",
       "modified": "Modified at",
       "stale": "Previous read preserved; update not completed",
-      "empty": "Connect Google Drive to load the master workbook, or import a local XLSX as an alternative."
+      "empty": "Connect Google Drive to load the master workbook, or import a local XLSX as an alternative.",
+      "clientPlaceholder": "*.apps.googleusercontent.com"
     }
   }
 }
