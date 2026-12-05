@@ -16,6 +16,10 @@ def check_file(path, expected):
     if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
         raise ValueError("Approved PDF checksum mismatch: " + str(path))
 def generate():
+    catalog = ROOT / "src/content/ReviewFigures.json"
+    stamp = ROOT / ".review-assets-stamp"
+    signature = hashlib.sha256(Path(__file__).read_bytes() + catalog.read_bytes() + "".join(d[2] for d in DOCS).encode()).hexdigest()
+    refresh = not stamp.exists() or stamp.read_text() != signature
     for rel, pages, digest in DOCS:
         source = PUBLIC / rel
         check_file(source, digest)
@@ -26,7 +30,7 @@ def generate():
                 raise ValueError("PDF page count mismatch")
             for i, page in enumerate(doc, 1):
                 out = folder / f"Page{i:02d}.webp"
-                if not out.exists():
+                if refresh or not out.exists():
                     scale = 1600 / page.rect.width
                     pix = page.get_pixmap(matrix=fitz.Matrix(scale, scale), alpha=False)
                     Image.frombytes("RGB", (pix.width, pix.height), pix.samples).save(out, "WEBP", quality=87, method=4)
@@ -37,16 +41,17 @@ def generate():
             target.parent.mkdir(parents=True, exist_ok=True)
             original = target.with_suffix(".png")
             preview = target.with_suffix(".webp")
-            if not original.exists():
+            if refresh or not original.exists():
                 ref = doc[figure["page"] - 1].get_images(full=True)[figure["index"]][0]
                 pix = fitz.Pixmap(doc, ref)
                 if pix.colorspace.n != 3:
                     pix = fitz.Pixmap(fitz.csRGB, pix)
                 pix.save(original)
-            if not preview.exists():
+            if refresh or not preview.exists():
                 with Image.open(original) as im:
                     im.thumbnail((1000, 1000))
                     im.convert("RGB").save(preview, "WEBP", quality=86, method=4)
+    stamp.write_text(signature)
     print("Approved PDFs and all 13 figure derivatives verified.")
 def verify_dist():
     dist = ROOT / "dist"

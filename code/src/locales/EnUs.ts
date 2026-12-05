@@ -22,7 +22,7 @@ export const enUs: Dictionary = {
   "viewerFailure": "Preview unavailable. Open the original.",
   "graphicalResults": "Graphical results",
   "completeScreening": "Complete screening",
-  "literatureReviewWorkPaper": "Literature review workpaper",
+  "literatureReviewWorkPaper": "Literature review WorkPaper",
   "sectionInPreparation": "In preparation",
   "sectionPreparationDescription": "This section will be developed in the next stage of the systematic review.",
   "home": "Home",
