@@ -26,15 +26,16 @@ def sheet(path, number):
             if kind == "inlineStr":
                 return "".join(t.text or "" for t in cell.findall(".//m:t", NS))
             return v.text if v is not None else ""
-        return [{re.match(r"[A-Z]+", c.get("r")).group(): value(c)
-                 for c in row.findall("m:c", NS)}
+        return [{"_row": int(row.get("r")), **{re.match(r"[A-Z]+", c.get("r")).group(): value(c)
+                 for c in row.findall("m:c", NS)}}
                 for row in ET.fromstring(z.read(f"xl/worksheets/sheet{number}.xml")).findall(".//m:sheetData/m:row", NS)]
 
 def records(rows, col="A"):
     return [r for r in rows if (r.get(col) or "").startswith("SCP-")]
 
 def year(r, col):
-    return min(2026, int(float(r[col])))
+    original = int(float(r[col]))
+    return 2026 if original == 2027 else original
 
 def years(rows, col):
     return Counter(year(r, col) for r in rows)
@@ -70,7 +71,7 @@ def main():
         # Preserve physical row indexes by explicit row attribute; source sheets contain all row entries.
         rs=sheet(args.screening,i)
         expected={r["en"]:r["value"] for r in split[key]}
-        source={r.get("A"):int(float(r["B"])) for r in rs if r.get("A") in expected and re.fullmatch(r"\d+(?:\.0)?",r.get("B",""))}
+        source={r.get("A"):int(float(r["B"])) for r in rs if first <= r["_row"] <= last and r.get("A") in expected and re.fullmatch(r"\d+(?:\.0)?",r.get("B",""))}
         assert source==expected, key
     for path in (args.base,args.screening,args.priority):
         print("Source SHA-256:",hashlib.sha256(path.read_bytes()).hexdigest())

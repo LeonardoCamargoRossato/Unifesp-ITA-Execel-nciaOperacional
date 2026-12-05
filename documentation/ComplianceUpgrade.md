@@ -5,3 +5,5 @@ Baseline bcf8bd0aee8e424086fe32545e2e7c9055b7bb4b. Scope: synchronize norms, off
 Performance.spec.mjs measures cold/warm on the same route and viewport. Existing Quality Gate builds the audited baseline in a detached worktree, then runs the identical fixture on candidate. Data are emitted to the job log and artifacts. Lab event duration is not field INP. No unverified values are reported.
 
 Private source audit completed after locating the original T03/04 workbook and newer T05 extraction matrix; see ScientificSourceAudit.md. Re-run optional verify_scientific_sources.py with authorized local files. Geography by class and complete peer-review audit remain separate.
+
+First full candidate run (47545132485): five added interaction tests and controlled metrics fixture passed; existing bilingual dropdown tests exposed text/check baseline regression, subsequently fixed. No critical regression allowed to merge. Cold baseline/candidate transfer 136338/140639 bytes and 13/18 requests; warm 3900/5400 bytes. Additional requests are used official icons, not high-resolution figures. Single lab run does not establish statistical improvement.
