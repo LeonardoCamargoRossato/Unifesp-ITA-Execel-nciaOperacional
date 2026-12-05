@@ -46,6 +46,8 @@ jobs:
         run: |
           LCR_BROWSER=firefox npx playwright test --config PlaywrightConfig.mjs Experience.spec.mjs CrossBrowser.spec.mjs --output test-results-firefox
           LCR_BROWSER=webkit npx playwright test --config PlaywrightConfig.mjs Experience.spec.mjs CrossBrowser.spec.mjs --output test-results-webkit
+      - name: Audit actual public asset metadata
+        run: python3 scripts/audit_asset_metadata.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

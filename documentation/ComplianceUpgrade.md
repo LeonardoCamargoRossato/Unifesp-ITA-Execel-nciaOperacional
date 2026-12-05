@@ -16,3 +16,5 @@ First full candidate run (47545132485): five added interaction tests and control
 - Quality Gate existente ampliado para Firefox e WebKit, além de Chromium. Pinça CDP permanece Chromium; não equivale a Safari/iOS físico.
 - Info de gráfico de barras ampliado movido para toolbar; botões de etapas e controles do glossário recebem IDs estáveis para restauração de foco.
 - Auditoria de acessibilidade automatizada é parcial, não certificação WCAG. Dispositivos físicos e validação humana de contraste e leitores de tela permanecem separados.
+
+Inventário: 30/78 recursos receberam tamanho e blob Git verificados pela árvore versionada. O script audit_asset_metadata.py gera evidência SHA-256, tamanho e dimensões diretamente dos bytes públicos no gate; não inventa autoria, direitos ou localização Drive. Valores editoriais não comprovados continuam explicitamente não verificados.

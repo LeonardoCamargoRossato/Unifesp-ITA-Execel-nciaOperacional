@@ -20,9 +20,10 @@
       "code/src/content/ProductStructure.json"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
+    "sizeBytes": 2463,
     "sha256": "not verified",
-    "transformation": "Original vector created for this project"
+    "transformation": "Original vector created for this project",
+    "gitBlob": "76fb10efa61c9d2ed532ebb5de021fc7b39f8e9c"
   },
   {
     "id": "author-profile",
@@ -44,9 +45,10 @@
       "code/src/content/ProductStructure.json"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
+    "sizeBytes": 17094,
     "sha256": "not verified",
-    "transformation": "LeonardoCamargoRossato/LCR-SolutionsArchitecture-IA-Quantum/code/public/assets/about/profile/1792380122932-87ee4d65-cc32-4005-85d5-24fb6ed67957-fotoperfilLCR.webp"
+    "transformation": "LeonardoCamargoRossato/LCR-SolutionsArchitecture-IA-Quantum/code/public/assets/about/profile/1792380122932-87ee4d65-cc32-4005-85d5-24fb6ed67957-fotoperfilLCR.webp",
+    "gitBlob": "ad311ecaa26b0b37ba26bbea7fec36a41aae9e61"
   },
   {
     "id": "brazil-flag",
@@ -68,9 +70,10 @@
       "code/src/content/ProductStructure.json"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
+    "sizeBytes": 288,
     "sha256": "not verified",
-    "transformation": "Original simplified vector"
+    "transformation": "Original simplified vector",
+    "gitBlob": "1cf9ba8b400c5f47878d2043507b1114142f964a"
   },
   {
     "id": "quantum-flow-en",
@@ -93,9 +96,10 @@
       "code/src/content/ProductStructure.json"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
+    "sizeBytes": 2446,
     "sha256": "not verified",
-    "transformation": "Localized derivative of QuantumFlow.svg"
+    "transformation": "Localized derivative of QuantumFlow.svg",
+    "gitBlob": "1298d08f643a135b0f3b7b86e3222f5b952a8706"
   },
   {
     "id": "us-flag",
@@ -117,9 +121,10 @@
       "code/src/content/ProductStructure.json"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
+    "sizeBytes": 1020,
     "sha256": "not verified",
-    "transformation": "Original SVG of US flag"
+    "transformation": "Original SVG of US flag",
+    "gitBlob": "286fc399c381e66ceafccbc4de5543311b55e4d0"
   },
   {
     "id": "operational-excellence-mark",
@@ -141,9 +146,10 @@
       "code/src/content/ProductStructure.json"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
+    "sizeBytes": 533,
     "sha256": "not verified",
-    "transformation": "Original productivity chart symbol"
+    "transformation": "Original productivity chart symbol",
+    "gitBlob": "32b3f2add32b6e8044414cd222441b96c72c86da"
   },
   {
     "id": "seminar-pdf",
@@ -167,8 +173,9 @@
       "code/src/components/viewers/PdfViewer.tsx"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
-    "transformation": "Original anexado: Seminario_ExelenciaOperacional_naEraDas_TecnologiasQuanticas__LeonardoRossato.pdf"
+    "sizeBytes": 316685,
+    "transformation": "Original anexado: Seminario_ExelenciaOperacional_naEraDas_TecnologiasQuanticas__LeonardoRossato.pdf",
+    "gitBlob": "cffba60032080a33af267126d3c373df1820d1a3"
   },
   {
     "id": "review-pdf",
@@ -225,8 +232,9 @@
       "code/src/components/viewers/PdfViewer.tsx"
     ],
     "dimensions": "not verified",
-    "sizeBytes": "not verified",
-    "transformation": "Exportação do documento-fonte Google Docs: Excelência Operacional e Tecnologias Quânticas — Protocolo de Revisão Bibliográfica, 21 páginas"
+    "sizeBytes": 1845710,
+    "transformation": "Exportação do documento-fonte Google Docs: Excelência Operacional e Tecnologias Quânticas — Protocolo de Revisão Bibliográfica, 21 páginas",
+    "gitBlob": "12b1a2c4680c9a922b89c8a11e1bc1df726687dd"
   },
   {
     "id": "figure-01",
@@ -1451,9 +1459,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 202,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "ccdb0fb942a52cd028bbad86b9ccf9ad6c700d4e"
   },
   {
     "id": "icon-close",
@@ -1474,9 +1483,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 199,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "ebc44cc43be5d8f39967eb35f66eea837102fc34"
   },
   {
     "id": "icon-plus",
@@ -1497,9 +1507,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 195,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "bc715d7785696f145cd6d70e83e10095c1402a9a"
   },
   {
     "id": "icon-minus",
@@ -1520,9 +1531,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 187,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "ee89cc1e9bc39dec2eee20fd99dc24021d6e55cd"
   },
   {
     "id": "icon-previous",
@@ -1543,9 +1555,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 192,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "db4990c6fc2d2e71cefab0b7a60955aa931a39fd"
   },
   {
     "id": "icon-next",
@@ -1566,9 +1579,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 191,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "1cb4d959c171734f143b09a7f2f00f7e85cb516a"
   },
   {
     "id": "icon-down",
@@ -1589,9 +1603,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 191,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "48549f6e7da6318076ebc2a7e6fcb5ffd16bc665"
   },
   {
     "id": "icon-up",
@@ -1612,9 +1627,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 192,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "6b8adb081c473644ccc8bfc8cb3a8f6c6e7c1ee7"
   },
   {
     "id": "icon-download",
@@ -1635,9 +1651,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 213,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "e64d6be40e21fad4ea5293a50207868384fa8028"
   },
   {
     "id": "icon-external",
@@ -1658,9 +1675,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 214,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "f185d117b4213dbe2c801be72b1d944c082bd1f9"
   },
   {
     "id": "icon-expand",
@@ -1681,9 +1699,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 215,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "87f6d40b3871c88053db736743f8b589edc02b1d"
   },
   {
     "id": "icon-restore",
@@ -1704,9 +1723,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 215,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "d9277064bfdbbfe91c23cc4340b154ff5f16b951"
   },
   {
     "id": "icon-info",
@@ -1727,9 +1747,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 236,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "015b64c8adf1f199863d131132a5846532635ac6"
   },
   {
     "id": "icon-check",
@@ -1750,9 +1771,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 193,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "e5448d48bb5204fc36cd91de694406c2f50404ca"
   },
   {
     "id": "icon-fit",
@@ -1773,9 +1795,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 220,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "6670a0b37a244e968d616ef7730f37038f6a5867"
   },
   {
     "id": "icon-sort",
@@ -1796,9 +1819,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 204,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "0c8078f4be7f07d5d05e110b52b357cbfa5e965c"
   },
   {
     "id": "icon-copy",
@@ -1819,9 +1843,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 202,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "076a5a17a2eeca648ee01f0d44fcbd54c8288c9e"
   },
   {
     "id": "icon-search",
@@ -1842,9 +1867,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 224,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "23a823095fbff56349fb923ac1ff6ab9b8990445"
   },
   {
     "id": "icon-minimize",
@@ -1865,9 +1891,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 187,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "b4c56f282ec4f69e8c918cd46381597279ecc3c1"
   },
   {
     "id": "icon-maximize",
@@ -1888,9 +1915,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 192,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "cd1ff72721bb5cc2a81cff566b7f1863370e1913"
   },
   {
     "id": "icon-restoreWindow",
@@ -1911,9 +1939,10 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "24 x 24 viewBox",
-    "sizeBytes": "not verified",
+    "sizeBytes": 202,
     "sha256": "not verified",
-    "transformation": "Copied verbatim from central Framework"
+    "transformation": "Copied verbatim from central Framework",
+    "gitBlob": "076a5a17a2eeca648ee01f0d44fcbd54c8288c9e"
   },
   {
     "id": "icon-catalog",
@@ -1936,7 +1965,7 @@
       "code/src/components/ui/LcrIcon.tsx"
     ],
     "dimensions": "not applicable",
-    "sizeBytes": "not verified",
+    "sizeBytes": 3805,
     "sha256": "not verified",
     "gitBlob": "a0c245954253d49a77eed0dd185ab7a1bdf4e9ee",
     "transformation": "Copied verbatim; generated metadata adapter"
