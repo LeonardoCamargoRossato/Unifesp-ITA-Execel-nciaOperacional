@@ -90,3 +90,8 @@
 .review-info-types>div{border-bottom:1px solid #d5e4db;padding-bottom:.5rem}
 .review-info-types dd{margin:.3rem 0 0;color:#355c49;font-size:.86rem;line-height:1.45}
 .review-info-link{display:inline-block;margin-top:.7rem;padding:.5rem .75rem;background:#0b583a;color:white;border-radius:6px;font-size:.85rem;font-weight:700;text-decoration:none}
+
+.review-theme-history{margin-top:.8rem}
+.review-theme-history .review-card-grid>.review-chart{height:16rem}
+.review-history-content .review-card-grid .review-chart-heading h3{font-size:.95rem}
+.review-chart-info>p{line-height:1.55}

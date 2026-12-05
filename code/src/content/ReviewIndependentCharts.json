@@ -1,0 +1,949 @@
+{
+  "source": "Approved WorkPaper PDF (SHA-256 c4efc06d2972c4c95d6dfc610b7306ceae2e19559814d006bf775cc131d0cad8), pp. 10, 14, 16. Frequencies transcribed from figure labels; theme-year series reconciled with themes04. Country residual = T03 minus T04, not class B alone.",
+  "author03": [
+    {
+      "pt": "quantum computing",
+      "en": "quantum computing",
+      "value": 51
+    },
+    {
+      "pt": "post-quantum cryptography",
+      "en": "post-quantum cryptography",
+      "value": 16
+    },
+    {
+      "pt": "quantum technology",
+      "en": "quantum technology",
+      "value": 15
+    },
+    {
+      "pt": "blockchain",
+      "en": "blockchain",
+      "value": 10
+    },
+    {
+      "pt": "artificial intelligence",
+      "en": "artificial intelligence",
+      "value": 9
+    },
+    {
+      "pt": "quantum key distribution",
+      "en": "quantum key distribution",
+      "value": 8
+    },
+    {
+      "pt": "machine learning",
+      "en": "machine learning",
+      "value": 8
+    },
+    {
+      "pt": "quantum sensing",
+      "en": "quantum sensing",
+      "value": 8
+    },
+    {
+      "pt": "cybersecurity",
+      "en": "cybersecurity",
+      "value": 8
+    },
+    {
+      "pt": "quantum communication",
+      "en": "quantum communication",
+      "value": 7
+    },
+    {
+      "pt": "quantum cryptography",
+      "en": "quantum cryptography",
+      "value": 6
+    },
+    {
+      "pt": "cryptography",
+      "en": "cryptography",
+      "value": 4
+    },
+    {
+      "pt": "innovation",
+      "en": "innovation",
+      "value": 4
+    },
+    {
+      "pt": "quantum machine learning",
+      "en": "quantum machine learning",
+      "value": 4
+    },
+    {
+      "pt": "internet of things",
+      "en": "internet of things",
+      "value": 4
+    },
+    {
+      "pt": "quantum readiness",
+      "en": "quantum readiness",
+      "value": 4
+    },
+    {
+      "pt": "2d materials",
+      "en": "2d materials",
+      "value": 3
+    },
+    {
+      "pt": "quantum metrology",
+      "en": "quantum metrology",
+      "value": 3
+    }
+  ],
+  "index03": [
+    {
+      "pt": "quantum computing",
+      "en": "quantum computing",
+      "value": 70
+    },
+    {
+      "pt": "quantum optics",
+      "en": "quantum optics",
+      "value": 37
+    },
+    {
+      "pt": "quantum technology",
+      "en": "quantum technology",
+      "value": 34
+    },
+    {
+      "pt": "quality control",
+      "en": "quality control",
+      "value": 33
+    },
+    {
+      "pt": "quantum cryptography",
+      "en": "quantum cryptography",
+      "value": 32
+    },
+    {
+      "pt": "quantum communication",
+      "en": "quantum communication",
+      "value": 25
+    },
+    {
+      "pt": "quantum theory",
+      "en": "quantum theory",
+      "value": 20
+    },
+    {
+      "pt": "network security",
+      "en": "network security",
+      "value": 19
+    },
+    {
+      "pt": "qubits",
+      "en": "qubits",
+      "value": 19
+    },
+    {
+      "pt": "quantum electronics",
+      "en": "quantum electronics",
+      "value": 19
+    },
+    {
+      "pt": "quantum efficiency",
+      "en": "quantum efficiency",
+      "value": 13
+    },
+    {
+      "pt": "machine learning",
+      "en": "machine learning",
+      "value": 12
+    },
+    {
+      "pt": "post-quantum cryptography",
+      "en": "post-quantum cryptography",
+      "value": 11
+    },
+    {
+      "pt": "quantum entanglement",
+      "en": "quantum entanglement",
+      "value": 11
+    },
+    {
+      "pt": "public key cryptography",
+      "en": "public key cryptography",
+      "value": 10
+    },
+    {
+      "pt": "learning systems",
+      "en": "learning systems",
+      "value": 9
+    },
+    {
+      "pt": "decision making",
+      "en": "decision making",
+      "value": 9
+    },
+    {
+      "pt": "artificial intelligence",
+      "en": "artificial intelligence",
+      "value": 9
+    }
+  ],
+  "author04": [
+    {
+      "pt": "Quantum computing",
+      "en": "Quantum computing",
+      "value": 25
+    },
+    {
+      "pt": "quantum technologies",
+      "en": "quantum technologies",
+      "value": 5
+    },
+    {
+      "pt": "quantum sensing",
+      "en": "quantum sensing",
+      "value": 4
+    },
+    {
+      "pt": "Quantum technology",
+      "en": "Quantum technology",
+      "value": 4
+    },
+    {
+      "pt": "post-quantum cryptography",
+      "en": "post-quantum cryptography",
+      "value": 3
+    },
+    {
+      "pt": "Quantum communication",
+      "en": "Quantum communication",
+      "value": 3
+    },
+    {
+      "pt": "standardization",
+      "en": "standardization",
+      "value": 3
+    },
+    {
+      "pt": "Blockchain",
+      "en": "Blockchain",
+      "value": 2
+    },
+    {
+      "pt": "machine learning",
+      "en": "machine learning",
+      "value": 2
+    },
+    {
+      "pt": "NISQ",
+      "en": "NISQ",
+      "value": 2
+    },
+    {
+      "pt": "Operations management",
+      "en": "Operations management",
+      "value": 2
+    },
+    {
+      "pt": "Quantum computer",
+      "en": "Quantum computer",
+      "value": 2
+    },
+    {
+      "pt": "quantum cryptography",
+      "en": "quantum cryptography",
+      "value": 2
+    },
+    {
+      "pt": "Quantum readiness",
+      "en": "Quantum readiness",
+      "value": 2
+    },
+    {
+      "pt": "Quantum software engineering",
+      "en": "Quantum software engineering",
+      "value": 2
+    }
+  ],
+  "index04": [
+    {
+      "pt": "Quantum Computing",
+      "en": "Quantum Computing",
+      "value": 19
+    },
+    {
+      "pt": "Quantum computers",
+      "en": "Quantum computers",
+      "value": 16
+    },
+    {
+      "pt": "Quantum optics",
+      "en": "Quantum optics",
+      "value": 13
+    },
+    {
+      "pt": "Quantum technologies",
+      "en": "Quantum technologies",
+      "value": 13
+    },
+    {
+      "pt": "Quantum Theory",
+      "en": "Quantum Theory",
+      "value": 11
+    },
+    {
+      "pt": "Qubits",
+      "en": "Qubits",
+      "value": 9
+    },
+    {
+      "pt": "Quantum communication",
+      "en": "Quantum communication",
+      "value": 7
+    },
+    {
+      "pt": "Quantum electronics",
+      "en": "Quantum electronics",
+      "value": 7
+    },
+    {
+      "pt": "quality control",
+      "en": "quality control",
+      "value": 5
+    },
+    {
+      "pt": "Standardization",
+      "en": "Standardization",
+      "value": 5
+    },
+    {
+      "pt": "benchmarking",
+      "en": "benchmarking",
+      "value": 4
+    },
+    {
+      "pt": "Commerce",
+      "en": "Commerce",
+      "value": 4
+    },
+    {
+      "pt": "Decision making",
+      "en": "Decision making",
+      "value": 4
+    },
+    {
+      "pt": "Information management",
+      "en": "Information management",
+      "value": 4
+    },
+    {
+      "pt": "Quanta computers",
+      "en": "Quanta computers",
+      "value": 4
+    }
+  ],
+  "themeYears04": [
+    {
+      "pt": "Computação, algoritmos e IA",
+      "en": "Computing, algorithms and AI",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 1
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 2
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 4
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 0
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 4
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 8
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 17
+        }
+      ]
+    },
+    {
+      "pt": "Hardware, materiais e fabricação",
+      "en": "Hardware, materials and manufacturing",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 1
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 1
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 3
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 0
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 2
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 3
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 11
+        }
+      ]
+    },
+    {
+      "pt": "Gestão e negócios",
+      "en": "Management and business",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 1
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 2
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 3
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 1
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 5
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 10
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 14
+        }
+      ]
+    },
+    {
+      "pt": "Qualidade, normas e confiabilidade",
+      "en": "Quality, standards and reliability",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 1
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 2
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 2
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 0
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 2
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 7
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "pt": "Criptografia e segurança",
+      "en": "Cryptography and security",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 1
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 0
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 1
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 0
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 2
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 3
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "pt": "Sensores e metrologia",
+      "en": "Sensors and metrology",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 0
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 0
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 3
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 1
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 3
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 2
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "pt": "Comunicações e redes",
+      "en": "Communications and networks",
+      "rows": [
+        {
+          "pt": "2020",
+          "en": "2020",
+          "value": 0
+        },
+        {
+          "pt": "2021",
+          "en": "2021",
+          "value": 0
+        },
+        {
+          "pt": "2022",
+          "en": "2022",
+          "value": 1
+        },
+        {
+          "pt": "2023",
+          "en": "2023",
+          "value": 0
+        },
+        {
+          "pt": "2024",
+          "en": "2024",
+          "value": 1
+        },
+        {
+          "pt": "2025",
+          "en": "2025",
+          "value": 4
+        },
+        {
+          "pt": "2026",
+          "en": "2026",
+          "value": 2
+        }
+      ]
+    }
+  ],
+  "authorOther": [
+    {
+      "pt": "China",
+      "en": "China",
+      "value": 53
+    },
+    {
+      "pt": "Índia",
+      "en": "India",
+      "value": 15
+    },
+    {
+      "pt": "Estados Unidos",
+      "en": "United States",
+      "value": 8
+    },
+    {
+      "pt": "Itália",
+      "en": "Italy",
+      "value": 8
+    },
+    {
+      "pt": "França",
+      "en": "France",
+      "value": 7
+    },
+    {
+      "pt": "Japão",
+      "en": "Japan",
+      "value": 6
+    },
+    {
+      "pt": "Reino Unido",
+      "en": "United Kingdom",
+      "value": 5
+    },
+    {
+      "pt": "Alemanha",
+      "en": "Germany",
+      "value": 4
+    },
+    {
+      "pt": "Rússia",
+      "en": "Russian Federation",
+      "value": 4
+    },
+    {
+      "pt": "Arábia Saudita",
+      "en": "Saudi Arabia",
+      "value": 4
+    },
+    {
+      "pt": "Malásia",
+      "en": "Malaysia",
+      "value": 4
+    },
+    {
+      "pt": "Espanha",
+      "en": "Spain",
+      "value": 3
+    },
+    {
+      "pt": "Canadá",
+      "en": "Canada",
+      "value": 3
+    },
+    {
+      "pt": "Austrália",
+      "en": "Australia",
+      "value": 3
+    },
+    {
+      "pt": "Marrocos",
+      "en": "Morocco",
+      "value": 3
+    },
+    {
+      "pt": "Taiwan",
+      "en": "Taiwan",
+      "value": 3
+    },
+    {
+      "pt": "Países Baixos",
+      "en": "Netherlands",
+      "value": 2
+    },
+    {
+      "pt": "Argélia",
+      "en": "Algeria",
+      "value": 2
+    },
+    {
+      "pt": "Eslovênia",
+      "en": "Slovenia",
+      "value": 2
+    },
+    {
+      "pt": "República Tcheca",
+      "en": "Czech Republic",
+      "value": 2
+    },
+    {
+      "pt": "Nigéria",
+      "en": "Nigeria",
+      "value": 2
+    },
+    {
+      "pt": "Bangladesh",
+      "en": "Bangladesh",
+      "value": 2
+    },
+    {
+      "pt": "Tailândia",
+      "en": "Thailand",
+      "value": 2
+    },
+    {
+      "pt": "Indonésia",
+      "en": "Indonesia",
+      "value": 2
+    },
+    {
+      "pt": "Não verificado",
+      "en": "Unknown",
+      "value": 2
+    },
+    {
+      "pt": "Suíça",
+      "en": "Switzerland",
+      "value": 1
+    },
+    {
+      "pt": "Coreia do Sul",
+      "en": "South Korea",
+      "value": 1
+    },
+    {
+      "pt": "Áustria",
+      "en": "Austria",
+      "value": 1
+    },
+    {
+      "pt": "Albânia",
+      "en": "Albania",
+      "value": 1
+    },
+    {
+      "pt": "Hong Kong",
+      "en": "Hong Kong",
+      "value": 1
+    },
+    {
+      "pt": "Irã",
+      "en": "Iran",
+      "value": 1
+    },
+    {
+      "pt": "Polônia",
+      "en": "Poland",
+      "value": 1
+    },
+    {
+      "pt": "Etiópia",
+      "en": "Ethiopia",
+      "value": 1
+    },
+    {
+      "pt": "Suécia",
+      "en": "Sweden",
+      "value": 1
+    },
+    {
+      "pt": "México",
+      "en": "Mexico",
+      "value": 1
+    },
+    {
+      "pt": "Egito",
+      "en": "Egypt",
+      "value": 1
+    },
+    {
+      "pt": "Porto Rico",
+      "en": "Puerto Rico",
+      "value": 1
+    },
+    {
+      "pt": "Irlanda",
+      "en": "Ireland",
+      "value": 1
+    },
+    {
+      "pt": "África do Sul",
+      "en": "South Africa",
+      "value": 1
+    },
+    {
+      "pt": "Vietnã",
+      "en": "Viet Nam",
+      "value": 1
+    },
+    {
+      "pt": "Chile",
+      "en": "Chile",
+      "value": 1
+    },
+    {
+      "pt": "Lituânia",
+      "en": "Lithuania",
+      "value": 1
+    },
+    {
+      "pt": "Israel",
+      "en": "Israel",
+      "value": 1
+    }
+  ],
+  "journalOther": [
+    {
+      "en": "United States",
+      "pt": "Estados Unidos",
+      "value": 45
+    },
+    {
+      "en": "China",
+      "pt": "China",
+      "value": 30
+    },
+    {
+      "en": "Switzerland",
+      "pt": "Suíça",
+      "value": 28
+    },
+    {
+      "en": "United Kingdom",
+      "pt": "Reino Unido",
+      "value": 26
+    },
+    {
+      "en": "Netherlands",
+      "pt": "Países Baixos",
+      "value": 18
+    },
+    {
+      "en": "Germany",
+      "pt": "Alemanha",
+      "value": 6
+    },
+    {
+      "en": "India",
+      "pt": "Índia",
+      "value": 2
+    },
+    {
+      "en": "Singapore",
+      "pt": "Singapura",
+      "value": 2
+    },
+    {
+      "en": "Italy",
+      "pt": "Itália",
+      "value": 1
+    },
+    {
+      "en": "Colombia",
+      "pt": "Colombia",
+      "value": 1
+    },
+    {
+      "en": "Czech Republic",
+      "pt": "República Tcheca",
+      "value": 1
+    },
+    {
+      "en": "Estonia",
+      "pt": "Estonia",
+      "value": 1
+    },
+    {
+      "en": "France",
+      "pt": "França",
+      "value": 1
+    },
+    {
+      "en": "Iran",
+      "pt": "Iran",
+      "value": 1
+    },
+    {
+      "en": "Pakistan",
+      "pt": "Pakistan",
+      "value": 1
+    },
+    {
+      "en": "Romania",
+      "pt": "Romênia",
+      "value": 1
+    },
+    {
+      "en": "Slovenia",
+      "pt": "Slovenia",
+      "value": 1
+    },
+    {
+      "en": "South Korea",
+      "pt": "Coreia do Sul",
+      "value": 1
+    },
+    {
+      "en": "Thailand",
+      "pt": "Thailand",
+      "value": 1
+    },
+    {
+      "en": "Ukraine",
+      "pt": "Ukraine",
+      "value": 1
+    }
+  ]
+}
