@@ -29,7 +29,7 @@ export default function PrismaPage(){
       {c.steps.map((step,i)=><details className="prisma-step" key={step.id} data-stage={step.id} id={'prisma-'+step.id}><summary><span className="prisma-index">{formatNumber(i+1,language,2)}</span><span className="prisma-step-heading"><strong>{step.title}</strong><small>{step.details[1]}</small></span><span className={'prisma-status '+step.status}>{c.statuses[step.status as keyof typeof c.statuses]}</span><span className="prisma-chevron" aria-hidden="true">⌄</span></summary>
       <div className="prisma-details"><dl>{c.fields.map((field,j)=><div key={field}><dt>{field}</dt><dd>{step.details[j]}</dd></div>)}</dl>
       {step.id==='question'&&<blockquote>{c.question}</blockquote>}
-      {step.id==='collect'&&<p>{number(progress.identified)} · {number(progress.exports)} {c.exports}</p>}
+      {step.id==='collect'&&<p>{number(progress.identified)}{" · "}{number(progress.exports)} {c.exports}</p>}
       {step.id==='dedup'&&<dl className="prisma-audit">{c.duplicateLabels.map((label,j)=><div key={label}><dt>{label}</dt><dd>{duplicates[j]}</dd></div>)}</dl>}
       {step.id==='synthesis'&&<ul>{c.axes.map(axis=><li key={axis}>{axis}</li>)}</ul>}
       </div></details>)}
