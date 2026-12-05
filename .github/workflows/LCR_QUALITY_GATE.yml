@@ -41,8 +41,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
       - run: node -e "const fs=require('fs'); const files=fs.readdirSync('dist/assets'); if(files.some(x=>/\\.(pdf|docx|xlsx|pptx|zip)$/i.test(x)))process.exit(1)"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: InventoryPublicBuild
-          path: code/dist/
-          retention-days: 2
+      - name: Verify private functionality excluded from build
+        run: |
+          if find dist -type f | grep -Ei 'ArticleInventory|DriveConnection|DriveMaster|WorkbookImport|InventoryModel|DatabaseCatalog|DatabaseFilter|InventoryLabels'; then exit 1; fi
+          if grep -RIlE '/inventario|accounts\.google\.com/gsi/client|googleapis\.com/drive/v3/files|VITE_DRIVE_OAUTH_CLIENT_ID' dist; then exit 1; fi

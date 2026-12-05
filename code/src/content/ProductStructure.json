@@ -78,18 +78,6 @@
       "labelKey": "review"
     },
     {
-      "id": "article-inventory",
-      "parentId": null,
-      "order": 5,
-      "route": "/inventario",
-      "page": "pages/article-inventory/ArticleInventoryPage.tsx",
-      "assetIds": [],
-      "aliases": [],
-      "navigation": "side",
-      "assetException": "Página textual sem raster próprio",
-      "labelKey": "inventory"
-    },
-    {
       "id": "prisma-methodology",
       "parentId": "systematic-review",
       "order": 1,
