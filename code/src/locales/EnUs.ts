@@ -2,6 +2,11 @@ import type {Dictionary} from './PtBr';
 export const enUs: Dictionary = {
   "systematicReview": "Systematic Review",
   "prismaMethodology": "PRISMA Methodology",
+  "graphicalResults": "Graphical results",
+  "completeScreening": "Complete screening",
+  "literatureReviewWhitepaper": "Literature review whitepaper",
+  "sectionInPreparation": "In preparation",
+  "sectionPreparationDescription": "This section will be developed in the next stage of the systematic review.",
   "home": "Home",
   "about": "About the author",
   "learn": "Learn more",
