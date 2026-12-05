@@ -56,7 +56,33 @@
     "allArticles": "Todos os artigos",
     "openSource": "Abrir planilha no Drive (requer acesso)",
     "noMatch": "Nenhum registro corresponde aos filtros.",
-    "audit": "Auditoria"
+    "audit": "Auditoria",
+    "drive": {
+      "heading": "Planilha mestre — Google Drive",
+      "open": "Abrir mestre",
+      "explanation": "Conecte sua conta Google para buscar a versão atual da planilha privada diretamente do Drive. A autorização é de leitura do Drive; o aplicativo consulta apenas a planilha mestre. Nenhum token ou conteúdo é gravado no site.",
+      "clientId": "ID do cliente OAuth (aplicativo Web)",
+      "prepare": "Preparar conexão",
+      "setup": "Configuração única: use o ID público do cliente OAuth autorizado para este domínio, sem segredo ou chave privada.",
+      "connect": "Conectar e sincronizar",
+      "refresh": "Atualizar do Drive",
+      "configure": "Configurar conexão",
+      "disconnect": "Desconectar",
+      "busy": "Conectando ou carregando a planilha…",
+      "updated": "Planilha atualizada diretamente do Drive.",
+      "scriptError": "Não foi possível carregar a autorização Google.",
+      "expired": "Sessão expirada. Conecte novamente.",
+      "accessError": "A conta não tem acesso de leitura à planilha, ou a API Drive não está habilitada.",
+      "authError": "Autorização não concluída. Confira o cliente OAuth e a conta autorizada.",
+      "formatError": "O arquivo mestre não está em formato XLSX válido ou excede o limite de 50 MB.",
+      "changed": "A planilha mudou durante a leitura. Atualize novamente.",
+      "syncError": "Não foi possível sincronizar. Os dados anteriormente carregados foram preservados.",
+      "version": "Versão Drive",
+      "modified": "Modificada em",
+      "stale": "Última leitura preservada; atualização não concluída",
+      "empty": "Conecte o Google Drive para carregar a planilha mestre, ou importe um XLSX local como alternativa.",
+      "clientPlaceholder": "*.apps.googleusercontent.com"
+    }
   },
   "en": {
     "importFile": "Import XLSX",
@@ -115,6 +141,32 @@
     "allArticles": "All articles",
     "openSource": "Open spreadsheet in Drive (access required)",
     "noMatch": "No records match the filters.",
-    "audit": "Audit"
+    "audit": "Audit",
+    "drive": {
+      "heading": "Master workbook — Google Drive",
+      "open": "Open master",
+      "explanation": "Connect your Google account to retrieve the current private workbook directly from Drive. Authorization is read-only for Drive; the app requests only the master workbook. Neither tokens nor workbook contents are stored by the site.",
+      "clientId": "OAuth client ID (Web application)",
+      "prepare": "Prepare connection",
+      "setup": "One-time setup: use the public OAuth client ID authorized for this domain, without a secret or private key.",
+      "connect": "Connect and sync",
+      "refresh": "Refresh from Drive",
+      "configure": "Configure connection",
+      "disconnect": "Disconnect",
+      "busy": "Connecting or loading the workbook…",
+      "updated": "Workbook updated directly from Drive.",
+      "scriptError": "Could not load Google authorization.",
+      "expired": "Session expired. Connect again.",
+      "accessError": "This account lacks workbook read access, or the Drive API is not enabled.",
+      "authError": "Authorization was not completed. Check the OAuth client and authorized account.",
+      "formatError": "The master is not a valid XLSX file or exceeds the 50 MB limit.",
+      "changed": "The workbook changed during download. Refresh again.",
+      "syncError": "Could not sync. Previously loaded data was preserved.",
+      "version": "Drive version",
+      "modified": "Modified at",
+      "stale": "Previous read preserved; update not completed",
+      "empty": "Connect Google Drive to load the master workbook, or import a local XLSX as an alternative.",
+      "clientPlaceholder": "*.apps.googleusercontent.com"
+    }
   }
 }
