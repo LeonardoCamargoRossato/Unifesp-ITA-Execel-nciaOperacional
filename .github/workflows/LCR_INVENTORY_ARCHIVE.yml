@@ -1,0 +1,24 @@
+name: Archive inventory source snapshot
+on:
+  push:
+    branches: [fix/remove-public-inventory]
+    paths: ['.github/workflows/LCR_INVENTORY_ARCHIVE.yml']
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 97fbdc3b8cb1114b3b922a7c2a9e2d58307d788e
+      - name: Archive original source without history
+        run: |
+          mkdir -p archive
+          git archive --format=zip --prefix=Unifesp-ITA-97fbdc3b/ HEAD > archive/SourceSnapshot-97fbdc3b.zip
+          sha256sum archive/SourceSnapshot-97fbdc3b.zip > archive/SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: InventorySourceSnapshot
+          path: archive/
+          retention-days: 1
