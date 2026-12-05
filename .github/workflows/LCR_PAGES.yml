@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Prepare PDF rendering tools
+        run: python3 -m pip install --disable-pip-version-check PyMuPDF==1.26.7 Pillow==12.3.0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -25,6 +27,9 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: npm ci && npm run build
         working-directory: code
+      - name: Verify public document allowlist
+        working-directory: code
+        run: python3 scripts/prepare_review_assets.py --verify-dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: code/dist

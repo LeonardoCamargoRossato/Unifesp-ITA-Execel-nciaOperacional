@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>JSON.parse(readFileSync(new URL('../src/content/'+p,import.meta.url),'utf8'));
+test('audited aggregate consistency',()=>{const p=read('PrismaProgress.json'),d=read('ReviewData.json'),sum=x=>x.reduce((s,r)=>s+r.value,0);assert.equal(sum(d.exports),p.identified);assert.equal(sum(d.rawYears),p.identified);assert.equal(sum(d.docTypes),p.identified);assert.equal(sum(d.uniqueYears),p.identified-15);assert.equal(sum(d.removedTypes),p.excludedDocument);assert.equal(sum(d.classes),p.candidates);assert.equal(sum(d.years04),p.direct);assert.equal(sum(d.years05),p.priority);assert.equal(sum(d.management),p.priority);assert.equal(sum(d.reasons),p.direct-p.priority);assert.equal(p.included,null)});
+test('eight complete equations and six exports',()=>{const qs=read('ReviewQueries.json');assert.equal(qs.length,8);assert.equal(qs.filter(q=>q.inCorpus).length,6);for(const q of qs){assert.ok(q.scopus.endsWith('\n)'));assert.equal(q.wos.replace(/^TS=/,'TITLE-ABS-KEY'),q.scopus)}});
+test('figure provenance and glossary',()=>{const f=read('ReviewFigures.json'),g=read('ReviewGlossary.json');assert.equal(f.length,13);assert.equal(new Set(f.map(x=>x.path)).size,13);assert.ok(g.entries.length>=75);for(const e of g.entries){assert.ok(e.pt&&e.en&&e.dp&&e.de&&e.ap&&e.ae&&g.sources[e.source]);assert.ok(g.categories[e.cat]&&g.stageNames[e.stage]&&g.uses[e.use]);}});

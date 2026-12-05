@@ -1,3 +1,4 @@
 import {useLanguage} from '../../../locales/LanguageContext';
-import {PageHeading,Panel} from '../../../components/ui/Section';
-export default function LiteratureReviewWorkPaperPage(){const {t}=useLanguage();return <><PageHeading eyebrow={t.systematicReview} title={t.literatureReviewWorkPaper}/><Panel title={t.sectionInPreparation}><p>{t.sectionPreparationDescription}</p></Panel></>}
+import {PageHeading} from '../../../components/ui/Section';
+import PdfViewer from '../../../components/viewers/PdfViewer';
+export default function LiteratureReviewWorkPaperPage(){const {t,language}=useLanguage();const pt=language==='pt-BR';return <><PageHeading eyebrow={t.systematicReview} title={t.literatureReviewWorkPaper} description={pt?'Protocolo de pesquisa, estratégia de busca, triagens e resultados preliminares.':'Research protocol, search strategy, screening and preliminary results.'}/><div className="panel"><p>{pt?'Versão consolidada — dezembro de 2026 · 21 páginas · Scopus · 14 artigos prioritários. Exportação do documento-fonte em português.':'Consolidated version — December 2026 · 21 pages · Scopus · 14 priority articles. Export of the Portuguese source document.'}</p><PdfViewer kind="workpaper" title={t.literatureReviewWorkPaper}/></div></>}

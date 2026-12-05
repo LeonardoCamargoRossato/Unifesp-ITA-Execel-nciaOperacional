@@ -17,6 +17,8 @@ jobs:
         working-directory: code
     steps:
       - uses: actions/checkout@v4
+      - name: Prepare PDF rendering tools
+        run: python3 -m pip install --disable-pip-version-check PyMuPDF==1.26.7 Pillow==12.3.0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -40,7 +42,8 @@ jobs:
           path: code/test-results/
           if-no-files-found: warn
           retention-days: 14
-      - run: node -e "const fs=require('fs'); const files=fs.readdirSync('dist/assets'); if(files.some(x=>/\\.(pdf|docx|xlsx|pptx|zip)$/i.test(x)))process.exit(1)"
+      - name: Verify public document allowlist
+        run: python3 scripts/prepare_review_assets.py --verify-dist
       - name: Verify private functionality excluded from build
         run: |
           if find dist -type f | grep -Ei 'ArticleInventory|DriveConnection|DriveMaster|WorkbookImport|InventoryModel|DatabaseCatalog|DatabaseFilter|InventoryLabels'; then exit 1; fi

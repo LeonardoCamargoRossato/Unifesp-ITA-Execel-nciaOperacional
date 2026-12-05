@@ -1,0 +1,132 @@
+[
+  {
+    "id": "figure-01",
+    "number": 1,
+    "page": 1,
+    "index": 1,
+    "stage": "search-equations",
+    "pt": "Modelo conceitual da pesquisa",
+    "en": "Conceptual research model",
+    "path": "assets/systematic-review/graphical-results/search-equations/Figure01"
+  },
+  {
+    "id": "figure-02",
+    "number": 2,
+    "page": 6,
+    "index": 0,
+    "stage": "prisma",
+    "pt": "Protocolo PRISMA",
+    "en": "PRISMA protocol",
+    "path": "assets/systematic-review/graphical-results/prisma/Figure02"
+  },
+  {
+    "id": "figure-03",
+    "number": 3,
+    "page": 10,
+    "index": 0,
+    "stage": "screening-03",
+    "pt": "Frequência de palavras-chave",
+    "en": "Keyword frequency",
+    "path": "assets/systematic-review/graphical-results/screening-03/Figure03"
+  },
+  {
+    "id": "figure-04",
+    "number": 4,
+    "page": 11,
+    "index": 0,
+    "stage": "screening-03",
+    "pt": "Áreas temáticas e relevância",
+    "en": "Themes and relevance",
+    "path": "assets/systematic-review/graphical-results/screening-03/Figure04"
+  },
+  {
+    "id": "figure-05",
+    "number": 5,
+    "page": 12,
+    "index": 0,
+    "stage": "screening-03",
+    "pt": "Evolução temporal das publicações",
+    "en": "Publication timeline",
+    "path": "assets/systematic-review/graphical-results/screening-03/Figure05"
+  },
+  {
+    "id": "figure-06",
+    "number": 6,
+    "page": 13,
+    "index": 0,
+    "stage": "screening-03",
+    "pt": "Evolução temporal por relevância",
+    "en": "Timeline by relevance",
+    "path": "assets/systematic-review/graphical-results/screening-03/Figure06"
+  },
+  {
+    "id": "figure-07",
+    "number": 7,
+    "page": 13,
+    "index": 1,
+    "stage": "screening-03",
+    "pt": "Recorte temporal 2017–2026",
+    "en": "2017–2026 detail",
+    "path": "assets/systematic-review/graphical-results/screening-03/Figure07"
+  },
+  {
+    "id": "figure-08",
+    "number": 8,
+    "page": 14,
+    "index": 0,
+    "stage": "screening-04",
+    "pt": "Distribuição temática e anual",
+    "en": "Thematic and annual distribution",
+    "path": "assets/systematic-review/graphical-results/screening-04/Figure08"
+  },
+  {
+    "id": "figure-09",
+    "number": 9,
+    "page": 15,
+    "index": 0,
+    "stage": "screening-04",
+    "pt": "Evolução temporal das referências diretas",
+    "en": "Direct references timeline",
+    "path": "assets/systematic-review/graphical-results/screening-04/Figure09"
+  },
+  {
+    "id": "figure-10",
+    "number": 10,
+    "page": 16,
+    "index": 0,
+    "stage": "screening-04",
+    "pt": "Palavras-chave das referências diretas",
+    "en": "Keywords of direct references",
+    "path": "assets/systematic-review/graphical-results/screening-04/Figure10"
+  },
+  {
+    "id": "figure-11",
+    "number": 11,
+    "page": 18,
+    "index": 0,
+    "stage": "screening-05",
+    "pt": "Perfil temático e temporal dos 14 artigos",
+    "en": "Thematic and temporal profile of 14 records",
+    "path": "assets/systematic-review/graphical-results/screening-05/Figure11"
+  },
+  {
+    "id": "figure-12",
+    "number": 12,
+    "page": 19,
+    "index": 0,
+    "stage": "screening-05",
+    "pt": "Subdivisões gerenciais",
+    "en": "Management subdivisions",
+    "path": "assets/systematic-review/graphical-results/screening-05/Figure12"
+  },
+  {
+    "id": "figure-13",
+    "number": 13,
+    "page": 19,
+    "index": 1,
+    "stage": "screening-05",
+    "pt": "Fluxo quantitativo consolidado",
+    "en": "Consolidated quantitative flow",
+    "path": "assets/systematic-review/graphical-results/screening-05/Figure13"
+  }
+]

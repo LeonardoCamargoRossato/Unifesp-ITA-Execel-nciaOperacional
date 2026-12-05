@@ -7,5 +7,11 @@
     "doi": 1,
     "bibliographic": 1
   },
-  "included": null
+  "included": null,
+  "candidates": 217,
+  "direct": 48,
+  "priority": 14,
+  "temporary": 208,
+  "excludedDocument": 274,
+  "reinstated": 9
 }

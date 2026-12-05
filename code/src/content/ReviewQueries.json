@@ -1,0 +1,98 @@
+[
+  {
+    "id": "Q01-A",
+    "pt": "Interseção direta",
+    "en": "Direct intersection",
+    "ptNote": "Scopus: 4 documentos confirmados em 02/12/2026; WoS: pendente.",
+    "enNote": "4 confirmed on 02 Dec 2026; not exported into this subset.",
+    "scopus": "TITLE-ABS-KEY(\n  \"quantum computing\"\n  AND\n  \"operational excellence\"\n)",
+    "wos": "TS=(\n  \"quantum computing\"\n  AND\n  \"operational excellence\"\n)",
+    "axis": "E2 / E3",
+    "inCorpus": false,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q01-B",
+    "pt": "Ampliação",
+    "en": "Broader intersection",
+    "ptNote": "Scopus: 7 registros exportados (associação preliminar); WoS: a pesquisar.",
+    "enNote": "7 exported; preliminary file-query association.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum technology\" OR \"quantum computing\")\n  AND\n  (\"operational excellence\" OR \"lean manufacturing\"\n  OR \"six sigma\")\n)",
+    "wos": "TS=(\n  (\"quantum technology\" OR \"quantum computing\")\n  AND\n  (\"operational excellence\" OR \"lean manufacturing\"\n  OR \"six sigma\")\n)",
+    "axis": "E2 / E3",
+    "inCorpus": true,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q02-A",
+    "pt": "Industrialização",
+    "en": "Industrialization panorama",
+    "ptNote": "Scopus: aproximadamente 3.600 documentos; WoS: a pesquisar. Panorama industrial, não triagem integral obrigatória.",
+    "enNote": "Approximately 3,600; panorama, not mandatory full screening.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum technology\" OR \"quantum hardware\"\n  OR \"quantum computing\")\n  AND\n  (\"industrialization\" OR \"manufacturing\" OR \"scalability\")\n)",
+    "wos": "TS=(\n  (\"quantum technology\" OR \"quantum hardware\"\n  OR \"quantum computing\")\n  AND\n  (\"industrialization\" OR \"manufacturing\" OR \"scalability\")\n)",
+    "axis": "E2",
+    "inCorpus": false,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q02-A-R",
+    "pt": "Industrialização quântica refinada",
+    "en": "Refined quantum industrialization",
+    "ptNote": "Scopus: 88 documentos; WoS: a pesquisar. Busca direcionada ao núcleo da revisão sistemática; substitui termos genéricos por expressões de produção industrial. A relevância será verificada na triagem.",
+    "enNote": "88 exported; replaces broad manufacturing terms with targeted expressions; precision not proven.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum technology\" OR \"quantum hardware\"\n  OR \"quantum computing\")\n  AND\n  (\"industrialization\" OR \"industrialisation\" OR \"mass production\"\n  OR \"manufacturing scalability\" OR \"industrial manufacturing\")\n)",
+    "wos": "TS=(\n  (\"quantum technology\" OR \"quantum hardware\"\n  OR \"quantum computing\")\n  AND\n  (\"industrialization\" OR \"industrialisation\" OR \"mass production\"\n  OR \"manufacturing scalability\" OR \"industrial manufacturing\")\n)",
+    "axis": "E2",
+    "inCorpus": true,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q02-B",
+    "pt": "Qualidade na produção",
+    "en": "Production quality",
+    "ptNote": "Scopus: 130 informados na busca; 131 na exportação; WoS: a pesquisar.",
+    "enNote": "130 reported in search, 131 exported.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum hardware\" OR \"quantum devices\"\n  OR \"quantum technology\")\n  AND\n  (\"quality management\" OR \"quality control\"\n  OR \"process improvement\" OR \"standardization\")\n)",
+    "wos": "TS=(\n  (\"quantum hardware\" OR \"quantum devices\"\n  OR \"quantum technology\")\n  AND\n  (\"quality management\" OR \"quality control\"\n  OR \"process improvement\" OR \"standardization\")\n)",
+    "axis": "E2",
+    "inCorpus": true,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q03-A",
+    "pt": "Modelos de gestão",
+    "en": "Management models",
+    "ptNote": "Scopus: 56 documentos; WoS: a pesquisar.",
+    "enNote": "56 exported; management transformation and business models.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum computing\" OR \"quantum technology\")\n  AND\n  (\"technology management\" OR \"management paradigms\"\n  OR \"organizational transformation\" OR \"business models\")\n)",
+    "wos": "TS=(\n  (\"quantum computing\" OR \"quantum technology\")\n  AND\n  (\"technology management\" OR \"management paradigms\"\n  OR \"organizational transformation\" OR \"business models\")\n)",
+    "axis": "E3",
+    "inCorpus": true,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q03-B",
+    "pt": "Maturidade e preparação",
+    "en": "Readiness and preparation",
+    "ptNote": "Scopus: 70 documentos; WoS: a pesquisar.",
+    "enNote": "70 exported; organizational and technological readiness.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum computing\" OR \"quantum technology\")\n  AND\n  (\"quantum readiness\" OR \"technology readiness\"\n  OR \"quantum adoption\" OR \"organizational readiness\")\n)",
+    "wos": "TS=(\n  (\"quantum computing\" OR \"quantum technology\")\n  AND\n  (\"quantum readiness\" OR \"technology readiness\"\n  OR \"quantum adoption\" OR \"organizational readiness\")\n)",
+    "axis": "E3",
+    "inCorpus": true,
+    "date": "02/12/2026"
+  },
+  {
+    "id": "Q04",
+    "pt": "Otimização (contextual)",
+    "en": "Contextual optimization",
+    "ptNote": "Scopus: 154 documentos; WoS: a pesquisar.",
+    "enNote": "154 exported; contextual operations optimization.",
+    "scopus": "TITLE-ABS-KEY(\n  (\"quantum computing\" OR \"quantum optimization\")\n  AND\n  (\"operations management\" OR \"operational efficiency\")\n)",
+    "wos": "TS=(\n  (\"quantum computing\" OR \"quantum optimization\")\n  AND\n  (\"operations management\" OR \"operational efficiency\")\n)",
+    "axis": "E1",
+    "inCorpus": true,
+    "date": "02/12/2026"
+  }
+]
