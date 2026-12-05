@@ -114,16 +114,16 @@
       "labelKey": "completeScreening"
     },
     {
-      "id": "literature-review-whitepaper",
+      "id": "literature-review-workpaper",
       "parentId": "systematic-review",
       "order": 4,
-      "route": "/revisao-sistematica/whitepaper",
-      "page": "pages/systematic-review/literature-review-whitepaper/LiteratureReviewWhitepaperPage.tsx",
+      "route": "/revisao-sistematica/workpaper",
+      "page": "pages/systematic-review/literature-review-workpaper/LiteratureReviewWorkPaperPage.tsx",
       "assetIds": [],
       "aliases": [],
       "navigation": "side",
       "assetException": "Página textual de preparação, sem dados científicos nem raster próprio.",
-      "labelKey": "literatureReviewWhitepaper"
+      "labelKey": "literatureReviewWorkPaper"
     }
   ]
 }

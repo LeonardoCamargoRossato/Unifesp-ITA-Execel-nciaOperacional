@@ -3,7 +3,7 @@ export const ptBr = {
   "prismaMethodology": "Metodologia PRISMA",
   "graphicalResults": "Resultados gráficos",
   "completeScreening": "Triagem completa",
-  "literatureReviewWhitepaper": "Whitepaper da revisão bibliográfica",
+  "literatureReviewWorkPaper": "WorkPaper da revisão bibliográfica",
   "sectionInPreparation": "Em preparação",
   "sectionPreparationDescription": "O conteúdo desta seção será desenvolvido na próxima etapa da revisão sistemática.",
   "home": "Início",
