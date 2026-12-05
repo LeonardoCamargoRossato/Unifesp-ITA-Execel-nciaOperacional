@@ -1,4 +1,6 @@
-import type {Dictionary} from './PtBr';
+import type {
+  "systematicReview": "Systematic Review",
+  "prismaMethodology": "PRISMA Methodology",Dictionary} from './PtBr';
 export const enUs: Dictionary = {
   "home": "Home",
   "about": "About the author",

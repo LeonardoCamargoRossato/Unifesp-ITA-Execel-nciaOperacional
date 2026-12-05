@@ -1,4 +1,6 @@
 export const ptBr = {
+  "systematicReview": "Revisão Sistemática",
+  "prismaMethodology": "Metodologia PRISMA",
   "home": "Início",
   "about": "Sobre o autor",
   "learn": "Saiba mais",

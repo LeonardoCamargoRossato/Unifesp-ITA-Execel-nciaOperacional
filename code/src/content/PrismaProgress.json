@@ -1,0 +1,11 @@
+{
+  "source": "Scopus",
+  "exports": 6,
+  "identified": 506,
+  "duplicates": {
+    "eid": 13,
+    "doi": 1,
+    "bibliographic": 1
+  },
+  "included": null
+}

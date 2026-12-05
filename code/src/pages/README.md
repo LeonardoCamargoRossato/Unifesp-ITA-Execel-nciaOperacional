@@ -9,3 +9,5 @@ Responsabilidade: Páginas do mapa funcional; usar componentes e conteúdo separ
 | learn-more | Subdomínio | Manter contrato e referências; verificar alterações com npm run validate. |
 | article-project | Subdomínio | Manter contrato e referências; verificar alterações com npm run validate. |
 | article-inventory | Subdomínio | Manter contrato e referências; verificar alterações com npm run validate. |
+
+| systematic-review | Revisão Sistemática | Metodologia PRISMA. |
