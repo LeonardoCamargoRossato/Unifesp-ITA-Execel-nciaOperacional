@@ -1,0 +1,733 @@
+{
+  "counts": [
+    491,
+    217,
+    48,
+    14
+  ],
+  "journalCountries": [
+    [
+      {
+        "en": "Not a journal",
+        "pt": "Não é periódico",
+        "value": 258
+      },
+      {
+        "en": "United States",
+        "pt": "Estados Unidos",
+        "value": 61
+      },
+      {
+        "en": "United Kingdom",
+        "pt": "Reino Unido",
+        "value": 39
+      },
+      {
+        "en": "China",
+        "pt": "China",
+        "value": 32
+      },
+      {
+        "en": "Switzerland",
+        "pt": "Suíça",
+        "value": 29
+      },
+      {
+        "en": "Netherlands",
+        "pt": "Países Baixos",
+        "value": 23
+      },
+      {
+        "en": "Germany",
+        "pt": "Alemanha",
+        "value": 18
+      },
+      {
+        "en": "Not verified",
+        "pt": "Não verificado",
+        "value": 13
+      },
+      {
+        "en": "Italy",
+        "pt": "Itália",
+        "value": 2
+      },
+      {
+        "en": "Singapore",
+        "pt": "Singapura",
+        "value": 2
+      },
+      {
+        "en": "Colombia",
+        "pt": "Colombia",
+        "value": 1
+      },
+      {
+        "en": "Czech Republic",
+        "pt": "República Tcheca",
+        "value": 1
+      },
+      {
+        "en": "Estonia",
+        "pt": "Estonia",
+        "value": 1
+      },
+      {
+        "en": "France",
+        "pt": "França",
+        "value": 1
+      },
+      {
+        "en": "India",
+        "pt": "Índia",
+        "value": 1
+      },
+      {
+        "en": "Iran",
+        "pt": "Iran",
+        "value": 1
+      },
+      {
+        "en": "Pakistan",
+        "pt": "Pakistan",
+        "value": 1
+      },
+      {
+        "en": "Romania",
+        "pt": "Romênia",
+        "value": 1
+      },
+      {
+        "en": "Russian Federation",
+        "pt": "Rússia",
+        "value": 1
+      },
+      {
+        "en": "Slovenia",
+        "pt": "Slovenia",
+        "value": 1
+      },
+      {
+        "en": "South Korea",
+        "pt": "Coreia do Sul",
+        "value": 1
+      },
+      {
+        "en": "Thailand",
+        "pt": "Thailand",
+        "value": 1
+      },
+      {
+        "en": "Ukraine",
+        "pt": "Ukraine",
+        "value": 1
+      },
+      {
+        "en": "United Arab Emirates",
+        "pt": "United Arab Emirates",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "en": "United States",
+        "pt": "Estados Unidos",
+        "value": 56
+      },
+      {
+        "en": "United Kingdom",
+        "pt": "Reino Unido",
+        "value": 36
+      },
+      {
+        "en": "China",
+        "pt": "China",
+        "value": 32
+      },
+      {
+        "en": "Switzerland",
+        "pt": "Suíça",
+        "value": 29
+      },
+      {
+        "en": "Netherlands",
+        "pt": "Países Baixos",
+        "value": 22
+      },
+      {
+        "en": "Germany",
+        "pt": "Alemanha",
+        "value": 18
+      },
+      {
+        "en": "Not verified",
+        "pt": "Não verificado",
+        "value": 5
+      },
+      {
+        "en": "Italy",
+        "pt": "Itália",
+        "value": 2
+      },
+      {
+        "en": "Singapore",
+        "pt": "Singapura",
+        "value": 2
+      },
+      {
+        "en": "Colombia",
+        "pt": "Colombia",
+        "value": 1
+      },
+      {
+        "en": "Czech Republic",
+        "pt": "República Tcheca",
+        "value": 1
+      },
+      {
+        "en": "Estonia",
+        "pt": "Estonia",
+        "value": 1
+      },
+      {
+        "en": "France",
+        "pt": "França",
+        "value": 1
+      },
+      {
+        "en": "India",
+        "pt": "Índia",
+        "value": 1
+      },
+      {
+        "en": "Iran",
+        "pt": "Iran",
+        "value": 1
+      },
+      {
+        "en": "Not a journal",
+        "pt": "Não é periódico",
+        "value": 1
+      },
+      {
+        "en": "Pakistan",
+        "pt": "Pakistan",
+        "value": 1
+      },
+      {
+        "en": "Romania",
+        "pt": "Romênia",
+        "value": 1
+      },
+      {
+        "en": "Russian Federation",
+        "pt": "Rússia",
+        "value": 1
+      },
+      {
+        "en": "Slovenia",
+        "pt": "Slovenia",
+        "value": 1
+      },
+      {
+        "en": "South Korea",
+        "pt": "Coreia do Sul",
+        "value": 1
+      },
+      {
+        "en": "Thailand",
+        "pt": "Thailand",
+        "value": 1
+      },
+      {
+        "en": "Ukraine",
+        "pt": "Ukraine",
+        "value": 1
+      },
+      {
+        "en": "United Arab Emirates",
+        "pt": "United Arab Emirates",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "en": "United States",
+        "pt": "Estados Unidos",
+        "value": 14
+      },
+      {
+        "en": "Germany",
+        "pt": "Alemanha",
+        "value": 12
+      },
+      {
+        "en": "United Kingdom",
+        "pt": "Reino Unido",
+        "value": 10
+      },
+      {
+        "en": "Netherlands",
+        "pt": "Países Baixos",
+        "value": 4
+      },
+      {
+        "en": "China",
+        "pt": "China",
+        "value": 3
+      },
+      {
+        "en": "Italy",
+        "pt": "Itália",
+        "value": 1
+      },
+      {
+        "en": "Not a journal",
+        "pt": "Não é periódico",
+        "value": 1
+      },
+      {
+        "en": "Russian Federation",
+        "pt": "Rússia",
+        "value": 1
+      },
+      {
+        "en": "Switzerland",
+        "pt": "Suíça",
+        "value": 1
+      },
+      {
+        "en": "United Arab Emirates",
+        "pt": "United Arab Emirates",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "en": "United States",
+        "pt": "Estados Unidos",
+        "value": 6
+      },
+      {
+        "en": "China",
+        "pt": "China",
+        "value": 3
+      },
+      {
+        "en": "Germany",
+        "pt": "Alemanha",
+        "value": 3
+      },
+      {
+        "en": "Netherlands",
+        "pt": "Países Baixos",
+        "value": 2
+      }
+    ]
+  ],
+  "publicationAreas": [
+    [
+      {
+        "en": "Not classified",
+        "pt": "Sem classificação no catálogo",
+        "value": 180
+      },
+      {
+        "en": "Engineering",
+        "pt": "Engenharia",
+        "value": 161
+      },
+      {
+        "en": "Computer Science",
+        "pt": "Ciência da computação",
+        "value": 142
+      },
+      {
+        "en": "Physics and Astronomy",
+        "pt": "Física e astronomia",
+        "value": 111
+      },
+      {
+        "en": "Materials Science",
+        "pt": "Ciência dos materiais",
+        "value": 72
+      },
+      {
+        "en": "Mathematics",
+        "pt": "Matemática",
+        "value": 53
+      },
+      {
+        "en": "Social Sciences",
+        "pt": "Ciências sociais",
+        "value": 29
+      },
+      {
+        "en": "Business, Management and Accounting",
+        "pt": "Negócios, gestão e contabilidade",
+        "value": 17
+      },
+      {
+        "en": "Chemistry",
+        "pt": "Química",
+        "value": 14
+      },
+      {
+        "en": "Decision Sciences",
+        "pt": "Ciências da decisão",
+        "value": 14
+      },
+      {
+        "en": "Energy",
+        "pt": "Energia",
+        "value": 13
+      },
+      {
+        "en": "Chemical Engineering",
+        "pt": "Engenharia química",
+        "value": 10
+      },
+      {
+        "en": "Biochemistry, Genetics and Molecular Biology",
+        "pt": "Bioquímica, genética e biologia molecular",
+        "value": 9
+      },
+      {
+        "en": "Earth and Planetary Sciences",
+        "pt": "Ciências da Terra e planetárias",
+        "value": 9
+      },
+      {
+        "en": "Medicine",
+        "pt": "Medicina",
+        "value": 9
+      },
+      {
+        "en": "Environmental Science",
+        "pt": "Ciência ambiental",
+        "value": 8
+      },
+      {
+        "en": "Multidisciplinary",
+        "pt": "Multidisciplinar",
+        "value": 7
+      },
+      {
+        "en": "Arts and Humanities",
+        "pt": "Artes e humanidades",
+        "value": 5
+      },
+      {
+        "en": "Economics, Econometrics and Finance",
+        "pt": "Economia, econometria e finanças",
+        "value": 3
+      },
+      {
+        "en": "Pharmacology, Toxicology and Pharmaceutics",
+        "pt": "Farmacologia, toxicologia e farmácia",
+        "value": 3
+      },
+      {
+        "en": "Health Professions",
+        "pt": "Profissões da saúde",
+        "value": 2
+      },
+      {
+        "en": "Nursing",
+        "pt": "Enfermagem",
+        "value": 2
+      },
+      {
+        "en": "Agricultural and Biological Sciences",
+        "pt": "Ciências agrícolas e biológicas",
+        "value": 1
+      },
+      {
+        "en": "Immunology and Microbiology",
+        "pt": "Imunologia e microbiologia",
+        "value": 1
+      },
+      {
+        "en": "Neuroscience",
+        "pt": "Neurociência",
+        "value": 1
+      },
+      {
+        "en": "Psychology",
+        "pt": "Psicologia",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "en": "Engineering",
+        "pt": "Engenharia",
+        "value": 101
+      },
+      {
+        "en": "Physics and Astronomy",
+        "pt": "Física e astronomia",
+        "value": 84
+      },
+      {
+        "en": "Computer Science",
+        "pt": "Ciência da computação",
+        "value": 74
+      },
+      {
+        "en": "Materials Science",
+        "pt": "Ciência dos materiais",
+        "value": 58
+      },
+      {
+        "en": "Social Sciences",
+        "pt": "Ciências sociais",
+        "value": 25
+      },
+      {
+        "en": "Mathematics",
+        "pt": "Matemática",
+        "value": 18
+      },
+      {
+        "en": "Chemistry",
+        "pt": "Química",
+        "value": 14
+      },
+      {
+        "en": "Business, Management and Accounting",
+        "pt": "Negócios, gestão e contabilidade",
+        "value": 13
+      },
+      {
+        "en": "Energy",
+        "pt": "Energia",
+        "value": 13
+      },
+      {
+        "en": "Biochemistry, Genetics and Molecular Biology",
+        "pt": "Bioquímica, genética e biologia molecular",
+        "value": 9
+      },
+      {
+        "en": "Chemical Engineering",
+        "pt": "Engenharia química",
+        "value": 9
+      },
+      {
+        "en": "Decision Sciences",
+        "pt": "Ciências da decisão",
+        "value": 9
+      },
+      {
+        "en": "Environmental Science",
+        "pt": "Ciência ambiental",
+        "value": 8
+      },
+      {
+        "en": "Medicine",
+        "pt": "Medicina",
+        "value": 8
+      },
+      {
+        "en": "Multidisciplinary",
+        "pt": "Multidisciplinar",
+        "value": 5
+      },
+      {
+        "en": "Not classified",
+        "pt": "Sem classificação no catálogo",
+        "value": 5
+      },
+      {
+        "en": "Arts and Humanities",
+        "pt": "Artes e humanidades",
+        "value": 3
+      },
+      {
+        "en": "Earth and Planetary Sciences",
+        "pt": "Ciências da Terra e planetárias",
+        "value": 3
+      },
+      {
+        "en": "Economics, Econometrics and Finance",
+        "pt": "Economia, econometria e finanças",
+        "value": 3
+      },
+      {
+        "en": "Pharmacology, Toxicology and Pharmaceutics",
+        "pt": "Farmacologia, toxicologia e farmácia",
+        "value": 3
+      },
+      {
+        "en": "Nursing",
+        "pt": "Enfermagem",
+        "value": 2
+      },
+      {
+        "en": "Agricultural and Biological Sciences",
+        "pt": "Ciências agrícolas e biológicas",
+        "value": 1
+      },
+      {
+        "en": "Health Professions",
+        "pt": "Profissões da saúde",
+        "value": 1
+      },
+      {
+        "en": "Immunology and Microbiology",
+        "pt": "Imunologia e microbiologia",
+        "value": 1
+      },
+      {
+        "en": "Neuroscience",
+        "pt": "Neurociência",
+        "value": 1
+      },
+      {
+        "en": "Psychology",
+        "pt": "Psicologia",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "en": "Engineering",
+        "pt": "Engenharia",
+        "value": 26
+      },
+      {
+        "en": "Physics and Astronomy",
+        "pt": "Física e astronomia",
+        "value": 19
+      },
+      {
+        "en": "Computer Science",
+        "pt": "Ciência da computação",
+        "value": 16
+      },
+      {
+        "en": "Social Sciences",
+        "pt": "Ciências sociais",
+        "value": 9
+      },
+      {
+        "en": "Business, Management and Accounting",
+        "pt": "Negócios, gestão e contabilidade",
+        "value": 8
+      },
+      {
+        "en": "Materials Science",
+        "pt": "Ciência dos materiais",
+        "value": 7
+      },
+      {
+        "en": "Decision Sciences",
+        "pt": "Ciências da decisão",
+        "value": 5
+      },
+      {
+        "en": "Chemistry",
+        "pt": "Química",
+        "value": 2
+      },
+      {
+        "en": "Mathematics",
+        "pt": "Matemática",
+        "value": 2
+      },
+      {
+        "en": "Neuroscience",
+        "pt": "Neurociência",
+        "value": 1
+      },
+      {
+        "en": "Pharmacology, Toxicology and Pharmaceutics",
+        "pt": "Farmacologia, toxicologia e farmácia",
+        "value": 1
+      }
+    ],
+    [
+      {
+        "en": "Engineering",
+        "pt": "Engenharia",
+        "value": 8
+      },
+      {
+        "en": "Physics and Astronomy",
+        "pt": "Física e astronomia",
+        "value": 6
+      },
+      {
+        "en": "Computer Science",
+        "pt": "Ciência da computação",
+        "value": 4
+      },
+      {
+        "en": "Business, Management and Accounting",
+        "pt": "Negócios, gestão e contabilidade",
+        "value": 2
+      },
+      {
+        "en": "Mathematics",
+        "pt": "Matemática",
+        "value": 1
+      },
+      {
+        "en": "Neuroscience",
+        "pt": "Neurociência",
+        "value": 1
+      },
+      {
+        "en": "Social Sciences",
+        "pt": "Ciências sociais",
+        "value": 1
+      }
+    ]
+  ],
+  "coverage": [
+    {
+      "journal": 220,
+      "nonJournal": 258,
+      "unmatched": 13,
+      "area": 311,
+      "areaUnknown": 180
+    },
+    {
+      "journal": 211,
+      "nonJournal": 1,
+      "unmatched": 5,
+      "area": 212,
+      "areaUnknown": 5
+    },
+    {
+      "journal": 47,
+      "nonJournal": 1,
+      "unmatched": 0,
+      "area": 48,
+      "areaUnknown": 0
+    },
+    {
+      "journal": 14,
+      "nonJournal": 0,
+      "unmatched": 0,
+      "area": 14,
+      "areaUnknown": 0
+    }
+  ],
+  "sources": [
+    {
+      "repository_full_name": "barais/hal-irisa-scripts",
+      "path": "data/scimagojr_2025.csv",
+      "year": 2025,
+      "sha": "6a4e1ea4868698dedf7aabb11c8bb87bedc65ac0"
+    },
+    {
+      "repository_full_name": "reypapin/scimago-journal-finder",
+      "path": "data/scimagojr 2024.csv",
+      "year": 2024,
+      "sha": "35cd4806a842bfff0e5ccc148f095207f8a636a6"
+    }
+  ],
+  "method": "Exact ISSN match, SCImago 2025 first and 2024 fallback. Only catalog type journal contributes to journal-country distribution; 167 records with no ISSN in unique corpus are books/chapters or conference records. Areas are venue-level and nonexclusive; uncovered records counted separately."
+}
