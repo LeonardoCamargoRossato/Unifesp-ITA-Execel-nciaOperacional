@@ -21,10 +21,10 @@ export function DemandPreview({src,alt,onError}:{src:string;alt:string;onError?:
  return <div ref={ref} className="review-demand">{visible&&<img src={src} alt={alt} decoding="async" onError={onError}/>}</div>
 }
 export function ViewerDialog({title,onClose,children}:{title:string;onClose:()=>void;children:(full:()=>void)=>ReactNode}){
- const ref=useRef<HTMLDialogElement>(null);const previous=useRef<HTMLElement|null>(null);
- useEffect(()=>{const el=ref.current;if(!el)return;previous.current=document.activeElement as HTMLElement;const old=document.body.style.overflow;document.body.style.overflow='hidden';el.showModal();return()=>{if(document.fullscreenElement===el)void document.exitFullscreen().catch(()=>{});if(el.open)el.close();document.body.style.overflow=old;previous.current?.focus()}},[]);
- const full=()=>{const el=ref.current;if(document.fullscreenElement===el)void document.exitFullscreen().catch(()=>{});else if(el?.requestFullscreen)void el.requestFullscreen().catch(()=>{});};
- return <dialog ref={ref} className="review-viewer-dialog" aria-label={title} onCancel={e=>{e.preventDefault();onClose()}}>{children(full)}</dialog>
+ const {language}=useLanguage(),pt=language==='pt-BR',ref=useRef<HTMLDialogElement>(null),surface=useRef<HTMLDivElement>(null),previous=useRef<HTMLElement|null>(null),[error,setError]=useState(false);
+ useEffect(()=>{const el=ref.current,target=surface.current;if(!el)return;previous.current=document.activeElement as HTMLElement;const old=document.body.style.overflow;document.body.style.overflow='hidden';el.showModal();return()=>{if(document.fullscreenElement===target)void document.exitFullscreen().catch(()=>{});if(el.open)el.close();document.body.style.overflow=old;previous.current?.focus()}},[]);
+ const full=()=>{const target=surface.current;if(!target)return;setError(false);if(document.fullscreenElement===target){void document.exitFullscreen().catch(()=>setError(true));return}if(!target.requestFullscreen||!document.fullscreenEnabled){setError(true);return}void target.requestFullscreen().catch(()=>setError(true));};
+ return <dialog ref={ref} className="review-viewer-dialog" aria-label={title} onCancel={e=>{e.preventDefault();onClose()}}><div ref={surface} className="review-fullscreen-surface">{children(full)}{error&&<div className="review-fullscreen-error" role="status"><span>{pt?'O navegador não permitiu a tela cheia real. O visualizador continua expandido.':'The browser did not permit native fullscreen. The viewer remains expanded.'}</span><button type="button" onClick={()=>setError(false)}>{pt?'Fechar aviso':'Dismiss'}</button></div>}</div></dialog>
 }
 export function ViewerButton({label,symbol,onClick,disabled=false}:{label:string;symbol:string;onClick:()=>void;disabled?:boolean}){
  const {t,language}=useLanguage(),full=label===t.viewerFull,[isFull,setFull]=useState(false);
