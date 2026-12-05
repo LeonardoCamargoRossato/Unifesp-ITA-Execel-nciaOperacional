@@ -11,7 +11,7 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     defaults:
       run:
         working-directory: code
@@ -33,7 +33,7 @@ jobs:
           python code/scripts/lcr_naming.py --check
           python -m unittest discover -s code/tests -p 'test_lcr_*.py' -v
       - run: npm audit --audit-level=high
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium firefox webkit
       - name: Measure audited baseline with same browser fixture
         run: |
           git fetch --depth=1 origin bcf8bd0aee8e424086fe32545e2e7c9055b7bb4b
@@ -42,6 +42,12 @@ jobs:
           (cd "$RUNNER_TEMP/lcr-baseline/code" && npm run build)
           LCR_PREVIEW_CWD="$RUNNER_TEMP/lcr-baseline/code" LCR_METRIC_LABEL=baseline npx playwright test --config PlaywrightConfig.mjs Performance.spec.mjs --output test-results-baseline
       - run: npm run e2e
+      - name: Firefox and WebKit cross-browser experience
+        run: |
+          LCR_BROWSER=firefox npx playwright test --config PlaywrightConfig.mjs Experience.spec.mjs CrossBrowser.spec.mjs --output test-results-firefox
+          LCR_BROWSER=webkit npx playwright test --config PlaywrightConfig.mjs Experience.spec.mjs CrossBrowser.spec.mjs --output test-results-webkit
+      - name: Audit actual public asset metadata
+        run: python3 scripts/audit_asset_metadata.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -49,6 +55,8 @@ jobs:
           path: |
             code/test-results/
             code/test-results-baseline/
+            code/test-results-firefox/
+            code/test-results-webkit/
           if-no-files-found: warn
           retention-days: 14
       - name: Verify public document allowlist

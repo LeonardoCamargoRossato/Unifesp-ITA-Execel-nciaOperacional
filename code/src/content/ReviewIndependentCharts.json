@@ -945,5 +945,266 @@
       "pt": "Ukraine",
       "value": 1
     }
-  ]
+  ],
+  "authorB": [
+    {
+      "en": "China",
+      "pt": "China",
+      "value": 25
+    },
+    {
+      "en": "India",
+      "pt": "Índia",
+      "value": 6
+    },
+    {
+      "en": "France",
+      "pt": "França",
+      "value": 4
+    },
+    {
+      "en": "Japan",
+      "pt": "Japão",
+      "value": 4
+    },
+    {
+      "en": "Australia",
+      "pt": "Austrália",
+      "value": 3
+    },
+    {
+      "en": "Canada",
+      "pt": "Canadá",
+      "value": 3
+    },
+    {
+      "en": "Germany",
+      "pt": "Alemanha",
+      "value": 3
+    },
+    {
+      "en": "Italy",
+      "pt": "Itália",
+      "value": 3
+    },
+    {
+      "en": "Malaysia",
+      "pt": "Malásia",
+      "value": 3
+    },
+    {
+      "en": "Russian Federation",
+      "pt": "Rússia",
+      "value": 3
+    },
+    {
+      "en": "United States",
+      "pt": "Estados Unidos",
+      "value": 3
+    },
+    {
+      "en": "Bangladesh",
+      "pt": "Bangladesh",
+      "value": 2
+    },
+    {
+      "en": "Netherlands",
+      "pt": "Países Baixos",
+      "value": 2
+    },
+    {
+      "en": "Spain",
+      "pt": "Espanha",
+      "value": 2
+    },
+    {
+      "en": "Taiwan",
+      "pt": "Taiwan",
+      "value": 2
+    },
+    {
+      "en": "Unknown",
+      "pt": "Não verificado",
+      "value": 2
+    },
+    {
+      "en": "Algeria",
+      "pt": "Argélia",
+      "value": 1
+    },
+    {
+      "en": "Austria",
+      "pt": "Áustria",
+      "value": 1
+    },
+    {
+      "en": "Hong Kong",
+      "pt": "Hong Kong",
+      "value": 1
+    },
+    {
+      "en": "Indonesia",
+      "pt": "Indonésia",
+      "value": 1
+    },
+    {
+      "en": "Iran",
+      "pt": "Irã",
+      "value": 1
+    },
+    {
+      "en": "Ireland",
+      "pt": "Irlanda",
+      "value": 1
+    },
+    {
+      "en": "Israel",
+      "pt": "Israel",
+      "value": 1
+    },
+    {
+      "en": "Mexico",
+      "pt": "México",
+      "value": 1
+    },
+    {
+      "en": "Morocco",
+      "pt": "Marrocos",
+      "value": 1
+    },
+    {
+      "en": "Nigeria",
+      "pt": "Nigéria",
+      "value": 1
+    },
+    {
+      "en": "Poland",
+      "pt": "Polônia",
+      "value": 1
+    },
+    {
+      "en": "Puerto Rico",
+      "pt": "Porto Rico",
+      "value": 1
+    },
+    {
+      "en": "Saudi Arabia",
+      "pt": "Arábia Saudita",
+      "value": 1
+    },
+    {
+      "en": "South Africa",
+      "pt": "África do Sul",
+      "value": 1
+    },
+    {
+      "en": "South Korea",
+      "pt": "Coreia do Sul",
+      "value": 1
+    },
+    {
+      "en": "Thailand",
+      "pt": "Tailândia",
+      "value": 1
+    },
+    {
+      "en": "United Kingdom",
+      "pt": "Reino Unido",
+      "value": 1
+    },
+    {
+      "en": "Viet Nam",
+      "pt": "Vietnã",
+      "value": 1
+    }
+  ],
+  "journalB": [
+    {
+      "en": "United States",
+      "pt": "Estados Unidos",
+      "value": 26
+    },
+    {
+      "en": "China",
+      "pt": "China",
+      "value": 18
+    },
+    {
+      "en": "United Kingdom",
+      "pt": "Reino Unido",
+      "value": 13
+    },
+    {
+      "en": "Netherlands",
+      "pt": "Países Baixos",
+      "value": 11
+    },
+    {
+      "en": "Switzerland",
+      "pt": "Suíça",
+      "value": 11
+    },
+    {
+      "en": "Germany",
+      "pt": "Alemanha",
+      "value": 2
+    },
+    {
+      "en": "Colombia",
+      "pt": "Colômbia",
+      "value": 1
+    },
+    {
+      "en": "Czech Republic",
+      "pt": "República Tcheca",
+      "value": 1
+    },
+    {
+      "en": "Iran",
+      "pt": "Irã",
+      "value": 1
+    },
+    {
+      "en": "Singapore",
+      "pt": "Singapura",
+      "value": 1
+    },
+    {
+      "en": "South Korea",
+      "pt": "Coreia do Sul",
+      "value": 1
+    },
+    {
+      "en": "Thailand",
+      "pt": "Tailândia",
+      "value": 1
+    },
+    {
+      "en": "Ukraine",
+      "pt": "Ucrânia",
+      "value": 1
+    }
+  ],
+  "classBProvenance": {
+    "date": "2026-12-05",
+    "source": "Triagens 03, 04 e 05 e Gráficos — Triagem 03 - Temática",
+    "sha256": "2b757a55c9b6e8911531abf1b06ec652553ea70d6011db033bfbbd73cea2bc03",
+    "records": 88,
+    "documentTypes": {
+      "Article": 67,
+      "Review": 21
+    },
+    "author": {
+      "verified": 86,
+      "unknown": 2,
+      "method": "First author matches first entry in Authors with affiliations; last comma-separated country token matched to existing country labels. Unmatched author or non-country token remains Unknown."
+    },
+    "journal": {
+      "catalog2025": 86,
+      "catalog2024": 0,
+      "supplementary": 2,
+      "unknown": 0,
+      "method": "Exact ISSN lookup; same catalog hashes and supplemental sources as ReviewVenueDistribution.json."
+    }
+  }
 }

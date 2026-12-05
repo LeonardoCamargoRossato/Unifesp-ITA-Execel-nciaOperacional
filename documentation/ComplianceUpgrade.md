@@ -7,3 +7,14 @@ Performance.spec.mjs measures cold/warm on the same route and viewport. Existing
 Private source audit completed after locating the original T03/04 workbook and newer T05 extraction matrix; see ScientificSourceAudit.md. Re-run optional verify_scientific_sources.py with authorized local files. Geography by class and complete peer-review audit remain separate.
 
 First full candidate run (47545132485): five added interaction tests and controlled metrics fixture passed; existing bilingual dropdown tests exposed text/check baseline regression, subsequently fixed. No critical regression allowed to merge. Cold baseline/candidate transfer 136338/140639 bytes and 13/18 requests; warm 3900/5400 bytes. Additional requests are used official icons, not high-resolution figures. Single lab run does not establish statistical improvement.
+
+## Fechamento das pendências do PR #20
+
+- Skills ADR e Planner sincronizadas (FrameworkSync.md).
+- Classe B exclusiva, dois gráficos, fonte e contagens reconciliadas (ScientificSourceAudit.md).
+- ADRs 0002–0005 registrados; índice atualizado. Não criar ADR para hotfix visual isolado.
+- Quality Gate existente ampliado para Firefox e WebKit, além de Chromium. Pinça CDP permanece Chromium; não equivale a Safari/iOS físico.
+- Info de gráfico de barras ampliado movido para toolbar; botões de etapas e controles do glossário recebem IDs estáveis para restauração de foco.
+- Auditoria de acessibilidade automatizada é parcial, não certificação WCAG. Dispositivos físicos e validação humana de contraste e leitores de tela permanecem separados.
+
+Inventário: 30/78 recursos receberam tamanho e blob Git verificados pela árvore versionada. O script audit_asset_metadata.py gera evidência SHA-256, tamanho e dimensões diretamente dos bytes públicos no gate; não inventa autoria, direitos ou localização Drive. Valores editoriais não comprovados continuam explicitamente não verificados.

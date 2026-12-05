@@ -14,3 +14,8 @@
 - documentation/LCR_RESOURCE_GOVERNANCE_STANDARD.md — ca4e877e7ce80d3c0fe94e4a6b8442c584bfabbb
 - documentation/LCR_QUALITY_SECURITY_AUDITOR_README.md — 2585adc98082b252e4136e9a056bc899491be7a3
 - Drive: https://docs.google.com/document/d/1mnoxV1gak5x_kX6KclcEH7PEN8QzYU3dX4JNzHUYHwI/edit
+
+## Complemento de fechamento (05/12/2026)
+- ADR skill — 4ce9f67011a697ce468f1f3270c5b0f164d23e53
+- Prompt skill — 714a74bb5f2ef7886573da1e871d007edfbfad28
+- Audit skill e templates já coincidem com o commit central acima. Registros ADR no GitHub no próprio turno; Drive pelo backup diário, sem espelhamento manual.
