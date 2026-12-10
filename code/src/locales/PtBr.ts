@@ -172,10 +172,43 @@ export const ptBr = {
       "requirements": "Um slide; título de até 15 palavras, autoria completa."
     }
   },
+  "researchDirection": "Direção inicial do artigo",
+  "researchDirectionTitle": "Excelência Operacional na Era das Tecnologias Quânticas.",
+  "researchDirectionContent": {
+    "context": [
+      "O desenvolvimento das tecnologias quânticas apresenta desafios que ultrapassam os aspectos científicos e tecnológicos, envolvendo processos produtivos, qualidade, escalabilidade, maturidade tecnológica e gestão da inovação.",
+      "Nesse contexto, a Excelência Operacional pode contribuir para a transição entre a pesquisa científica, o desenvolvimento tecnológico e a industrialização dessas tecnologias."
+    ],
+    "problem": [
+      "A indústria quântica emergente apresenta desafios relacionados à padronização, confiabilidade, eficiência dos processos, maturidade organizacional e escalabilidade industrial.",
+      "Entretanto, ainda é necessário compreender como as metodologias tradicionais de Excelência Operacional podem ser aplicadas ou adaptadas às particularidades desse setor."
+    ],
+    "question": [
+      "Como a Excelência Operacional pode contribuir para o desenvolvimento e a industrialização das tecnologias quânticas e de que maneira essas tecnologias poderão transformar os próprios modelos de gestão?"
+    ],
+    "general": [
+      "Investigar a relação bidirecional entre excelência operacional e tecnologias quânticas, mapeando práticas, desafios industriais, adaptações de gestão e lacunas científicas."
+    ],
+    "specific": [
+      "Identificar metodologias, ferramentas, indicadores e resultados operacionais documentados na literatura sobre tecnologias quânticas.",
+      "Mapear oportunidades de aplicação ou adaptação de Lean Manufacturing, Six Sigma, melhoria contínua e outras metodologias de gestão na indústria quântica.",
+      "Investigar possíveis transformações nos modelos de gestão, inovação e organização industrial decorrentes da evolução das tecnologias quânticas."
+    ],
+    "justification": [
+      "A transição das tecnologias quânticas do ambiente laboratorial para aplicações industriais demanda processos confiáveis, reproduzíveis, eficientes e escaláveis.",
+      "A aproximação entre Excelência Operacional e tecnologias quânticas pode contribuir para identificar oportunidades de melhoria nesses processos, além de orientar a investigação de novos modelos de gestão tecnológica e industrial."
+    ],
+    "method": [
+      "A pesquisa possui caráter inicialmente exploratório, fundamentado em revisão bibliográfica estruturada, análise bibliométrica e classificação temática da literatura, utilizando as diretrizes PRISMA 2020 como referência de relato.",
+      "A etapa inicial compreendeu a aquisição de 506 registros da Scopus, submetidos a processos de deduplicação e cinco etapas de triagem, resultando em 14 referências prioritárias.",
+      "As próximas etapas consistem na análise integral dos artigos, identificação das metodologias empregadas, extração dos resultados mensuráveis e mapeamento de oportunidades de aplicação dos princípios de Excelência Operacional.",
+      "A revisão bibliográfica constitui um instrumento de exploração e fundamentação da pesquisa, não seu objetivo final."
+    ]
+  },
   "fields": {
     "context": "Contextualização",
     "problem": "Problema de pesquisa",
-    "question": "Questão de pesquisa",
+    "question": "Pergunta central",
     "general": "Objetivo geral",
     "specific": "Objetivos específicos",
     "justification": "Justificativa",

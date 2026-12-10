@@ -173,10 +173,43 @@ export const enUs: Dictionary = {
       "requirements": "One slide; title up to 15 words, full author names."
     }
   },
+  "researchDirection": "Initial Research Direction",
+  "researchDirectionTitle": "Operational Excellence in the Quantum Technology Era.",
+  "researchDirectionContent": {
+    "context": [
+      "The development of quantum technologies presents challenges beyond scientific and technological aspects, involving production processes, quality, scalability, technological maturity and innovation management.",
+      "In this context, Operational Excellence can contribute to the transition from scientific research and technological development to the industrialization of these technologies."
+    ],
+    "problem": [
+      "The emerging quantum industry faces challenges related to standardization, reliability, process efficiency, organizational maturity and industrial scalability.",
+      "However, it remains necessary to understand how traditional Operational Excellence methodologies can be applied or adapted to the specific characteristics of this sector."
+    ],
+    "question": [
+      "How can Operational Excellence contribute to the development and industrialization of quantum technologies, and how might these technologies transform management models themselves?"
+    ],
+    "general": [
+      "Investigate the bidirectional relationship between operational excellence and quantum technologies, mapping practices, industrial challenges, management adaptations and scientific gaps."
+    ],
+    "specific": [
+      "Identify methodologies, tools, indicators and operational results documented in the literature on quantum technologies.",
+      "Map opportunities to apply or adapt Lean Manufacturing, Six Sigma, continuous improvement and other management methodologies in the quantum industry.",
+      "Investigate potential transformations in management, innovation and industrial organization models arising from the evolution of quantum technologies."
+    ],
+    "justification": [
+      "The transition of quantum technologies from laboratory environments to industrial applications requires reliable, reproducible, efficient and scalable processes.",
+      "Bringing Operational Excellence and quantum technologies together can help identify opportunities to improve these processes and guide research into new models of technological and industrial management."
+    ],
+    "method": [
+      "The research is initially exploratory, based on a structured literature review, bibliometric analysis and thematic classification of the literature, using PRISMA 2020 guidelines as a reporting reference.",
+      "The initial stage comprised the acquisition of 506 Scopus records, followed by deduplication and five screening stages, resulting in 14 priority references.",
+      "The next stages consist of full-text analysis of the articles, identification of the methodologies used, extraction of measurable results and mapping opportunities to apply Operational Excellence principles.",
+      "The literature review is a means of exploring and grounding the research, not its ultimate objective."
+    ]
+  },
   "fields": {
     "context": "Context",
     "problem": "Research problem",
-    "question": "Research question",
+    "question": "Central research question",
     "general": "General objective",
     "specific": "Specific objectives",
     "justification": "Rationale",
