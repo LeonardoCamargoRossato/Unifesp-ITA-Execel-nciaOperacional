@@ -1940,5 +1940,173 @@
     "sha256": "not verified",
     "gitBlob": "a0c245954253d49a77eed0dd185ab7a1bdf4e9ee",
     "transformation": "Copied verbatim; generated metadata adapter"
+  },
+  {
+    "id": "app-icon-0",
+    "asset_id": "app-icon-0",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/Icon32V1.png",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "c2f80d5ae2c31415923d312ab9a347879af7131f0e539dab24943062b2cfeeb3",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
+  },
+  {
+    "id": "app-icon-1",
+    "asset_id": "app-icon-1",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/Icon48V1.png",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "3baa55dc4d55bc44c75b5e91f84291db2fe7c5223dc22a3f070a5d6ab5ff2cea",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
+  },
+  {
+    "id": "app-icon-2",
+    "asset_id": "app-icon-2",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/Icon180V1.png",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "5b2d47e79ddc149806ddd912793351cdf720b17b6d69ffc5785274135da7727e",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
+  },
+  {
+    "id": "app-icon-3",
+    "asset_id": "app-icon-3",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/Icon192V1.png",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "64cde28a777c7e6d392e5d620248ddf148dcce4a68366c4faf32508fb7c39af3",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
+  },
+  {
+    "id": "app-icon-4",
+    "asset_id": "app-icon-4",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/Icon512V1.png",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "06b9cbdb46b536b2bcd5a1028f4d600f4b224ab86f31fba362e2cf13694fcc24",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
+  },
+  {
+    "id": "app-icon-5",
+    "asset_id": "app-icon-5",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/IconMaskable512V1.png",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "8c751cb5369deb97d02588136151371acc8f0c529177d6d11e805fc25f47c1db",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
+  },
+  {
+    "id": "app-icon-6",
+    "asset_id": "app-icon-6",
+    "description": "Browser favicon and mobile home-screen shortcut",
+    "path": "code/public/assets/branding/app-icon/FaviconV1.ico",
+    "source": "code/public/assets/branding/OperationalExcellence.svg",
+    "original": "code/public/assets/branding/OperationalExcellence.svg",
+    "sha256": "c25365d5beece479ba593d6c49cc3de7076ff337a08615662faf7470f0dedbea",
+    "origin": "Existing project SVG rendered with CairoSVG; source preserved",
+    "approval": "Implementation and publication requested by owner; visual acceptance pending",
+    "rights": "Existing original project artwork",
+    "access": "public",
+    "page": "shared browser identity",
+    "pages": [],
+    "references": [
+      "code/index.html",
+      "code/public/App.webmanifest"
+    ],
+    "usage": [
+      "favicon",
+      "home-screen shortcut"
+    ],
+    "mapping_exception": "Browser and OS identity is shared and has no content route."
   }
 ]
